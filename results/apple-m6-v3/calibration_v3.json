@@ -1,0 +1,247 @@
+{
+  "schema_version": "ASPB-3.0",
+  "timestamp_utc": "2026-11-29T20:24:52Z",
+  "hardware": {
+    "arch": "arm64",
+    "chip_brand": "Apple M6",
+    "cpu_perf_levels": [
+      {
+        "level": 0,
+        "name": "Super",
+        "physical_cores": 2,
+        "weight": 1.35
+      },
+      {
+        "level": 1,
+        "name": "Performance",
+        "physical_cores": 4,
+        "weight": 1
+      },
+      {
+        "level": 2,
+        "name": "Efficiency",
+        "physical_cores": 6,
+        "weight": 0.45
+      }
+    ],
+    "cpu_total_cores": 12,
+    "display_colorspace": "Color LCD",
+    "display_edr_headroom": 16,
+    "display_refresh_hz": 120,
+    "effective_cpu_cores": 9.4,
+    "gpu_name": "Apple M6",
+    "gpu_recommended_working_set_mb": 25559,
+    "macos_build": "26B7131",
+    "macos_version": "27.2.1",
+    "ram_gb": 32,
+    "gpu_cores": 12,
+    "metal_support": "Metal 4"
+  },
+  "environment": {
+    "ac_power": true,
+    "thermal_state": "fair",
+    "corpus_volume_read_mbps": 688.3,
+    "storage_bottleneck_warning": true
+  },
+  "capabilities": {
+    "vt_av1_hw": true,
+    "ioreport_gpu_energy": true,
+    "battery_system_load_mw": true
+  },
+  "baselines": {
+    "idle_system_watts": 42.204,
+    "idle_gpu_watts": 0.427,
+    "idle_scstream_gpu_util_pct": 20.23,
+    "optical_quant_floor_ms": 6.72
+  },
+  "ceilings": {
+    "vt_h264_mpps": 4922.6,
+    "vt_hevc10_420_mpps": 6732.53,
+    "vt_hevc10_422_mpps": 4515.0,
+    "vt_prores422hq_mpps": 5000.0,
+    "vt_prores4444_mpps": 3500.0,
+    "vt_av1_mpps": 1572.27,
+    "cpu_sw_h264_mpps": 1355.51,
+    "cpu_sw_h264_10b_422_mpps": 498.27,
+    "cpu_sw_hevc10_422_mpps": 875.8,
+    "cpu_sw_av1_mpps": 1007.1699999999998,
+    "cpu_sw_vp9_mpps": 2015.57,
+    "cpu_sw_mjpeg_mpps": 321.82,
+    "cpu_sw_dnxhr_mpps": 1200.0,
+    "cpu_sw_dnxhr_444_mpps": 492.47,
+    "cpu_sw_cfhd_mpps": 127.0,
+    "cpu_sw_cineform_raw_mpps": 127.0,
+    "cpu_sw_ffv1_mpps": 35.0,
+    "cpu_sw_jpeg2000_mpps": 68.04,
+    "cpu_sw_dcp_j2k_mpps": 68.04,
+    "cpu_sw_vc2_mpps": 638.58,
+    "cpu_sw_vc2_12b_mpps": 436.83,
+    "cpu_sw_utvideo_mpps": 825.14,
+    "cpu_sw_utvideo_10b_mpps": 578.75,
+    "metal_rgba16f_lut3d_mpps": 19671.17,
+    "metal_rgba16f_lut3d_ms_per_4k": 0.422,
+    "disk_seq_read_mbps": 688.3,
+    "ref_gpu_mj_per_mp": 0.35
+  },
+  "raw_probes": {
+    "videotoolbox": {
+      "vt_av1": {
+        "elapsed_sec": 0.9496,
+        "fps": 189.56,
+        "frames_decoded": 180,
+        "height": 2160,
+        "hw_accelerated": true,
+        "key": "vt_av1",
+        "mpps": 1572.27,
+        "width": 3840
+      },
+      "vt_h264": {
+        "elapsed_sec": 0.4027,
+        "fps": 593.49,
+        "frames_decoded": 239,
+        "height": 2160,
+        "hw_accelerated": true,
+        "key": "vt_h264",
+        "mpps": 4922.6,
+        "width": 3840
+      },
+      "vt_hevc10_420": {
+        "elapsed_sec": 0.2218,
+        "fps": 811.7,
+        "frames_decoded": 180,
+        "height": 2160,
+        "hw_accelerated": true,
+        "key": "vt_hevc10_420",
+        "mpps": 6732.53,
+        "width": 3840
+      },
+      "vt_hevc10_422": {
+        "elapsed_sec": 0.3307,
+        "fps": 544.34,
+        "frames_decoded": 180,
+        "height": 2160,
+        "hw_accelerated": true,
+        "key": "vt_hevc10_422",
+        "mpps": 4515,
+        "width": 3840
+      }
+    },
+    "ffmpeg_cpu_sw": {
+      "cpu_sw_h264": {
+        "fps": 163.43,
+        "mpps": 1355.51,
+        "elapsed_sec": 1.1014,
+        "frames": 180
+      },
+      "cpu_sw_h264_10b_422": {
+        "fps": 60.07,
+        "mpps": 498.27,
+        "elapsed_sec": 2.9963,
+        "frames": 180
+      },
+      "cpu_sw_hevc10_422": {
+        "fps": 105.59,
+        "mpps": 875.8,
+        "elapsed_sec": 1.7047,
+        "frames": 180
+      },
+      "cpu_sw_av1": {
+        "fps": 0.0,
+        "mpps": 0.0,
+        "elapsed_sec": 0.323,
+        "error": "[av1 @ 0x7840c4c700] Your platform doesn't support hardware accelerated AV1 decoding.\n[av1 @ 0x7840c4c700] Failed to get pixel format.\n[av1 @ 0x7840c4c700] Get "
+      },
+      "cpu_sw_vp9": {
+        "fps": 243.0,
+        "mpps": 2015.57,
+        "elapsed_sec": 0.7407,
+        "frames": 180
+      },
+      "cpu_sw_mjpeg": {
+        "fps": 155.2,
+        "mpps": 321.82,
+        "elapsed_sec": 1.1598,
+        "frames": 180
+      },
+      "cpu_sw_dnxhr_444": {
+        "fps": 59.37,
+        "mpps": 492.47,
+        "elapsed_sec": 3.0317,
+        "frames": 180
+      },
+      "cpu_sw_cfhd": {
+        "fps": 15.31,
+        "mpps": 127.0,
+        "elapsed_sec": 11.7559,
+        "frames": 180
+      },
+      "cpu_sw_ffv1": {
+        "fps": 4.22,
+        "mpps": 35.0,
+        "elapsed_sec": 21.331,
+        "frames": 90
+      },
+      "cpu_sw_jpeg2000": {
+        "fps": 8.2,
+        "mpps": 68.04,
+        "elapsed_sec": 8.7774,
+        "frames": 72
+      },
+      "cpu_sw_vc2": {
+        "fps": 76.99,
+        "mpps": 638.58,
+        "elapsed_sec": 2.338,
+        "frames": 180
+      },
+      "cpu_sw_vc2_12b": {
+        "fps": 52.67,
+        "mpps": 436.83,
+        "elapsed_sec": 3.4177,
+        "frames": 180
+      },
+      "cpu_sw_utvideo": {
+        "fps": 99.48,
+        "mpps": 825.14,
+        "elapsed_sec": 1.8094,
+        "frames": 180
+      },
+      "cpu_sw_utvideo_10b": {
+        "fps": 69.78,
+        "mpps": 578.75,
+        "elapsed_sec": 2.5797,
+        "frames": 180
+      }
+    },
+    "metal_lut3d": {
+      "fps_wall": 1872.22,
+      "gpu_elapsed_sec": 0.0337,
+      "height": 2160,
+      "iterations": 80,
+      "mpps_gpu": 19671.17,
+      "mpps_wall": 15528.96,
+      "ms_per_4k_frame": 0.422,
+      "wall_elapsed_sec": 0.0427,
+      "width": 3840
+    },
+    "disk": {
+      "bytes_read": 536870912,
+      "cached_read_mbps": 953.88,
+      "cached_sec": 0.5368,
+      "seq_read_mbps": 688.3,
+      "uncached_sec": 0.7439
+    },
+    "idle_and_optical": {
+      "duration_s": 5,
+      "external_power_connected": true,
+      "gpu_power_idle_w": 0.427,
+      "gpu_util_idle_avg": 20.23,
+      "optical_p99_jitter_ms": 58.48,
+      "optical_q_cal_ms": 6.72,
+      "optical_sc_capture_fps": 96.8,
+      "optical_strobe_hz": 60,
+      "status": "ok",
+      "system_power_idle_w": 42.204,
+      "thermal_state": 1
+    }
+  }
+}

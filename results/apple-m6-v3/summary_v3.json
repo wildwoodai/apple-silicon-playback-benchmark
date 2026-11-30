@@ -1,0 +1,639 @@
+{
+  "schema_version": "ASPB-3.0",
+  "hardware": {
+    "arch": "arm64",
+    "chip_brand": "Apple M6",
+    "cpu_perf_levels": [
+      {
+        "level": 0,
+        "name": "Super",
+        "physical_cores": 2,
+        "weight": 1.35
+      },
+      {
+        "level": 1,
+        "name": "Performance",
+        "physical_cores": 4,
+        "weight": 1
+      },
+      {
+        "level": 2,
+        "name": "Efficiency",
+        "physical_cores": 6,
+        "weight": 0.45
+      }
+    ],
+    "cpu_total_cores": 12,
+    "display_colorspace": "Color LCD",
+    "display_edr_headroom": 16,
+    "display_refresh_hz": 120,
+    "effective_cpu_cores": 9.4,
+    "gpu_name": "Apple M6",
+    "gpu_recommended_working_set_mb": 25559,
+    "macos_build": "26B7131",
+    "macos_version": "27.2.1",
+    "ram_gb": 32,
+    "gpu_cores": 12,
+    "metal_support": "Metal 4"
+  },
+  "environment": {
+    "ac_power": true,
+    "thermal_state": "fair",
+    "corpus_volume_read_mbps": 688.3,
+    "storage_bottleneck_warning": true
+  },
+  "energy_gpu_mode": "symmetric_neutral",
+  "common_core_count": 0,
+  "common_all_count": 0,
+  "pareto_leaderboard": [
+    {
+      "pqe_rank": 1,
+      "composite_rank": 1,
+      "player_id": "framecraft",
+      "player_name": "Framecraft",
+      "player_version": "1.5.4",
+      "player_profile": "default",
+      "launch_method": "shipping_app_bundle",
+      "pqe_1000": 798.87,
+      "pqe_ci_95": [
+        705.6006,
+        861.7189
+      ],
+      "t1_coverage_pct": 31.4,
+      "t1_supported": "16/51",
+      "track_b_coverage_pct": 16.7,
+      "track_b_supported": "3/18",
+      "common_core_score": null,
+      "common_all_score": null,
+      "aspb3_composite_score": 443.86,
+      "pqe_rank_stability_pct": 97.9,
+      "composite_rank_stability_pct": 99.7,
+      "track_scores_supported": {
+        "T1": 813.52,
+        "T2": 866.05,
+        "T3": 689.58,
+        "T4_edge": 743.62,
+        "T4_track_b": 680.93,
+        "T5": 721.12,
+        "T6": 974.45
+      }
+    },
+    {
+      "pqe_rank": 2,
+      "composite_rank": 3,
+      "player_id": "vlc",
+      "player_name": "VLC media player",
+      "player_version": "3.0.24",
+      "player_profile": "default",
+      "launch_method": "shipping_app_bundle",
+      "pqe_1000": 726.89,
+      "pqe_ci_95": [
+        569.6563,
+        815.4384
+      ],
+      "t1_coverage_pct": 27.5,
+      "t1_supported": "14/51",
+      "track_b_coverage_pct": 16.7,
+      "track_b_supported": "3/18",
+      "common_core_score": null,
+      "common_all_score": null,
+      "aspb3_composite_score": 401.51,
+      "pqe_rank_stability_pct": 21.0,
+      "composite_rank_stability_pct": 65.7,
+      "track_scores_supported": {
+        "T1": 721.53,
+        "T2": 863.07,
+        "T3": 465.28,
+        "T4_edge": 777.48,
+        "T4_track_b": 710.39,
+        "T5": 720.75,
+        "T6": 978.43
+      }
+    },
+    {
+      "pqe_rank": 3,
+      "composite_rank": 4,
+      "player_id": "screen",
+      "player_name": "Video Village Screen",
+      "player_version": "1.9.3",
+      "player_profile": "default",
+      "launch_method": "shipping_app_bundle",
+      "pqe_1000": 725.5,
+      "pqe_ci_95": [
+        711.1598,
+        889.9082
+      ],
+      "t1_coverage_pct": 27.5,
+      "t1_supported": "14/51",
+      "track_b_coverage_pct": 33.3,
+      "track_b_supported": "6/18",
+      "common_core_score": null,
+      "common_all_score": null,
+      "aspb3_composite_score": 373.66,
+      "pqe_rank_stability_pct": 98.1,
+      "composite_rank_stability_pct": 52.1,
+      "track_scores_supported": {
+        "T1": 812.9,
+        "T2": 726.11,
+        "T3": 540.35,
+        "T4_edge": 814.32,
+        "T4_track_b": 754.42,
+        "T5": 697.97,
+        "T6": 519.21
+      }
+    },
+    {
+      "pqe_rank": 4,
+      "composite_rank": 2,
+      "player_id": "iina",
+      "player_name": "IINA",
+      "player_version": "1.5.1",
+      "player_profile": "default",
+      "launch_method": "shipping_app_bundle",
+      "pqe_1000": 720.97,
+      "pqe_ci_95": [
+        631.2193,
+        775.6599
+      ],
+      "t1_coverage_pct": 31.4,
+      "t1_supported": "16/51",
+      "track_b_coverage_pct": 16.7,
+      "track_b_supported": "3/18",
+      "common_core_score": null,
+      "common_all_score": null,
+      "aspb3_composite_score": 407.26,
+      "pqe_rank_stability_pct": 37.1,
+      "composite_rank_stability_pct": 72.0,
+      "track_scores_supported": {
+        "T1": 730.75,
+        "T2": 879.08,
+        "T3": 439.65,
+        "T4_edge": 706.84,
+        "T4_track_b": 683.14,
+        "T5": 720.55,
+        "T6": 938.48
+      }
+    },
+    {
+      "pqe_rank": 5,
+      "composite_rank": 5,
+      "player_id": "assimilate",
+      "player_name": "ASSIMILATE Play Pro",
+      "player_version": "9.9.1216",
+      "player_profile": "default",
+      "launch_method": "shipping_app_bundle",
+      "pqe_1000": 681.54,
+      "pqe_ci_95": [
+        643.8304,
+        733.0262
+      ],
+      "t1_coverage_pct": 35.3,
+      "t1_supported": "18/51",
+      "track_b_coverage_pct": 55.6,
+      "track_b_supported": "10/18",
+      "common_core_score": null,
+      "common_all_score": null,
+      "aspb3_composite_score": 361.54,
+      "pqe_rank_stability_pct": 52.0,
+      "composite_rank_stability_pct": 67.8,
+      "track_scores_supported": {
+        "T1": 693.55,
+        "T2": 708.84,
+        "T3": 464.5,
+        "T4_edge": 640.2,
+        "T4_track_b": 689.39,
+        "T5": 688.62,
+        "T6": 993.3
+      }
+    },
+    {
+      "pqe_rank": 6,
+      "composite_rank": 6,
+      "player_id": "quicktime",
+      "player_name": "Apple QuickTime Player",
+      "player_version": "10.5",
+      "player_profile": "default",
+      "launch_method": "shipping_app_bundle",
+      "pqe_1000": 599.68,
+      "pqe_ci_95": [
+        476.1578,
+        686.3281
+      ],
+      "t1_coverage_pct": 19.6,
+      "t1_supported": "10/51",
+      "track_b_coverage_pct": 5.6,
+      "track_b_supported": "1/18",
+      "common_core_score": null,
+      "common_all_score": null,
+      "aspb3_composite_score": 265.66,
+      "pqe_rank_stability_pct": 93.7,
+      "composite_rank_stability_pct": 90.3,
+      "track_scores_supported": {
+        "T1": 598.16,
+        "T2": 839.47,
+        "T3": 181.42,
+        "T4_edge": 632.75,
+        "T4_track_b": 796.17,
+        "T5": 648.88,
+        "T6": 836.15
+      }
+    },
+    {
+      "pqe_rank": 7,
+      "composite_rank": 7,
+      "player_id": "resolve",
+      "player_name": "DaVinci Resolve Studio",
+      "player_version": "21.2.0",
+      "player_profile": "default",
+      "launch_method": "shipping_app_bundle",
+      "pqe_1000": 491.52,
+      "pqe_ci_95": [
+        652.2124,
+        685.5769
+      ],
+      "t1_coverage_pct": 31.4,
+      "t1_supported": "16/51",
+      "track_b_coverage_pct": 44.4,
+      "track_b_supported": "8/18",
+      "common_core_score": null,
+      "common_all_score": null,
+      "aspb3_composite_score": 187.47,
+      "pqe_rank_stability_pct": 53.2,
+      "composite_rank_stability_pct": 87.2,
+      "track_scores_supported": {
+        "T1": 671.93,
+        "T2": 180.42,
+        "T3": 163.52,
+        "T4_edge": 623.32,
+        "T4_track_b": 649.56,
+        "T5": null,
+        "T6": null
+      }
+    },
+    {
+      "pqe_rank": 8,
+      "composite_rank": 8,
+      "player_id": "catalyst_browse",
+      "player_name": "Sony Catalyst Browse",
+      "player_version": "2026.1.1",
+      "player_profile": "default",
+      "launch_method": "shipping_app_bundle",
+      "pqe_1000": 175.84,
+      "pqe_ci_95": null,
+      "t1_coverage_pct": 0.0,
+      "t1_supported": "0/51",
+      "track_b_coverage_pct": 0.0,
+      "track_b_supported": "0/18",
+      "common_core_score": null,
+      "common_all_score": null,
+      "aspb3_composite_score": 79.13,
+      "pqe_rank_stability_pct": 100.0,
+      "composite_rank_stability_pct": 96.4,
+      "track_scores_supported": {
+        "T1": 0.0,
+        "T2": 703.38,
+        "T3": null,
+        "T4_edge": null,
+        "T4_track_b": null,
+        "T5": null,
+        "T6": null
+      }
+    },
+    {
+      "pqe_rank": 9,
+      "composite_rank": 9,
+      "player_id": "catalyst_prepare",
+      "player_name": "Sony Catalyst Prepare",
+      "player_version": "3.0.2",
+      "player_profile": "default",
+      "launch_method": "shipping_app_bundle",
+      "pqe_1000": 174.41,
+      "pqe_ci_95": null,
+      "t1_coverage_pct": 0.0,
+      "t1_supported": "0/51",
+      "track_b_coverage_pct": 0.0,
+      "track_b_supported": "0/18",
+      "common_core_score": null,
+      "common_all_score": null,
+      "aspb3_composite_score": 65.4,
+      "pqe_rank_stability_pct": 100.0,
+      "composite_rank_stability_pct": 99.1,
+      "track_scores_supported": {
+        "T1": 0.0,
+        "T2": 697.63,
+        "T3": null,
+        "T4_edge": null,
+        "T4_track_b": null,
+        "T5": null,
+        "T6": null
+      }
+    }
+  ],
+  "weight_sensitivity": {
+    "pqe_subscores": {
+      "n_draws": 1000,
+      "concentration": 20.0,
+      "seed": 20260301,
+      "components": {
+        "S_rt": 0.3,
+        "S_smooth": 0.25,
+        "S_eff": 0.25,
+        "S_color": 0.2
+      },
+      "players": {
+        "screen": {
+          "base_rank": 1,
+          "base_score": 814.14,
+          "rank_stability_pct": 98.1,
+          "rank_1_pct": 98.1,
+          "min_rank": 1,
+          "max_rank": 2,
+          "score_p025": 771.27,
+          "score_p975": 861.24,
+          "rank_distribution_pct": {
+            "1": 98.1,
+            "2": 1.9
+          }
+        },
+        "framecraft": {
+          "base_rank": 2,
+          "base_score": 790.0,
+          "rank_stability_pct": 97.9,
+          "rank_1_pct": 1.6,
+          "min_rank": 1,
+          "max_rank": 3,
+          "score_p025": 727.26,
+          "score_p975": 857.48,
+          "rank_distribution_pct": {
+            "1": 1.6,
+            "2": 97.9,
+            "3": 0.5
+          }
+        },
+        "iina": {
+          "base_rank": 3,
+          "base_score": 713.52,
+          "rank_stability_pct": 37.1,
+          "rank_1_pct": 0.0,
+          "min_rank": 3,
+          "max_rank": 5,
+          "score_p025": 647.12,
+          "score_p975": 786.91,
+          "rank_distribution_pct": {
+            "3": 37.1,
+            "4": 55.4,
+            "5": 7.5
+          }
+        },
+        "vlc": {
+          "base_rank": 4,
+          "base_score": 702.27,
+          "rank_stability_pct": 21.0,
+          "rank_1_pct": 0.0,
+          "min_rank": 3,
+          "max_rank": 6,
+          "score_p025": 646.74,
+          "score_p975": 759.29,
+          "rank_distribution_pct": {
+            "3": 30.0,
+            "4": 21.0,
+            "5": 23.5,
+            "6": 25.5
+          }
+        },
+        "assimilate": {
+          "base_rank": 5,
+          "base_score": 696.54,
+          "rank_stability_pct": 52.0,
+          "rank_1_pct": 0.0,
+          "min_rank": 3,
+          "max_rank": 7,
+          "score_p025": 619.54,
+          "score_p975": 789.25,
+          "rank_distribution_pct": {
+            "3": 11.7,
+            "4": 17.0,
+            "5": 52.0,
+            "6": 16.9,
+            "7": 2.4
+          }
+        },
+        "resolve": {
+          "base_rank": 6,
+          "base_score": 669.63,
+          "rank_stability_pct": 53.2,
+          "rank_1_pct": 0.3,
+          "min_rank": 1,
+          "max_rank": 7,
+          "score_p025": 489.63,
+          "score_p975": 811.54,
+          "rank_distribution_pct": {
+            "1": 0.3,
+            "2": 0.2,
+            "3": 20.7,
+            "4": 6.3,
+            "5": 15.4,
+            "6": 53.2,
+            "7": 3.9
+          }
+        },
+        "quicktime": {
+          "base_rank": 7,
+          "base_score": 585.06,
+          "rank_stability_pct": 93.7,
+          "rank_1_pct": 0.0,
+          "min_rank": 4,
+          "max_rank": 7,
+          "score_p025": 435.13,
+          "score_p975": 716.07,
+          "rank_distribution_pct": {
+            "4": 0.3,
+            "5": 1.6,
+            "6": 4.4,
+            "7": 93.7
+          }
+        },
+        "catalyst_browse": {
+          "base_rank": 8,
+          "base_score": 0.0,
+          "rank_stability_pct": 100.0,
+          "rank_1_pct": 0.0,
+          "min_rank": 8,
+          "max_rank": 8,
+          "score_p025": 0.0,
+          "score_p975": 0.0,
+          "rank_distribution_pct": {
+            "8": 100.0
+          }
+        },
+        "catalyst_prepare": {
+          "base_rank": 9,
+          "base_score": 0.0,
+          "rank_stability_pct": 100.0,
+          "rank_1_pct": 0.0,
+          "min_rank": 9,
+          "max_rank": 9,
+          "score_p025": 0.0,
+          "score_p975": 0.0,
+          "rank_distribution_pct": {
+            "9": 100.0
+          }
+        }
+      }
+    },
+    "composite_tracks": {
+      "n_draws": 1000,
+      "concentration": 20.0,
+      "seed": 20260301,
+      "components": {
+        "t1_core_fluency": 0.45,
+        "t2_open_latency": 0.15,
+        "t3_color_fidelity": 0.15,
+        "t4_real_world_stress": 0.1,
+        "t5_interactive_seek": 0.075,
+        "t6_sustained_soak": 0.075
+      },
+      "players": {
+        "framecraft": {
+          "base_rank": 1,
+          "base_score": 443.86,
+          "rank_stability_pct": 99.7,
+          "rank_1_pct": 99.7,
+          "min_rank": 1,
+          "max_rank": 2,
+          "score_p025": 365.51,
+          "score_p975": 546.31,
+          "rank_distribution_pct": {
+            "1": 99.7,
+            "2": 0.3
+          }
+        },
+        "iina": {
+          "base_rank": 2,
+          "base_score": 407.26,
+          "rank_stability_pct": 72.0,
+          "rank_1_pct": 0.0,
+          "min_rank": 2,
+          "max_rank": 5,
+          "score_p025": 331.52,
+          "score_p975": 511.85,
+          "rank_distribution_pct": {
+            "2": 72.0,
+            "3": 23.3,
+            "4": 3.9,
+            "5": 0.8
+          }
+        },
+        "vlc": {
+          "base_rank": 3,
+          "base_score": 401.51,
+          "rank_stability_pct": 65.7,
+          "rank_1_pct": 0.0,
+          "min_rank": 2,
+          "max_rank": 5,
+          "score_p025": 317.54,
+          "score_p975": 511.29,
+          "rank_distribution_pct": {
+            "2": 12.9,
+            "3": 65.7,
+            "4": 17.7,
+            "5": 3.7
+          }
+        },
+        "screen": {
+          "base_rank": 4,
+          "base_score": 373.66,
+          "rank_stability_pct": 52.1,
+          "rank_1_pct": 0.3,
+          "min_rank": 1,
+          "max_rank": 6,
+          "score_p025": 327.83,
+          "score_p975": 420.73,
+          "rank_distribution_pct": {
+            "1": 0.3,
+            "2": 12.8,
+            "3": 7.1,
+            "4": 52.1,
+            "5": 27.2,
+            "6": 0.5
+          }
+        },
+        "assimilate": {
+          "base_rank": 5,
+          "base_score": 361.54,
+          "rank_stability_pct": 67.8,
+          "rank_1_pct": 0.0,
+          "min_rank": 2,
+          "max_rank": 5,
+          "score_p025": 299.12,
+          "score_p975": 461.6,
+          "rank_distribution_pct": {
+            "2": 2.0,
+            "3": 3.9,
+            "4": 26.3,
+            "5": 67.8
+          }
+        },
+        "quicktime": {
+          "base_rank": 6,
+          "base_score": 265.66,
+          "rank_stability_pct": 90.3,
+          "rank_1_pct": 0.0,
+          "min_rank": 5,
+          "max_rank": 7,
+          "score_p025": 191.78,
+          "score_p975": 362.25,
+          "rank_distribution_pct": {
+            "5": 0.5,
+            "6": 90.3,
+            "7": 9.2
+          }
+        },
+        "resolve": {
+          "base_rank": 7,
+          "base_score": 187.47,
+          "rank_stability_pct": 87.2,
+          "rank_1_pct": 0.0,
+          "min_rank": 6,
+          "max_rank": 9,
+          "score_p025": 140.2,
+          "score_p975": 242.3,
+          "rank_distribution_pct": {
+            "6": 9.2,
+            "7": 87.2,
+            "8": 2.7,
+            "9": 0.9
+          }
+        },
+        "catalyst_browse": {
+          "base_rank": 8,
+          "base_score": 79.13,
+          "rank_stability_pct": 96.4,
+          "rank_1_pct": 0.0,
+          "min_rank": 7,
+          "max_rank": 8,
+          "score_p025": 18.22,
+          "score_p975": 184.39,
+          "rank_distribution_pct": {
+            "7": 3.6,
+            "8": 96.4
+          }
+        },
+        "catalyst_prepare": {
+          "base_rank": 9,
+          "base_score": 65.4,
+          "rank_stability_pct": 99.1,
+          "rank_1_pct": 0.0,
+          "min_rank": 8,
+          "max_rank": 9,
+          "score_p025": 15.06,
+          "score_p975": 152.4,
+          "rank_distribution_pct": {
+            "8": 0.9,
+            "9": 99.1
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schema_version": "ASPB-3.0",
+  "title": "Apple Silicon Playback Benchmark (ASPB v3.0) Input & Output Data Contract",
+  "description": "Strict black-box, vendor-neutral measurement contract shared between platform probes (e.g., macos_window_probe_v3.swift), player drivers, orchestrators (run_benchmark_v3.py), and the scoring/reporting engines (scoring_v3.py, report_v3.py). Zero proprietary app internals, zero personal paths, zero embedded media.",
+  "calibration_schema": {
+    "description": "Host hardware baseline H_M produced by calibrate_hardware_v3.py",
+    "required_fields": {
+      "schema_version": "ASPB-3.0",
+      "timestamp_utc": "ISO-8601 UTC string",
+      "hardware": {
+        "arch": "arm64",
+        "chip_brand": "string (e.g. Apple M6)",
+        "cpu_total_cores": "int",
+        "effective_cpu_cores": "float (Super=1.35, Perf=1.0, Eff=0.45)",
+        "cpu_perf_levels": "array of {level, name, physical_cores, weight}",
+        "gpu_cores": "int",
+        "ram_gb": "float",
+        "display_refresh_hz": "float (e.g. 120.0)",
+        "display_edr_headroom": "float (>= 1.0)",
+        "display_colorspace": "string (e.g. Display P3 / sRGB)",
+        "macos_version": "string",
+        "macos_build": "string"
+      },
+      "environment": {
+        "ac_power": "bool",
+        "thermal_state": "string (nominal|fair|serious|critical)",
+        "corpus_volume_read_mbps": "float (F_NOCACHE sequential read MB/s)",
+        "storage_bottleneck_warning": "bool (true if corpus_volume_read_mbps < 1000)"
+      },
+      "capabilities": {
+        "vt_av1_hw": "bool",
+        "ioreport_gpu_energy": "bool",
+        "battery_system_load_mw": "bool"
+      },
+      "baselines": {
+        "idle_system_watts": "float (10s desktop idle SystemLoad W)",
+        "idle_gpu_watts": "float (10s desktop idle IOReport GPU W)",
+        "idle_scstream_gpu_util_pct": "float (idle IOAccelerator util% during 120Hz SCStream capture)",
+        "optical_quant_floor_ms": "float (calibrated CVDisplayLink optical capture quantization noise floor; default 0.5 * 1000 / display_refresh_hz)"
+      },
+      "ceilings": {
+        "vt_h264_mpps": "float",
+        "vt_hevc10_420_mpps": "float",
+        "vt_hevc10_422_mpps": "float",
+        "vt_prores422hq_mpps": "float",
+        "vt_prores4444_mpps": "float",
+        "vt_av1_mpps": "float",
+        "cpu_sw_h264_mpps": "float",
+        "cpu_sw_h264_10b_422_mpps": "float",
+        "cpu_sw_hevc10_422_mpps": "float",
+        "cpu_sw_av1_mpps": "float",
+        "cpu_sw_vp9_mpps": "float",
+        "cpu_sw_mjpeg_mpps": "float",
+        "cpu_sw_dnxhr_mpps": "float",
+        "cpu_sw_dnxhr_444_mpps": "float",
+        "cpu_sw_cfhd_mpps": "float",
+        "cpu_sw_cineform_raw_mpps": "float",
+        "cpu_sw_ffv1_mpps": "float",
+        "cpu_sw_jpeg2000_mpps": "float",
+        "cpu_sw_dcp_j2k_mpps": "float",
+        "cpu_sw_vc2_mpps": "float",
+        "cpu_sw_vc2_12b_mpps": "float",
+        "cpu_sw_utvideo_mpps": "float",
+        "cpu_sw_utvideo_10b_mpps": "float",
+        "metal_rgba16f_lut3d_mpps": "float",
+        "metal_rgba16f_lut3d_ms_per_4k": "float",
+        "disk_seq_read_mbps": "float",
+        "ref_gpu_mj_per_mp": "float (optional calibrated reference GPU energy mJ per megapixel; default 0.35)"
+      },
+      "codec_fps_ceilings": "optional map of clip_id -> {fps_ceil, bottleneck, fps_decode_ceil, fps_gpu_ceil, fps_disk_ceil, avg_frame_mb}"
+    }
+  },
+  "player_measurement_schema": {
+    "description": "Per-player black-box measurement file (raw_v3_<player_id>.json). All 6 tracks are optional and independently scored; a player may supply any subset of tracks. Legacy flat `clips` dict is also auto-ingested into `tracks.t1_core_fluency` for convenience.",
+    "top_level_fields": {
+      "schema_version": "ASPB-3.0",
+      "player_id": "string (e.g. vlc, iina, screen, resolve, quicktime, assimilate, catalyst_browse, catalyst_prepare, framecraft)",
+      "player_name": "string (display name)",
+      "player_version": "string (shipping CFBundleShortVersionString)",
+      "player_profile": "string ('default' or explicit tagged profile e.g. 'rcm_auto')",
+      "launch_method": "string ('shipping_app_bundle' | 'standard_cli')",
+      "measurement_probe": "string ('macos_sck_120hz_v3')",
+      "timestamp_utc": "ISO-8601 UTC string",
+      "idle_phys_footprint_mb": "float (app phys_footprint when open with no clip loaded; used for incremental memory delta)",
+      "tracks": {
+        "t1_core_fluency": {
+          "description": "Map of clip_id -> either a single TrialT1 object or {trials: [TrialT1, ...]}",
+          "trial_fields": {
+            "supported": "bool",
+            "open_status": "string (ok|unsupported|black_screen|frozen|timeout|crash|unverified)",
+            "measurement_method": "string ('optical_barcode_sck_120hz' | 'optical_visual_hash_sck_120hz' — non-optical internal fallbacks are flagged unverified!)",
+            "target_fps": "float",
+            "measured_fps": "float (optical presented FPS)",
+            "sc_capture_fps": "float (actual ScreenCaptureKit stream capture rate Hz)",
+            "frames_expected": "int",
+            "frames_presented": "int",
+            "frames_dropped": "int",
+            "drop_rate": "float [0..1] (barcode monotonic skip rate)",
+            "p50_interval_ms": "float",
+            "p95_jitter_ms": "float (computed strictly over consecutive diff==1 barcode steps)",
+            "p99_jitter_ms": "float (computed strictly over consecutive diff==1 barcode steps)",
+            "max_stall_ms": "float (longest inter-frame gap observed, INCLUDING >1000ms freezes!)",
+            "stalls_over_250ms": "int",
+            "cpu_pct_avg": "float (process-tree % CPU)",
+            "cpu_pct_peak": "float",
+            "phys_footprint_peak_mb": "float (RUSAGE_INFO_V4/V6 ri_phys_footprint peak MiB; preferred over rss_peak_mb)",
+            "phys_footprint_idle_mb": "float (optional per-trial idle baseline MiB)",
+            "rss_peak_mb": "float (fallback if phys_footprint_peak_mb absent)",
+            "gpu_device_util_avg": "float (IOAccelerator Device Utilization %)",
+            "gpu_watts_avg": "float (optional non-sudo libIOReport GPU Energy W)",
+            "system_watts_delta_avg": "float (optional AppleSmartBattery SystemLoad delta W over idle)",
+            "mj_per_frame": "float (optional energy mJ per presented frame)",
+            "thermal_state_peak": "string (nominal|fair|serious|critical)",
+            "patch_rgbs_srgb": "optional list of 12 [R, G, B] float/int sRGB [0..255] sampled from ASPB-PATCH-v3 strip",
+            "gray_ramp_rgbs_srgb": "optional list of 6 [R, G, B] float/int sRGB [0..255] sampled from 6-step gray ramp",
+            "color_delta_e2000_mean": "optional precomputed float mean CIEDE2000",
+            "color_delta_e2000_p95": "optional precomputed float p95 CIEDE2000",
+            "color_gray_neutral_max_de": "optional precomputed float max neutral patch ΔE2000",
+            "color_transfer_rmse": "optional precomputed float [0..1] gray-ramp transfer RMSE",
+            "color_fidelity_mode": "optional fallback string ONLY if patch_rgbs_srgb and color_delta_e2000_mean are both absent",
+            "audio_active": "bool (whether clip audio track played unmuted)",
+            "notes": "string"
+          }
+        },
+        "t2_open_latency": {
+          "description": "Map of clip_id -> {supported: bool, cold_trials: [TrialT2], warm_trials: [TrialT2]}",
+          "trial_fields": {
+            "supported": "bool",
+            "window_appear_ms": "float (t_launch -> player window visible)",
+            "first_nonblack_frame_ms": "float (t_launch -> first decoded non-black frame in SCStream)",
+            "first_motion_ms": "float (t_launch -> second distinct frame / barcode advance in SCStream)",
+            "cache_state": "string ('cold' | 'warm')",
+            "open_status": "string"
+          }
+        },
+        "t3_color_fidelity": {
+          "description": "Map of color_clip_id -> TrialT3 or {trials: [TrialT3]}",
+          "trial_fields": {
+            "supported": "bool",
+            "patch_rgbs_srgb": "list of 12 [R, G, B] in [0..255] (or 6 Macbeth patches for mini-suite)",
+            "gray_ramp_rgbs_srgb": "list of 6 (or 5) [R, G, B] in [0..255]",
+            "reference_patch_rgbs_srgb": "optional custom reference RGBs for real-camera clips (same shape as patch_rgbs_srgb)",
+            "hdr_peak_linear_rgb": "optional [R, G, B] from RGBA16F extended-linear SCStream capture on HDR10/HLG clips",
+            "measured_delta_e2000_mean": "optional precomputed float",
+            "measured_delta_e2000_p95": "optional precomputed float",
+            "gray_neutral_max_de": "optional precomputed float",
+            "transfer_rmse": "optional precomputed float",
+            "auto_log_detected": "optional bool (inferred automatically from ΔE2000 vs flat-LOG reference when patch_rgbs_srgb supplied)"
+          }
+        },
+        "t4_real_world_stress": {
+          "description": "Map of stress_or_track_b_clip_id -> TrialT4 or {trials: [TrialT4]} (includes synthetic VFR/Alpha/Odd-res/Anamorphic/A-V + Track B real camera originals)",
+          "trial_fields": {
+            "all_TrialT1_fields": "inherited",
+            "is_track_b_real_camera": "bool",
+            "audio_present": "optional bool (non-zero audio RMS verified)",
+            "audio_rms_dbfs": "optional float",
+            "av_offset_median_ms": "optional float (pts_audio_peak - pts_video_flash)",
+            "av_offset_jitter_ms": "optional float",
+            "av_cpu_overhead_pct": "optional float (audio ON minus audio OFF CPU%)",
+            "measured_dar": "optional float (optical video viewport width/height for anamorphic DAR check)",
+            "alpha_matte_verified": "optional bool (checkerboard/alpha transparency verified on ProRes 4444)"
+          }
+        },
+        "t5_interactive_seek": {
+          "description": "Map of seek_clip_id -> {supported: bool, seeks: [SeekEvent], shuttle_2x: optional ShuttleResult, shuttle_rev1x: optional ShuttleResult}",
+          "seek_event_fields": {
+            "seek_index": "int",
+            "latency_ms": "float (keydown/input timestamp -> first new barcode frame in 120Hz SCStream)",
+            "target_frame": "optional int",
+            "landed_frame": "optional int",
+            "frame_error": "optional int (abs(landed - target))",
+            "post_seek_delta_e2000": "optional float (macroblock/green-frame corruption check)",
+            "clean_decode": "bool (default true if no corruption)"
+          },
+          "shuttle_fields": {
+            "supported": "bool",
+            "target_speed": "float (e.g. 2.0 or -1.0)",
+            "measured_fps": "float",
+            "monotonic_ratio": "float [0..1]",
+            "p99_jitter_ms": "float"
+          }
+        },
+        "t6_sustained_soak": {
+          "description": "Map of soak_clip_id -> SoakResult",
+          "fields": {
+            "supported": "bool",
+            "duration_s": "float (target 60.0s)",
+            "target_fps": "float",
+            "measured_fps_avg": "float",
+            "fps_first_15s": "float",
+            "fps_last_15s": "float",
+            "p99_jitter_first_15s_ms": "float",
+            "p99_jitter_last_15s_ms": "float",
+            "phys_footprint_start_mb": "float (at t=10s after initial buffer fill)",
+            "phys_footprint_end_mb": "float (at t=60s)",
+            "phys_footprint_peak_mb": "float",
+            "leak_slope_mb_per_min": "optional float (OLS linear regression slope over t in [10s, 60s]; computed automatically from samples_1hz if omitted)",
+            "stalls_over_250ms": "int",
+            "max_stall_ms": "float",
+            "thermal_state_start": "string (nominal|fair|serious|critical)",
+            "thermal_state_peak": "string (nominal|fair|serious|critical)",
+            "gpu_watts_avg": "optional float (IOReport GPU Energy average Watts)",
+            "system_watts_delta_avg": "optional float (AppleSmartBattery SystemLoad delta W over idle)",
+            "mj_per_frame": "optional float (energy mJ/frame)",
+            "samples_1hz": "optional array of {t_s, fps, p99_jitter_ms, phys_footprint_mb, cpu_pct, gpu_watts, system_watts, thermal_state}"
+          }
+        }
+      }
+    }
+  }
+}

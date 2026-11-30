@@ -1,0 +1,3784 @@
+{
+  "schema_version": "aspb-footage-manifest-v3.0",
+  "generated_utc": "2026-11-29T19:45:46Z",
+  "ownership_and_non_redistribution_disclaimer": "This repository contains ZERO video, audio, RAW, or proxy media files. The benchmark maintainers do NOT own, host, mirror, or redistribute any third-party footage listed in this manifest. All third-party media remains the copyright and intellectual property of its respective creators, camera manufacturers, publications, or archives, and is subject to each publisher's original license and terms of use.",
+  "summary": {
+    "total_verified_public_entries": 77,
+    "direct_unrestricted_http": 57,
+    "direct_noncommercial_terms": 2,
+    "browser_gated_waf_or_legacy_ftp": 18,
+    "by_group": {
+      "log_and_camera_originals": 13,
+      "raw_and_camera_proxies": 20,
+      "public_open_downloads": 44
+    }
+  },
+  "entries": [
+    {
+      "id": "sony_a6300_slog3_sgamut3",
+      "group": "log_and_camera_originals",
+      "track_roles": [
+        "T3_log_color",
+        "T4_track_b_multi_codec"
+      ],
+      "title": "Sony A6300 — S-Log3 / S-Gamut3 (AVCHD MTS)",
+      "camera_or_creator": "Sony Alpha A6300 (Optyczne.pl camera review sample)",
+      "attribution": "Sample footage published by Optyczne.pl (https://www.optyczne.pl/). All rights remain with the original creator/publisher.",
+      "public_source_urls": {
+        "direct_download_url": "https://pliki.optyczne.pl/SA6300/filmy/gamma/00019.MTS",
+        "source_page_url": "https://www.optyczne.pl/333.2-Test_aparatu-Sony_A6300_Budowa__jako%C5%9B%C4%87_wykonania_i_funkcjonalno%C5%9B%C4%87.html",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Direct HTTP 200 download verified."
+      },
+      "expected_filename_patterns": [
+        "00019.MTS",
+        "*SLog3-SG3*SonyA6300*.MTS",
+        "*sony-slog3-sgamut3-a6300*.MTS"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "H264",
+        "codec": "h264",
+        "variant_compression": "High",
+        "resolution": "1920x1080",
+        "fps": 25.0,
+        "bit_depth": 8,
+        "pix_fmt": "yuv420p",
+        "bitrate_mbps": 21.4,
+        "duration_sec": 10.944,
+        "frame_count": null,
+        "size_bytes": 29294592,
+        "color_space_transfer": "unspecified",
+        "sha256": "53d601c86d6c333750febfb27c5bbadb2bdd6e24d04328019b3c50ea84d1ae53",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "Sony S-Log3 / S-Gamut3",
+      "is_camera_original": true,
+      "caveats": [
+        "AVCHD MPEG-TS container carries no VUI color transfer/primaries tags (probed as unspecified); LOG profile comes from Optyczne.pl review metadata."
+      ]
+    },
+    {
+      "id": "sony_a6300_slog3_sgamut3_cine",
+      "group": "log_and_camera_originals",
+      "track_roles": [
+        "T3_log_color",
+        "T4_track_b_multi_codec"
+      ],
+      "title": "Sony A6300 — S-Log3 / S-Gamut3.Cine (AVCHD MTS)",
+      "camera_or_creator": "Sony Alpha A6300 (Optyczne.pl camera review sample)",
+      "attribution": "Sample footage published by Optyczne.pl (https://www.optyczne.pl/). All rights remain with the original creator/publisher.",
+      "public_source_urls": {
+        "direct_download_url": "https://pliki.optyczne.pl/SA6300/filmy/gamma/00018.MTS",
+        "source_page_url": "https://www.optyczne.pl/333.2-Test_aparatu-Sony_A6300_Budowa__jako%C5%9B%C4%87_wykonania_i_funkcjonalno%C5%9B%C4%87.html",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Direct HTTP 200 download verified."
+      },
+      "expected_filename_patterns": [
+        "00018.MTS",
+        "*SLog3-SG3Cine*SonyA6300*.MTS",
+        "*sony-slog3-sgamut3cine-a6300*.MTS"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "H264",
+        "codec": "h264",
+        "variant_compression": "High",
+        "resolution": "1920x1080",
+        "fps": 25.0,
+        "bit_depth": 8,
+        "pix_fmt": "yuv420p",
+        "bitrate_mbps": 21.3,
+        "duration_sec": 10.944,
+        "frame_count": null,
+        "size_bytes": 29196288,
+        "color_space_transfer": "unspecified",
+        "sha256": "16af2f9c4f3620fcc8cb11141bf8f8884d5fc1a6b87c5b2010bbb711539d987c",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "Sony S-Log3 / S-Gamut3.Cine",
+      "is_camera_original": true,
+      "caveats": [
+        "AVCHD MPEG-TS container carries no VUI color transfer/primaries tags (probed as unspecified); LOG profile comes from Optyczne.pl review metadata."
+      ]
+    },
+    {
+      "id": "canon_c400_clog2_mxf",
+      "group": "log_and_camera_originals",
+      "track_roles": [
+        "T3_log_color",
+        "T4_track_b_multi_codec"
+      ],
+      "title": "Canon EOS C400 — Canon Log 2 (10-bit 4:2:2 Intra MXF)",
+      "camera_or_creator": "Canon EOS C400 (Optyczne.pl camera review sample)",
+      "attribution": "Sample footage published by Optyczne.pl (https://www.optyczne.pl/). All rights remain with the original creator/publisher.",
+      "public_source_urls": {
+        "direct_download_url": "https://pliki.optyczne.pl/CC400/filmy_przykladowe/CC400_-_film3.MXF",
+        "source_page_url": "https://www.optyczne.pl/97.5-Inne_testy-Canon_EOS_C400_-_test_kamery_Podsumowanie_i_filmy_przyk%C5%82adowe.html",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Direct HTTP 200 download verified."
+      },
+      "expected_filename_patterns": [
+        "CC400_-_film3.MXF",
+        "*CanonLog2*CanonC400*.MXF",
+        "*canon-log2-cinema-gamut-c400*.MXF"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "H264",
+        "codec": "h264",
+        "variant_compression": "High 4:2:2 Intra",
+        "resolution": "3840x2160",
+        "fps": 25.0,
+        "bit_depth": 10,
+        "pix_fmt": "yuv422p10le",
+        "bitrate_mbps": 478.2,
+        "duration_sec": 8.64,
+        "frame_count": null,
+        "size_bytes": 516482608,
+        "color_space_transfer": "bt709",
+        "sha256": "183f38f12b8c46bbd100988cc61c4d0dfbfb5cb9a5ee50075de29ed924d3b9df",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "Canon Log 2 / Cinema Gamut (gamut inferred)",
+      "is_camera_original": true,
+      "caveats": [
+        "Optyczne.pl review identifies the Canon Log 2 curve; Cinema Gamut is inferred from camera preset conventions rather than explicitly confirmed by container metadata."
+      ]
+    },
+    {
+      "id": "canon_c400_clog3_mp4",
+      "group": "log_and_camera_originals",
+      "track_roles": [
+        "T3_log_color",
+        "T4_track_b_multi_codec"
+      ],
+      "title": "Canon EOS C400 — Canon Log 3 (10-bit HEVC MP4)",
+      "camera_or_creator": "Canon EOS C400 (Optyczne.pl camera review sample)",
+      "attribution": "Sample footage published by Optyczne.pl (https://www.optyczne.pl/). All rights remain with the original creator/publisher.",
+      "public_source_urls": {
+        "direct_download_url": "https://pliki.optyczne.pl/CC400/filmy_przykladowe/CC400_-_film4.MP4",
+        "source_page_url": "https://www.optyczne.pl/97.5-Inne_testy-Canon_EOS_C400_-_test_kamery_Podsumowanie_i_filmy_przyk%C5%82adowe.html",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Direct HTTP 200 download verified."
+      },
+      "expected_filename_patterns": [
+        "CC400_-_film4.MP4",
+        "*CanonLog3*CanonC400*.MP4",
+        "*canon-log3-cinema-gamut-c400*.MP4"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "HEVC",
+        "codec": "hevc",
+        "variant_compression": "Main 10",
+        "resolution": "3840x2160",
+        "fps": 50.0,
+        "bit_depth": 10,
+        "pix_fmt": "yuv420p10le",
+        "bitrate_mbps": 143.1,
+        "duration_sec": 8.16,
+        "frame_count": null,
+        "size_bytes": 148968645,
+        "color_space_transfer": "bt709",
+        "sha256": "8f97d421a73abdbb2888ed96e27c03fdda355c4b513a04f621e9a6da9b78e43a",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "Canon Log 3 / Cinema Gamut (gamut inferred)",
+      "is_camera_original": true,
+      "caveats": [
+        "Optyczne.pl review identifies the Canon Log 3 curve; Cinema Gamut is inferred from camera preset conventions rather than explicitly confirmed by container metadata."
+      ]
+    },
+    {
+      "id": "fuji_x100vi_flog_mov",
+      "group": "log_and_camera_originals",
+      "track_roles": [
+        "T3_log_color",
+        "T4_track_b_multi_codec"
+      ],
+      "title": "Fujifilm X100VI — F-Log (10-bit HEVC MOV)",
+      "camera_or_creator": "Fujifilm X100VI (Optyczne.pl camera review sample)",
+      "attribution": "Sample footage published by Optyczne.pl (https://www.optyczne.pl/). All rights remain with the original creator/publisher.",
+      "public_source_urls": {
+        "direct_download_url": "https://pliki.optyczne.pl/FX100VI/filmy_przykladowe/FX100VI_-_film5.MOV",
+        "source_page_url": "https://www.optyczne.pl/92.5-Inne_testy-Fujifilm_X100VI_-_test_trybu_filmowego_Podsumowanie_i_filmy_przyk%C5%82adowe.html",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Direct HTTP 200 download verified."
+      },
+      "expected_filename_patterns": [
+        "FX100VI_-_film5.MOV",
+        "*FLog_FujiX100VI*.MOV",
+        "*fujifilm-flog-fgamut-x100vi*.MOV"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "HEVC",
+        "codec": "hevc",
+        "variant_compression": "Main 10",
+        "resolution": "1920x1080",
+        "fps": 50.0,
+        "bit_depth": 10,
+        "pix_fmt": "yuv420p10le",
+        "bitrate_mbps": 48.4,
+        "duration_sec": 7.0,
+        "frame_count": null,
+        "size_bytes": 49840128,
+        "color_space_transfer": "bt709",
+        "sha256": "5a64fb0abf3bd9b487d3b1adad59723e2aa42a8804cfd22d165d027f8ba64543",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "Fujifilm F-Log / F-Gamut",
+      "is_camera_original": true,
+      "caveats": [
+        "VUI tags report bt709 while camera-specific FFMV/MVTG atoms identify Fujifilm X100VI."
+      ]
+    },
+    {
+      "id": "fuji_x100vi_flog2_mov",
+      "group": "log_and_camera_originals",
+      "track_roles": [
+        "T3_log_color",
+        "T4_track_b_multi_codec"
+      ],
+      "title": "Fujifilm X100VI — F-Log2 (6.2K 10-bit HEVC MOV)",
+      "camera_or_creator": "Fujifilm X100VI (Optyczne.pl camera review sample)",
+      "attribution": "Sample footage published by Optyczne.pl (https://www.optyczne.pl/). All rights remain with the original creator/publisher.",
+      "public_source_urls": {
+        "direct_download_url": "https://pliki.optyczne.pl/FX100VI/filmy_przykladowe/FX100VI_-_film3.MOV",
+        "source_page_url": "https://www.optyczne.pl/92.5-Inne_testy-Fujifilm_X100VI_-_test_trybu_filmowego_Podsumowanie_i_filmy_przyk%C5%82adowe.html",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Direct HTTP 200 download verified."
+      },
+      "expected_filename_patterns": [
+        "FX100VI_-_film3.MOV",
+        "*FLog2_FujiX100VI*.MOV",
+        "*fujifilm-flog2-fgamut-x100vi*.MOV"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "HEVC",
+        "codec": "hevc",
+        "variant_compression": "Main 10",
+        "resolution": "6240x3510",
+        "fps": 25.0,
+        "bit_depth": 10,
+        "pix_fmt": "yuv420p10le",
+        "bitrate_mbps": 191.9,
+        "duration_sec": 10.0,
+        "frame_count": null,
+        "size_bytes": 248265728,
+        "color_space_transfer": "bt709",
+        "sha256": "a980f6e85b198fba7950c28723327538126b583b488772a0b562882e40c1a5af",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "Fujifilm F-Log2 / F-Gamut",
+      "is_camera_original": true,
+      "caveats": [
+        "VUI tags report bt709 while camera-specific FFMV/MVTG atoms identify Fujifilm X100VI."
+      ]
+    },
+    {
+      "id": "fuji_gfx_eterna55_flog2c_vimeo",
+      "group": "log_and_camera_originals",
+      "track_roles": [
+        "T3_log_color",
+        "T4_track_b_multi_codec"
+      ],
+      "title": "Fujifilm GFX ETERNA 55 — probable F-Log2 C (Vimeo transcode)",
+      "camera_or_creator": "Fujifilm GFX ETERNA 55 (Fujifilm Vimeo showcase)",
+      "attribution": "Published on Fujifilm's official Vimeo showcase (https://vimeo.com/showcase/11871022). All rights remain with Fujifilm.",
+      "public_source_urls": {
+        "direct_download_url": null,
+        "source_page_url": "https://vimeo.com/1117253653",
+        "related_urls": [
+          "https://vimeo.com/showcase/11871022"
+        ],
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "web_streaming_page",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Vimeo clip and showcase pages return HTTP 200; no direct raw camera-original URL."
+      },
+      "expected_filename_patterns": [
+        "*FLog2C_FujiGFX*.mp4",
+        "*gfx-eterna55*vimeo*.mp4"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "H264",
+        "codec": "h264",
+        "variant_compression": "High",
+        "resolution": "2880x2160",
+        "fps": 23.976,
+        "bit_depth": 8,
+        "pix_fmt": "yuv420p",
+        "bitrate_mbps": 8.3,
+        "duration_sec": 7.06,
+        "frame_count": null,
+        "size_bytes": 7437552,
+        "color_space_transfer": "bt709",
+        "sha256": "faccdb87266e4566bc329891f7e88b0210c726386571c46c3d39dc34fa900b4e",
+        "sha256_scope": "excerpt_or_derived"
+      },
+      "intended_color_profile": "Probable Fujifilm F-Log2 C / F-Gamut C (unconfirmed)",
+      "is_camera_original": false,
+      "caveats": [
+        "Obtained file is an 8-bit 4:2:0 H.264 Vimeo platform transcode (8.3 Mbps), NOT a camera original.",
+        "Exact LOG profile (F-Log2 C) is probable based on showcase context and is not independently confirmed by container metadata."
+      ]
+    },
+    {
+      "id": "panasonic_s5ii_vlog_mov",
+      "group": "log_and_camera_originals",
+      "track_roles": [
+        "T3_log_color",
+        "T4_track_b_multi_codec"
+      ],
+      "title": "Panasonic Lumix S5 II — V-Log (10-bit HEVC MOV)",
+      "camera_or_creator": "Panasonic Lumix DC-S5M2 (Optyczne.pl camera review sample)",
+      "attribution": "Sample footage published by Optyczne.pl (https://www.optyczne.pl/). All rights remain with the original creator/publisher.",
+      "public_source_urls": {
+        "direct_download_url": "https://pliki.optyczne.pl/PS52/filmy_przykladowe/PS52_-_film5.MOV",
+        "source_page_url": "https://www.optyczne.pl/70.5-Inne_testy-Panasonic_Lumix_S5_II_-_test_trybu_filmowego_Podsumowanie_i_filmy_przyk%C5%82adowe.html",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Direct HTTP 200 download verified."
+      },
+      "expected_filename_patterns": [
+        "PS52_-_film5.MOV",
+        "*VLog_PanasonicS5II*.MOV",
+        "*panasonic-vlog-vgamut-s5ii*.MOV"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "HEVC",
+        "codec": "hevc",
+        "variant_compression": "Main 10",
+        "resolution": "1920x1080",
+        "fps": 25.0,
+        "bit_depth": 10,
+        "pix_fmt": "yuv420p10le",
+        "bitrate_mbps": 71.8,
+        "duration_sec": 11.52,
+        "frame_count": null,
+        "size_bytes": 112461890,
+        "color_space_transfer": "bt709",
+        "sha256": "fd278414d9d98621025830dea0bfbf7aa522a7e20f28fd9d9f3b56bfbd3f001e",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "Panasonic V-Log / V-Gamut",
+      "is_camera_original": true,
+      "caveats": [
+        "VUI reports bt709 while embedded com.panasonic.Semi-Pro.metadata.xml explicitly declares CaptureGamma=V-Log and CaptureGamut=V-Gamut."
+      ]
+    },
+    {
+      "id": "nikon_z8_nlog_mov",
+      "group": "log_and_camera_originals",
+      "track_roles": [
+        "T3_log_color",
+        "T4_track_b_multi_codec"
+      ],
+      "title": "Nikon Z8 — N-Log (10-bit HEVC MOV)",
+      "camera_or_creator": "Nikon Z 8 (Optyczne.pl camera review sample)",
+      "attribution": "Sample footage published by Optyczne.pl (https://www.optyczne.pl/). All rights remain with the original creator/publisher.",
+      "public_source_urls": {
+        "direct_download_url": "https://pliki.optyczne.pl/NZ8/filmy_przykladowe/NZ8_-_film4.MOV",
+        "source_page_url": "https://www.optyczne.pl/85.5-Inne_testy-Nikon_Z8_-_test_trybu_filmowego_Podsumowanie_i_filmy_przyk%C5%82adowe.html",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Direct HTTP 200 download verified."
+      },
+      "expected_filename_patterns": [
+        "NZ8_-_film4.MOV",
+        "*NLog_NikonZ8*.MOV",
+        "*nikon-nlog-bt2020-z8*.MOV"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "HEVC",
+        "codec": "hevc",
+        "variant_compression": "Main 10",
+        "resolution": "1920x1080",
+        "fps": 50.0,
+        "bit_depth": 10,
+        "pix_fmt": "yuv420p10le",
+        "bitrate_mbps": 46.3,
+        "duration_sec": 6.36,
+        "frame_count": null,
+        "size_bytes": 39433582,
+        "color_space_transfer": "bt709",
+        "sha256": "9ac2972a6b3a1ed65106ca1acc535f9e1ca5b71cd7b9bd1545b5bbf9b28ce8f8",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "Nikon N-Log / BT.2020",
+      "is_camera_original": true,
+      "caveats": [
+        "VUI reports bt709 full-range while udta/NCDT/NCTG atom explicitly declares NIKON Z 8 and N-LOG."
+      ]
+    },
+    {
+      "id": "dji_ronin4d_dlog_mov",
+      "group": "log_and_camera_originals",
+      "track_roles": [
+        "T3_log_color",
+        "T4_track_b_multi_codec"
+      ],
+      "title": "DJI Ronin 4D — D-Log (10-bit H.264 MOV)",
+      "camera_or_creator": "DJI Ronin 4D (Optyczne.pl camera review sample)",
+      "attribution": "Sample footage published by Optyczne.pl (https://www.optyczne.pl/). All rights remain with the original creator/publisher.",
+      "public_source_urls": {
+        "direct_download_url": "https://pliki.optyczne.pl/DR4D/filmy_przykladowe/DR4D_-_film9.MOV",
+        "source_page_url": "https://www.optyczne.pl/76.5-Inne_testy-DJI_Ronin_4D_-_test_kamery_Podsumowanie_i_filmy_przyk%C5%82adowe.html",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Direct HTTP 200 download verified."
+      },
+      "expected_filename_patterns": [
+        "DR4D_-_film9.MOV",
+        "*DLog_DJIRonin4D*.MOV",
+        "*dji-dlog-dgamut-ronin4d*.MOV"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "H264",
+        "codec": "h264",
+        "variant_compression": "High 10",
+        "resolution": "2048x1080",
+        "fps": 24.0,
+        "bit_depth": 10,
+        "pix_fmt": "yuv420p10le",
+        "bitrate_mbps": 37.6,
+        "duration_sec": 26.0,
+        "frame_count": null,
+        "size_bytes": 126439870,
+        "color_space_transfer": "bt709",
+        "sha256": "746097e5566d8cbd856b1793f1ddd99ae507c3daa6d1363e620f2fcebede7a44",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "DJI D-Log / D-Gamut",
+      "is_camera_original": true,
+      "caveats": [
+        "VUI reports bt709 while header atom and DJI metadata tracks identify DJI RONIN 4D and D-Log."
+      ]
+    },
+    {
+      "id": "iphone15pro_apple_log_prores",
+      "group": "log_and_camera_originals",
+      "track_roles": [
+        "T3_log_color",
+        "T4_track_b_multi_codec"
+      ],
+      "title": "iPhone 15 Pro — Apple Log ProRes 422 (6s stream-copy excerpt)",
+      "camera_or_creator": "Apple iPhone 15 Pro (YouTube creator test footage on Dropbox)",
+      "attribution": "Creator's YouTube test footage (https://www.youtube.com/watch?v=vBSCCosHa2A) shared via Dropbox. All rights remain with the original creator.",
+      "public_source_urls": {
+        "direct_download_url": "https://www.dropbox.com/scl/fi/a3gmvwqnndzo2e89iiis9/Apple-Log-Test-Footage-ProRes-422.mov?rlkey=w82eod0kvcfc304elu98c1ow4&dl=1",
+        "source_page_url": "https://www.youtube.com/watch?v=vBSCCosHa2A",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http_dropbox",
+        "http_status": 206,
+        "verified_utc": "2026-11-29",
+        "notes": "Direct ranged GET returned QuickTime ftyp/mdat binary header (HTTP 206); YouTube source page HTTP 200."
+      },
+      "expected_filename_patterns": [
+        "Apple-Log-Test-Footage-ProRes-422.mov",
+        "*AppleLog_iPhoneDerived*.mov",
+        "*apple-log-bt2020-camera-original-derived*.mov"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "ProRes",
+        "codec": "prores",
+        "variant_compression": "Standard",
+        "resolution": "3840x2160",
+        "fps": 24.0,
+        "bit_depth": 10,
+        "pix_fmt": "yuv422p10le",
+        "bitrate_mbps": 308.2,
+        "duration_sec": 6.0,
+        "frame_count": null,
+        "size_bytes": 231157795,
+        "color_space_transfer": "bt709",
+        "sha256": "61f8256b9c16df1ec76ad01e414f6a356bddca76ad42f619d750919ee1922a12",
+        "sha256_scope": "excerpt_or_derived"
+      },
+      "intended_color_profile": "Apple Log / BT.2020",
+      "is_camera_original": false,
+      "caveats": [
+        "Reference validation retained a 6-second stream-copy excerpt rather than the full Dropbox original."
+      ]
+    },
+    {
+      "id": "arri_alexa_mini_logc3_prores4444xq",
+      "group": "log_and_camera_originals",
+      "track_roles": [
+        "T3_log_color",
+        "T4_track_b_multi_codec"
+      ],
+      "title": "ARRI ALEXA Mini — LogC3 ProRes 4444 XQ (12-bit MOV)",
+      "camera_or_creator": "ARRI ALEXA Mini (ARRI official camera sample footage)",
+      "attribution": "Official sample footage published by ARRI AG (https://www.arri.com/). All rights remain with ARRI.",
+      "public_source_urls": {
+        "direct_download_url": null,
+        "source_page_url": "https://www.arri.com/en/learn-help/learn-help-camera-system/camera-sample-footage-reference-image",
+        "archive_member_path": null,
+        "legacy_urls": [
+          "ftp://ftp2.arri.de/ALEXA%20Mini/ProRes/M001R00H/M001C001_161207_R00H.mov"
+        ]
+      },
+      "link_audit": {
+        "access_type": "vendor_portal_and_legacy_ftp",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Official ARRI sample page returns HTTP 200 (now links Frame.io web downloads); legacy ftp2.arri.de port 21 times out."
+      },
+      "expected_filename_patterns": [
+        "M001C001_161207_R00H.mov",
+        "*LogC3_AlexaMini*.mov",
+        "*arri-logc3-awg3-alexa-mini*.mov"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "ProRes",
+        "codec": "prores",
+        "variant_compression": "XQ",
+        "resolution": "1920x1080",
+        "fps": 24.0,
+        "bit_depth": 12,
+        "pix_fmt": "yuv444p12le",
+        "bitrate_mbps": 387.2,
+        "duration_sec": 10.583,
+        "frame_count": null,
+        "size_bytes": 528482304,
+        "color_space_transfer": "bt709",
+        "sha256": "489c351c03f188bd1cdbd50e8c8fa8e874237f9d272fe82679765565cbb85f08",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "ARRI LogC3 (EI 800) / ARRI Wide Gamut 3",
+      "is_camera_original": true,
+      "caveats": [
+        "Recorded direct original address uses legacy FTP (`ftp2.arri.de`), which currently times out on port 21 and may require an FTP client if/when online.",
+        "ARRI's current official sample-footage page links newer web-UI (Frame.io) download locations."
+      ]
+    },
+    {
+      "id": "arri_alexa35_logc4_prores4444",
+      "group": "log_and_camera_originals",
+      "track_roles": [
+        "T3_log_color",
+        "T4_track_b_multi_codec"
+      ],
+      "title": "ARRI ALEXA 35 — LogC4 ProRes 4444 (12-bit MXF)",
+      "camera_or_creator": "ARRI ALEXA 35 SUP 1.2 (ARRI official camera sample footage)",
+      "attribution": "Official sample footage published by ARRI AG (https://www.arri.com/). All rights remain with ARRI.",
+      "public_source_urls": {
+        "direct_download_url": null,
+        "source_page_url": "https://www.arri.com/en/learn-help/learn-help-camera-system/camera-sample-footage-reference-image",
+        "archive_member_path": null,
+        "legacy_urls": [
+          "ftp://ftp2.arri.de/ALEXA%2035/SUP_1.2/ProRes/SM0001C013_231013_124925_p12SO.mxf"
+        ]
+      },
+      "link_audit": {
+        "access_type": "vendor_portal_and_legacy_ftp",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Official ARRI sample page returns HTTP 200 (now links Frame.io web downloads); legacy ftp2.arri.de port 21 times out."
+      },
+      "expected_filename_patterns": [
+        "SM0001C013_231013_124925_p12SO.mxf",
+        "*LogC4_Alexa35*.mxf",
+        "*arri-logc4-awg4-alexa35*.mxf"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "ProRes",
+        "codec": "prores",
+        "variant_compression": "4444",
+        "resolution": "2048x1152",
+        "fps": 24.0,
+        "bit_depth": 12,
+        "pix_fmt": "yuv444p12le",
+        "bitrate_mbps": 347.7,
+        "duration_sec": 6.083,
+        "frame_count": null,
+        "size_bytes": 264413268,
+        "color_space_transfer": "bt709",
+        "sha256": "42647b205c201075b0d8edbe73c30585c9171662e2df9b8ec898460622c52c2b",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "ARRI LogC4 / ARRI Wide Gamut 4",
+      "is_camera_original": true,
+      "caveats": [
+        "Recorded direct original address uses legacy FTP (`ftp2.arri.de`), which currently times out on port 21 and may require an FTP client if/when online.",
+        "ARRI's current official sample-footage page links newer web-UI (Frame.io) download locations."
+      ]
+    },
+    {
+      "id": "bmcc6k_hells_kitchen_braw",
+      "group": "raw_and_camera_proxies",
+      "track_roles": [
+        "T4_track_b_raw",
+        "T3_log_color"
+      ],
+      "title": "Blackmagic Cinema Camera 6K — \"Hell's Kitchen\" BRAW 5:1 (brhq)",
+      "camera_or_creator": "Blackmagic Cinema Camera 6K (Blackmagic Design official gallery)",
+      "attribution": "Official sample footage published by Blackmagic Design Pty. Ltd. (https://www.blackmagicdesign.com/). All rights remain with Blackmagic Design.",
+      "public_source_urls": {
+        "direct_download_url": "https://downloads.blackmagicdesign.com/products/blackmagiccinemacamera/gallery/low-light-nyc/20231102-2b0245/hells-kitchen/A001_09151129_C060.braw.zip",
+        "source_page_url": "https://www.blackmagicdesign.com/products/blackmagiccinemacamera/gallery",
+        "archive_member_path": "A001_09151129_C060.braw",
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http_zip",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Direct HTTP 200 application/zip verified."
+      },
+      "expected_filename_patterns": [
+        "A001_09151129_C060.braw",
+        "*brhq*BMCC6K*.braw",
+        "*blackmagic-film-gen5-gallery*.braw"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "Blackmagic_RAW",
+        "codec": "brhq",
+        "variant_compression": "BRAW brhq (5:1) Gen5",
+        "resolution": "4112x2176",
+        "fps": 23.976,
+        "bit_depth": 12,
+        "pix_fmt": "bayer_12b",
+        "bitrate_mbps": 428.3,
+        "duration_sec": 3.17,
+        "frame_count": 76,
+        "size_bytes": 169685293,
+        "color_space_transfer": "blackmagic-film-gen5",
+        "sha256": "a6d78efae696c0702c9702d175a077159aec3bdf94be6aa0b878557f81d95f1d",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "Blackmagic Design Film Gen 5 / Blackmagic Wide Gamut Gen 5",
+      "is_camera_original": true,
+      "caveats": [
+        "Proprietary/patent-gated BRAW bitstream; proprietary/patent-gated bitstream — evaluated strictly via black-box player capability in Track B."
+      ]
+    },
+    {
+      "id": "bmcc6k_hells_kitchen_prores_derived",
+      "group": "raw_and_camera_proxies",
+      "track_roles": [
+        "T3_log_color",
+        "T4_track_b_raw"
+      ],
+      "title": "Blackmagic Cinema Camera 6K — \"Hell's Kitchen\" ProRes 422 HQ (Blackmagic decoder render)",
+      "camera_or_creator": "Derived from Blackmagic Cinema Camera 6K \"Hell's Kitchen\" BRAW via Blackmagic decoder",
+      "attribution": "Derivative test render made locally from Blackmagic Design's \"Hell's Kitchen\" BRAW sample using Blackmagic's decoder. Source copyright remains with Blackmagic Design.",
+      "public_source_urls": {
+        "direct_download_url": "https://downloads.blackmagicdesign.com/products/blackmagiccinemacamera/gallery/low-light-nyc/20231102-2b0245/hells-kitchen/A001_09151129_C060.braw.zip",
+        "source_page_url": "https://www.blackmagicdesign.com/products/blackmagiccinemacamera/gallery",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "derived_from_direct_http_zip",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Source BRAW ZIP returns HTTP 200; ProRes file itself is a local test copy decoded via Blackmagic's decoder."
+      },
+      "expected_filename_patterns": [
+        "*BMDGen5_BMCCDerived*.mov",
+        "*blackmagic-film-gen5-camera-original-derived*.mov"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "ProRes",
+        "codec": "prores",
+        "variant_compression": "HQ",
+        "resolution": "4096x2160",
+        "fps": 23.976,
+        "bit_depth": 10,
+        "pix_fmt": "yuv422p10le",
+        "bitrate_mbps": 737.7,
+        "duration_sec": 3.17,
+        "frame_count": null,
+        "size_bytes": 292284802,
+        "color_space_transfer": "unspecified",
+        "sha256": "c7e3526894f38d338201dceb84f5356a288f4fff400d2b40caee6ed22ea8274d",
+        "sha256_scope": "excerpt_or_derived"
+      },
+      "intended_color_profile": "Blackmagic Design Film Gen 5 / Blackmagic Wide Gamut Gen 5",
+      "is_camera_original": false,
+      "caveats": [
+        "NOT a camera-recorded ProRes original — local ProRes 422 HQ test copy rendered from `A001_09151129_C060.braw` using Blackmagic's decoder (`ColorScienceGen=5`, `Post3DLUT=Disabled`)."
+      ]
+    },
+    {
+      "id": "red_komodox_6k_r3d",
+      "group": "raw_and_camera_proxies",
+      "track_roles": [
+        "T4_track_b_raw",
+        "T3_log_color"
+      ],
+      "title": "RED KOMODO-X 6K — REDCODE RAW RED2 LQ (.R3D)",
+      "camera_or_creator": "RED KOMODO-X 6K S35 (Jijo Sengupta grading lesson sample)",
+      "attribution": "Sample footage shared by Jijo Sengupta for his Skillshare color grading lesson (https://www.skillshare.com/en/classes/cinematic-color-grading-with-rosco-looks-in-davinci-resolve/1009171568). All rights remain with the creator.",
+      "public_source_urls": {
+        "direct_download_url": null,
+        "source_page_url": "https://www.dropbox.com/t/e0Yr2fNW36NFtT51",
+        "related_urls": [
+          "https://www.skillshare.com/en/classes/cinematic-color-grading-with-rosco-looks-in-davinci-resolve/1009171568"
+        ],
+        "archive_member_path": "A003_C016_05242S_001.R3D",
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "web_ui_dropbox_transfer",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Dropbox Transfer web UI returns HTTP 200 (browser required; transfer links can expire); Skillshare class page returns HTTP 403 to CLI clients (WAF/paywall)."
+      },
+      "expected_filename_patterns": [
+        "A003_C016_05242S_001.R3D",
+        "*RED2*KomodoX*.R3D"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "RED_R3D",
+        "codec": "RED2",
+        "variant_compression": "REDCODE RED2 LQ RD4.11",
+        "resolution": "5760x3240",
+        "fps": 24.0,
+        "bit_depth": 12,
+        "pix_fmt": "bayer_12b",
+        "bitrate_mbps": 784.1,
+        "duration_sec": 4.167,
+        "frame_count": 100,
+        "size_bytes": 408399872,
+        "color_space_transfer": "red-log3g10-rwg",
+        "sha256": "97079287dce7059492cff17084987a2c9e0365bc7b136e2fdb3a70e09c36b03b",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "RED Log3G10 / REDWideGamutRGB",
+      "is_camera_original": true,
+      "caveats": [
+        "Distributed via creator's Dropbox Transfer web UI (not a permanent direct CDN link; may expire).",
+        "Skillshare class page returns HTTP 403 to automated HTTP clients (browser/account required).",
+        "RED2 compressed REDCODE bitstream is patent-gated; proprietary/patent-gated bitstream — evaluated strictly via black-box player capability in Track B."
+      ]
+    },
+    {
+      "id": "red_komodox_540p_proxy",
+      "group": "raw_and_camera_proxies",
+      "track_roles": [
+        "T3_log_color",
+        "T4_track_b_raw"
+      ],
+      "title": "RED KOMODO-X — Matching 540p H.264 Proxy (.mov)",
+      "camera_or_creator": "Proxy generated from RED KOMODO-X clip (Jijo Sengupta grading lesson)",
+      "attribution": "Proxy footage shared by Jijo Sengupta via Dropbox Transfer alongside `A003_C016_05242S_001.R3D`. All rights remain with the creator.",
+      "public_source_urls": {
+        "direct_download_url": null,
+        "source_page_url": "https://www.dropbox.com/t/e0Yr2fNW36NFtT51",
+        "related_urls": [
+          "https://www.skillshare.com/en/classes/cinematic-color-grading-with-rosco-looks-in-davinci-resolve/1009171568"
+        ],
+        "archive_member_path": "A003_C016_05242S_001.mov",
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "web_ui_dropbox_transfer",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Same Dropbox Transfer web UI (HTTP 200) and Skillshare class page (HTTP 403 CLI) as parent R3D."
+      },
+      "expected_filename_patterns": [
+        "A003_C016_05242S_001.mov",
+        "*KomodoXProxy*.mov"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "H264",
+        "codec": "h264",
+        "variant_compression": "Main",
+        "resolution": "960x540",
+        "fps": 24.0,
+        "bit_depth": 8,
+        "pix_fmt": "yuv420p",
+        "bitrate_mbps": 2.7,
+        "duration_sec": 4.167,
+        "frame_count": null,
+        "size_bytes": 1385541,
+        "color_space_transfer": "bt709",
+        "sha256": "317e2e1317c7be150c5291a912b2fe78f7ee6d7802183d1518a30003cade8592",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "RED Log3G10 / REDWideGamutRGB (contextual attribution only)",
+      "is_camera_original": false,
+      "caveats": [
+        "8-bit 960x540 H.264 proxy generated by Blackmagic Proxy Generator; NOT a camera original.",
+        "Proxy's precise LOG attribution (Log3G10 / REDWideGamutRGB) is contextual from the paired R3D and is NOT confirmed by file metadata (VUI reports bt709)."
+      ]
+    },
+    {
+      "id": "sony_fx5_xocn_c2_24fps",
+      "group": "raw_and_camera_proxies",
+      "track_roles": [
+        "T4_track_b_raw",
+        "T3_log_color"
+      ],
+      "title": "Sony FX5 — 5K X-OCN C2 23.976fps (.mxf)",
+      "camera_or_creator": "Sony ILME-FX5 (Who Is Matt / Matt Johnson sample footage)",
+      "attribution": "Sample footage shared by Who Is Matt (https://courses.whoismatt.com/download-your-sony-fx5-x-ocn-raw-footage). All rights remain with the creator.",
+      "public_source_urls": {
+        "direct_download_url": "https://files.whoismatt.com/xocn_raw_whoismatt.zip",
+        "source_page_url": "https://courses.whoismatt.com/download-your-sony-fx5-x-ocn-raw-footage",
+        "archive_member_path": "XOCN_RAW_C2_24FPS_WHOISMATT.mxf",
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http_zip",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Direct ZIP (HTTP 200 application/zip) and footage page (HTTP 200) both verified."
+      },
+      "expected_filename_patterns": [
+        "XOCN_RAW_C2_24FPS_WHOISMATT.mxf",
+        "*_C2-*FX5*.mxf",
+        "*_C2-*.mxf"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "Sony_XOCN",
+        "codec": "SBRh",
+        "variant_compression": "X-OCN C2",
+        "resolution": "5016x2824",
+        "fps": 23.976,
+        "bit_depth": 12,
+        "pix_fmt": "bayer_12b",
+        "bitrate_mbps": 373.6,
+        "duration_sec": 17.184,
+        "frame_count": 412,
+        "size_bytes": 802527280,
+        "color_space_transfer": "sony-slog3-sgamut3-cine",
+        "sha256": "695d60e5160b247f61acd15ad7a52158f5add9d9d228f9993dd9d083caecc7e0",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "Sony S-Log3 / S-Gamut3.Cine (scene-linear X-OCN RAW)",
+      "is_camera_original": true,
+      "caveats": [
+        "Complete 412-frame 23.976fps file extracted from `xocn_raw_whoismatt.zip`."
+      ]
+    },
+    {
+      "id": "sony_burano_6k_xocn_lt_clip2",
+      "group": "raw_and_camera_proxies",
+      "track_roles": [
+        "T4_track_b_raw",
+        "T3_log_color"
+      ],
+      "title": "Sony BURANO — 6K X-OCN LT Clip 2 (.mxf)",
+      "camera_or_creator": "Sony BURANO (Sony Cinematography official test footage)",
+      "attribution": "Official test footage published by Sony Corporation via Sony Ci Media Cloud / Sony Cinematography (https://sony-cinematography.com/testfootage/). All rights remain with Sony.",
+      "public_source_urls": {
+        "direct_download_url": null,
+        "source_page_url": "https://sonyipsamarketing.cimediacloud.com/r/Gtcb5tg2V8zF",
+        "related_urls": [
+          "https://sony-cinematography.com/testfootage/"
+        ],
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "web_ui_sony_ci_mediabox",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Sony Ci MediaBox SPA returns HTTP 200 on GET (HTTP 404 on HEAD); requires interactive browser download. Sony catalogue returns HTTP 200."
+      },
+      "expected_filename_patterns": [
+        "BURANO-XOCN-LT-Clip-2.mxf",
+        "*_LT-*Burano*.mxf"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "Sony_XOCN",
+        "codec": "SBRg",
+        "variant_compression": "X-OCN LT",
+        "resolution": "6080x3208",
+        "fps": 24.0,
+        "bit_depth": 12,
+        "pix_fmt": "bayer_12b",
+        "bitrate_mbps": 845.8,
+        "duration_sec": 11.208,
+        "frame_count": 269,
+        "size_bytes": 1185033776,
+        "color_space_transfer": "sony-slog3-sgamut3-cine",
+        "sha256": "d89adb35f619a27b06ab2cdbd7b295ef9989bb51ea6d10c3842d82bcc0e93059",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "Sony S-Log3 / S-Gamut3.Cine (scene-linear X-OCN RAW)",
+      "is_camera_original": true,
+      "caveats": [
+        "Hosted on Sony Ci MediaBox web UI; requires manual download in a web browser (not direct curl/HTTP HEAD compatible)."
+      ]
+    },
+    {
+      "id": "sony_venice_4k_xocn_xt_night_chart",
+      "group": "raw_and_camera_proxies",
+      "track_roles": [
+        "T4_track_b_raw",
+        "T3_log_color"
+      ],
+      "title": "Sony VENICE — 4K X-OCN XT Night/Chart (.mxf)",
+      "camera_or_creator": "Sony VENICE (Sony DMPC official test footage)",
+      "attribution": "Official test footage published by Sony Digital Motion Picture Center (DMPC) via Sony Ci Media Cloud. All rights remain with Sony.",
+      "public_source_urls": {
+        "direct_download_url": null,
+        "source_page_url": "https://dmpc.cimediacloud.com/r/uvMZ3krwJtlj",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "web_ui_sony_ci_mediabox",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Sony Ci MediaBox SPA returns HTTP 200 on GET (HTTP 404 on HEAD); requires interactive browser download."
+      },
+      "expected_filename_patterns": [
+        "A006C010_201031JD.mxf",
+        "*_XT-*VeniceNightChart*.mxf",
+        "*_XT-*.mxf"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "Sony_XOCN",
+        "codec": "SBRe",
+        "variant_compression": "X-OCN XT",
+        "resolution": "4128x2192",
+        "fps": 23.976,
+        "bit_depth": 16,
+        "pix_fmt": "bayer_16b",
+        "bitrate_mbps": 971.5,
+        "duration_sec": 3.003,
+        "frame_count": 72,
+        "size_bytes": 364680752,
+        "color_space_transfer": "sony-slog3-sgamut3-cine",
+        "sha256": "2915dcb788192e22688a4837550bed848ad886c851ba2d3fa51405cb737f8a1c",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "Sony S-Log3 / S-Gamut3.Cine (scene-linear 16-bit X-OCN RAW)",
+      "is_camera_original": true,
+      "caveats": [
+        "Hosted on Sony Ci MediaBox web UI; requires manual download in a web browser."
+      ]
+    },
+    {
+      "id": "sony_venice_4k_xocn_st_fogarty",
+      "group": "raw_and_camera_proxies",
+      "track_roles": [
+        "T4_track_b_raw",
+        "T3_log_color"
+      ],
+      "title": "Sony VENICE — 4K X-OCN ST Ben Fogarty Camera Test (.mxf)",
+      "camera_or_creator": "Sony VENICE (Ben Fogarty / Newsshooter camera test)",
+      "attribution": "Original camera test footage by Ben Fogarty published via Newsshooter (https://www.newsshooter.com/2024/10/13/camera-test-c400-vs-sony-venice-xocn-st-canon-raw-cinema-lite-st/). All rights remain with the creator/publisher.",
+      "public_source_urls": {
+        "direct_download_url": null,
+        "source_page_url": "https://drive.google.com/drive/folders/1EKnVAeSNyY5bve2VLoj1XH8je7Wzig0b",
+        "related_urls": [
+          "https://www.newsshooter.com/2024/10/13/camera-test-c400-vs-sony-venice-xocn-st-canon-raw-cinema-lite-st/"
+        ],
+        "archive_member_path": "A001C005_241003NK.mxf",
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "web_ui_google_drive_folder",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Google Drive folder and Newsshooter article both return HTTP 200; manual selection of A001C005_241003NK.mxf from folder required."
+      },
+      "expected_filename_patterns": [
+        "A001C005_241003NK.mxf",
+        "*_ST-*VeniceFogarty*.mxf"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "Sony_XOCN",
+        "codec": "SBRe",
+        "variant_compression": "X-OCN ST",
+        "resolution": "4128x2192",
+        "fps": 25.0,
+        "bit_depth": 12,
+        "pix_fmt": "bayer_12b",
+        "bitrate_mbps": 695.5,
+        "duration_sec": 8.64,
+        "frame_count": 216,
+        "size_bytes": 751176240,
+        "color_space_transfer": "sony-slog3-sgamut3-cine",
+        "sha256": "796779d86b83e00c8aebee1554230bca6432a5ff0faa2f7cda47b9f680404b5e",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "Sony S-Log3 / S-Gamut3.Cine (scene-linear X-OCN RAW)",
+      "is_camera_original": true,
+      "caveats": [
+        "Distributed inside a public Google Drive folder; select `A001C005_241003NK.mxf` manually in a browser."
+      ]
+    },
+    {
+      "id": "nikon_z8_nraw_highlight4k_nlog",
+      "group": "raw_and_camera_proxies",
+      "track_roles": [
+        "T4_track_b_raw",
+        "T3_log_color"
+      ],
+      "title": "Nikon Z8 — 4K24 N-RAW High Quality N-Log (.NEV + companion Proxy)",
+      "camera_or_creator": "Nikon Z 8 (Nikon Corporation official Z8 N-RAW sample footage)",
+      "attribution": "Official sample footage published by Nikon Corporation (https://nij.nikon.com/cms/sp/movie/z8/feature03/). Non-commercial personal evaluation only per Nikon terms; all rights remain with Nikon.",
+      "public_source_urls": {
+        "direct_download_url": "https://download.nikonimglib.com/archive5/vWtwS00IUL4O05uRqKa95JEmcn45/Highlight4K.zip",
+        "source_page_url": "https://nij.nikon.com/cms/sp/movie/z8/feature03/",
+        "related_urls": [
+          "https://crossgate.nikonimglib.com/dsd_redirect/redirect.do?P=XkUux39&R=OspZW93&L=R2npG05&O=qaqrZ00"
+        ],
+        "archive_member_path": "Highlight4K/Z_8_HighLight_4K24p_NLog.NEV (plus companion Z_8_HighLight_4K24p_NLog_Proxy.MP4)",
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http_zip_noncommercial_terms",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Recovered from official Nikon Z8 feature03 page; redirect resolves to HTTP 200 application/zip (1.55 GB). Contains both N-Log and SDR .NEV files plus both 1080p H.264 companion proxies."
+      },
+      "expected_filename_patterns": [
+        "Z_8_HighLight_4K24p_NLog.NEV",
+        "*NLog_Z8*.NEV"
+      ],
+      "media_metadata": {
+        "kind": "nraw_pair",
+        "codec_folder": "Nikon_NRAW",
+        "codec": "NRAW",
+        "variant_compression": "Nikon N-RAW (TicoRAW HQ)",
+        "resolution": "4140x2330",
+        "fps": 23.976,
+        "bit_depth": 12,
+        "pix_fmt": "bayer_12b",
+        "bitrate_mbps": 694.5,
+        "duration_sec": 10.51,
+        "frame_count": 252,
+        "size_bytes": 912477184,
+        "color_space_transfer": "nikon-nlog-bt2020",
+        "sha256": "9385fa09886fbf2ca97120f1a97d8777ff44b9a5ae4a3ee2167a63b7d72124aa",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "Nikon N-Log / BT.2020 (12-bit TicoRAW N-RAW)",
+      "is_camera_original": true,
+      "caveats": [
+        "Nikon's sample page prohibits commercial use and redistribution; users must download manually after reviewing Nikon's terms.",
+        "Nikon N-RAW uses proprietary/patent-gated intoPIX TicoRAW compression; proprietary/patent-gated bitstream — evaluated strictly via black-box player capability in Track B (with companion 1080p H.264 proxy)."
+      ],
+      "companion_files": [
+        {
+          "filename": "Z_8_HighLight_4K24p_NLog_Proxy.MP4",
+          "role": "official_camera_proxy",
+          "codec": "h264",
+          "resolution": "1920x1080",
+          "fps": 23.976,
+          "size_bytes": 22104818
+        }
+      ]
+    },
+    {
+      "id": "nikon_z8_nraw_highlight4k_sdr",
+      "group": "raw_and_camera_proxies",
+      "track_roles": [
+        "T4_track_b_raw",
+        "T3_log_color"
+      ],
+      "title": "Nikon Z8 — 4K24 N-RAW High Quality SDR/Standard (.NEV + companion Proxy)",
+      "camera_or_creator": "Nikon Z 8 (Nikon Corporation official Z8 N-RAW sample footage)",
+      "attribution": "Official sample footage published by Nikon Corporation (https://nij.nikon.com/cms/sp/movie/z8/feature03/). Non-commercial personal evaluation only per Nikon terms; all rights remain with Nikon.",
+      "public_source_urls": {
+        "direct_download_url": "https://download.nikonimglib.com/archive5/vWtwS00IUL4O05uRqKa95JEmcn45/Highlight4K.zip",
+        "source_page_url": "https://nij.nikon.com/cms/sp/movie/z8/feature03/",
+        "related_urls": [
+          "https://crossgate.nikonimglib.com/dsd_redirect/redirect.do?P=XkUux39&R=OspZW93&L=R2npG05&O=qaqrZ00"
+        ],
+        "archive_member_path": "Highlight4K/Z_8_HighLight_4K24p_SDR.NEV (plus companion Z_8_HighLight_4K24p_SDR_Proxy.MP4)",
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http_zip_noncommercial_terms",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Same official Nikon Highlight4K.zip (HTTP 200 application/zip) as N-Log variant; serves as SDR negative control for N-Log metadata detection."
+      },
+      "expected_filename_patterns": [
+        "Z_8_HighLight_4K24p_SDR.NEV",
+        "*SDR_Z8*.NEV"
+      ],
+      "media_metadata": {
+        "kind": "nraw_pair",
+        "codec_folder": "Nikon_NRAW",
+        "codec": "NRAW",
+        "variant_compression": "Nikon N-RAW (TicoRAW HQ)",
+        "resolution": "4140x2330",
+        "fps": 23.976,
+        "bit_depth": 12,
+        "pix_fmt": "bayer_12b",
+        "bitrate_mbps": 694.5,
+        "duration_sec": 10.135,
+        "frame_count": 243,
+        "size_bytes": 879907840,
+        "color_space_transfer": "rec709",
+        "sha256": "97b6804035d92c21e7f3dca98e411bb26c7c3331172de591a34daa78a439864d",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "Rec.709 / Nikon STANDARD (12-bit TicoRAW N-RAW, SDR negative control)",
+      "is_camera_original": true,
+      "caveats": [
+        "Nikon's sample page prohibits commercial use and redistribution; users must download manually after reviewing Nikon's terms.",
+        "Nikon N-RAW uses proprietary/patent-gated intoPIX TicoRAW compression; proprietary/patent-gated bitstream — evaluated strictly via black-box player capability in Track B (with companion 1080p H.264 proxy)."
+      ],
+      "companion_files": [
+        {
+          "filename": "Z_8_HighLight_4K24p_SDR_Proxy.MP4",
+          "role": "official_camera_proxy",
+          "codec": "h264",
+          "resolution": "1920x1080",
+          "fps": 23.976,
+          "size_bytes": 22787838
+        }
+      ]
+    },
+    {
+      "id": "sony_venice_4k_xocn_st_exp1",
+      "group": "raw_and_camera_proxies",
+      "track_roles": [
+        "T4_track_b_raw",
+        "T3_log_color"
+      ],
+      "title": "Sony VENICE — 4K X-OCN ST Exposure Bracket 1/5 (V001C001_180309HM.mxf)",
+      "camera_or_creator": "Sony VENICE (Alister Chapman / XDCAM-User dynamic range test)",
+      "attribution": "Sample footage published by Alister Chapman on XDCAM-User.com (https://www.xdcam-user.com/2018/03/22/sony-venice-a-close-look-at-the-dynamic-range-and-noise/). All rights remain with Alister Chapman.",
+      "public_source_urls": {
+        "direct_download_url": "https://www.xdcam-user.com/wp-content/uploads/2018/03/Venice-Samples.zip",
+        "source_page_url": "https://www.xdcam-user.com/2018/03/22/sony-venice-a-close-look-at-the-dynamic-range-and-noise/",
+        "archive_member_path": "V001C001_180309HM.mxf",
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "browser_required_waf_403",
+        "http_status": 403,
+        "verified_utc": "2026-11-29",
+        "notes": "Both article and ZIP return HTTP 403 to automated CLI clients (WAF/bot protection); open in a standard web browser to download."
+      },
+      "expected_filename_patterns": [
+        "V001C001_180309HM.mxf",
+        "*VeniceExp1*.mxf"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "Sony_XOCN",
+        "codec": "SBRe",
+        "variant_compression": "X-OCN ST",
+        "resolution": "4128x2192",
+        "fps": 24.0,
+        "bit_depth": 12,
+        "pix_fmt": "bayer_12b",
+        "bitrate_mbps": 669.8,
+        "duration_sec": 0.083,
+        "frame_count": 2,
+        "size_bytes": 6977072,
+        "color_space_transfer": "sony-slog3-sgamut3-cine",
+        "sha256": "fa74c51b6cc2a69630305aa196d20c769fb2d68d56816ac5115a20b2d03157f5",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "Sony S-Log3 / S-Gamut3.Cine (scene-linear X-OCN ST RAW)",
+      "is_camera_original": true,
+      "caveats": [
+        "Short exposure-bracket test file (2 frames in MXF container; part of a 5-clip exposure bracket set, not a full-length playback clip).",
+        "`xdcam-user.com` returns HTTP 403 to automated CLI requests (WAF); manual download via web browser required."
+      ]
+    },
+    {
+      "id": "sony_venice_4k_xocn_st_exp2",
+      "group": "raw_and_camera_proxies",
+      "track_roles": [
+        "T4_track_b_raw",
+        "T3_log_color"
+      ],
+      "title": "Sony VENICE — 4K X-OCN ST Exposure Bracket 2/5 (V001C002_180309KO.mxf)",
+      "camera_or_creator": "Sony VENICE (Alister Chapman / XDCAM-User dynamic range test)",
+      "attribution": "Sample footage published by Alister Chapman on XDCAM-User.com (https://www.xdcam-user.com/2018/03/22/sony-venice-a-close-look-at-the-dynamic-range-and-noise/). All rights remain with Alister Chapman.",
+      "public_source_urls": {
+        "direct_download_url": "https://www.xdcam-user.com/wp-content/uploads/2018/03/Venice-Samples.zip",
+        "source_page_url": "https://www.xdcam-user.com/2018/03/22/sony-venice-a-close-look-at-the-dynamic-range-and-noise/",
+        "archive_member_path": "V001C002_180309KO.mxf",
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "browser_required_waf_403",
+        "http_status": 403,
+        "verified_utc": "2026-11-29",
+        "notes": "Both article and ZIP return HTTP 403 to automated CLI clients (WAF/bot protection); open in a standard web browser to download."
+      },
+      "expected_filename_patterns": [
+        "V001C002_180309KO.mxf",
+        "*VeniceExp2*.mxf"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "Sony_XOCN",
+        "codec": "SBRe",
+        "variant_compression": "X-OCN ST",
+        "resolution": "4128x2192",
+        "fps": 24.0,
+        "bit_depth": 12,
+        "pix_fmt": "bayer_12b",
+        "bitrate_mbps": 669.8,
+        "duration_sec": 0.083,
+        "frame_count": 2,
+        "size_bytes": 6977072,
+        "color_space_transfer": "sony-slog3-sgamut3-cine",
+        "sha256": "3888bcc97fd92249f6ea79cb1f4eee5f3702ce50c51491c17545d1d77d8da463",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "Sony S-Log3 / S-Gamut3.Cine (scene-linear X-OCN ST RAW)",
+      "is_camera_original": true,
+      "caveats": [
+        "Short exposure-bracket test file (2 frames in MXF container; part of a 5-clip exposure bracket set, not a full-length playback clip).",
+        "`xdcam-user.com` returns HTTP 403 to automated CLI requests (WAF); manual download via web browser required."
+      ]
+    },
+    {
+      "id": "sony_venice_4k_xocn_st_exp3",
+      "group": "raw_and_camera_proxies",
+      "track_roles": [
+        "T4_track_b_raw",
+        "T3_log_color"
+      ],
+      "title": "Sony VENICE — 4K X-OCN ST Exposure Bracket 3/5 (V001C003_180309G9.mxf)",
+      "camera_or_creator": "Sony VENICE (Alister Chapman / XDCAM-User dynamic range test)",
+      "attribution": "Sample footage published by Alister Chapman on XDCAM-User.com (https://www.xdcam-user.com/2018/03/22/sony-venice-a-close-look-at-the-dynamic-range-and-noise/). All rights remain with Alister Chapman.",
+      "public_source_urls": {
+        "direct_download_url": "https://www.xdcam-user.com/wp-content/uploads/2018/03/Venice-Samples.zip",
+        "source_page_url": "https://www.xdcam-user.com/2018/03/22/sony-venice-a-close-look-at-the-dynamic-range-and-noise/",
+        "archive_member_path": "V001C003_180309G9.mxf",
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "browser_required_waf_403",
+        "http_status": 403,
+        "verified_utc": "2026-11-29",
+        "notes": "Both article and ZIP return HTTP 403 to automated CLI clients (WAF/bot protection); open in a standard web browser to download."
+      },
+      "expected_filename_patterns": [
+        "V001C003_180309G9.mxf",
+        "*VeniceExp3*.mxf"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "Sony_XOCN",
+        "codec": "SBRe",
+        "variant_compression": "X-OCN ST",
+        "resolution": "4128x2192",
+        "fps": 24.0,
+        "bit_depth": 12,
+        "pix_fmt": "bayer_12b",
+        "bitrate_mbps": 669.8,
+        "duration_sec": 0.083,
+        "frame_count": 2,
+        "size_bytes": 6977072,
+        "color_space_transfer": "sony-slog3-sgamut3-cine",
+        "sha256": "690ab5893414d113855e55906c1b97c0ffccfe7faa8be4ca4edca2679b31a199",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "Sony S-Log3 / S-Gamut3.Cine (scene-linear X-OCN ST RAW)",
+      "is_camera_original": true,
+      "caveats": [
+        "Short exposure-bracket test file (2 frames in MXF container; part of a 5-clip exposure bracket set, not a full-length playback clip).",
+        "`xdcam-user.com` returns HTTP 403 to automated CLI requests (WAF); manual download via web browser required."
+      ]
+    },
+    {
+      "id": "sony_venice_4k_xocn_st_exp4",
+      "group": "raw_and_camera_proxies",
+      "track_roles": [
+        "T4_track_b_raw",
+        "T3_log_color"
+      ],
+      "title": "Sony VENICE — 4K X-OCN ST Exposure Bracket 4/5 (V001C004_180309VP.mxf)",
+      "camera_or_creator": "Sony VENICE (Alister Chapman / XDCAM-User dynamic range test)",
+      "attribution": "Sample footage published by Alister Chapman on XDCAM-User.com (https://www.xdcam-user.com/2018/03/22/sony-venice-a-close-look-at-the-dynamic-range-and-noise/). All rights remain with Alister Chapman.",
+      "public_source_urls": {
+        "direct_download_url": "https://www.xdcam-user.com/wp-content/uploads/2018/03/Venice-Samples.zip",
+        "source_page_url": "https://www.xdcam-user.com/2018/03/22/sony-venice-a-close-look-at-the-dynamic-range-and-noise/",
+        "archive_member_path": "V001C004_180309VP.mxf",
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "browser_required_waf_403",
+        "http_status": 403,
+        "verified_utc": "2026-11-29",
+        "notes": "Both article and ZIP return HTTP 403 to automated CLI clients (WAF/bot protection); open in a standard web browser to download."
+      },
+      "expected_filename_patterns": [
+        "V001C004_180309VP.mxf",
+        "*VeniceExp4*.mxf"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "Sony_XOCN",
+        "codec": "SBRe",
+        "variant_compression": "X-OCN ST",
+        "resolution": "4128x2192",
+        "fps": 24.0,
+        "bit_depth": 12,
+        "pix_fmt": "bayer_12b",
+        "bitrate_mbps": 669.8,
+        "duration_sec": 0.083,
+        "frame_count": 2,
+        "size_bytes": 6977072,
+        "color_space_transfer": "sony-slog3-sgamut3-cine",
+        "sha256": "d2f59235728255b2aa0740e69dbf6052be94d4ddd6bcd51d1689c9b7920a72ac",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "Sony S-Log3 / S-Gamut3.Cine (scene-linear X-OCN ST RAW)",
+      "is_camera_original": true,
+      "caveats": [
+        "Short exposure-bracket test file (2 frames in MXF container; part of a 5-clip exposure bracket set, not a full-length playback clip).",
+        "`xdcam-user.com` returns HTTP 403 to automated CLI requests (WAF); manual download via web browser required."
+      ]
+    },
+    {
+      "id": "sony_venice_4k_xocn_st_exp5",
+      "group": "raw_and_camera_proxies",
+      "track_roles": [
+        "T4_track_b_raw",
+        "T3_log_color"
+      ],
+      "title": "Sony VENICE — 4K X-OCN ST Exposure Bracket 5/5 (V001C005_180309QD.mxf)",
+      "camera_or_creator": "Sony VENICE (Alister Chapman / XDCAM-User dynamic range test)",
+      "attribution": "Sample footage published by Alister Chapman on XDCAM-User.com (https://www.xdcam-user.com/2018/03/22/sony-venice-a-close-look-at-the-dynamic-range-and-noise/). All rights remain with Alister Chapman.",
+      "public_source_urls": {
+        "direct_download_url": "https://www.xdcam-user.com/wp-content/uploads/2018/03/Venice-Samples.zip",
+        "source_page_url": "https://www.xdcam-user.com/2018/03/22/sony-venice-a-close-look-at-the-dynamic-range-and-noise/",
+        "archive_member_path": "V001C005_180309QD.mxf",
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "browser_required_waf_403",
+        "http_status": 403,
+        "verified_utc": "2026-11-29",
+        "notes": "Both article and ZIP return HTTP 403 to automated CLI clients (WAF/bot protection); open in a standard web browser to download."
+      },
+      "expected_filename_patterns": [
+        "V001C005_180309QD.mxf",
+        "*VeniceExp5*.mxf"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "Sony_XOCN",
+        "codec": "SBRe",
+        "variant_compression": "X-OCN ST",
+        "resolution": "4128x2192",
+        "fps": 24.0,
+        "bit_depth": 12,
+        "pix_fmt": "bayer_12b",
+        "bitrate_mbps": 669.8,
+        "duration_sec": 0.083,
+        "frame_count": 2,
+        "size_bytes": 6977072,
+        "color_space_transfer": "sony-slog3-sgamut3-cine",
+        "sha256": "68139f2402713e86d4f42a58ca002523834d9bd4eaa1eb2d8353bca6048539d6",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "Sony S-Log3 / S-Gamut3.Cine (scene-linear X-OCN ST RAW)",
+      "is_camera_original": true,
+      "caveats": [
+        "Short exposure-bracket test file (2 frames in MXF container; part of a 5-clip exposure bracket set, not a full-length playback clip).",
+        "`xdcam-user.com` returns HTTP 403 to automated CLI requests (WAF); manual download via web browser required."
+      ]
+    },
+    {
+      "id": "ursa_broadcast_g2_6k_braw",
+      "group": "raw_and_camera_proxies",
+      "track_roles": [
+        "T4_track_b_raw",
+        "T3_log_color"
+      ],
+      "title": "Blackmagic URSA Broadcast G2 — 6K BRAW (A001_07172203_C358)",
+      "camera_or_creator": "Blackmagic URSA Broadcast G2 (Blackmagic Design official sample)",
+      "attribution": "Official sample footage published by Blackmagic Design Pty. Ltd. (https://www.blackmagicdesign.com/products/blackmagiccinemacamera/blackmagicraw). All rights remain with Blackmagic Design.",
+      "public_source_urls": {
+        "direct_download_url": "https://downloads.blackmagicdesign.com/products/blackmagicursabroadcastg2/braw/A001_07172203_C358.zip",
+        "source_page_url": "https://www.blackmagicdesign.com/products/blackmagiccinemacamera/blackmagicraw",
+        "archive_member_path": "A001_07172203_C358.braw",
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http_zip",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Direct HTTP 200 application/zip verified (430,281,366 B archive; 444,891,629 B extracted .braw)."
+      },
+      "expected_filename_patterns": [
+        "A001_07172203_C358.braw",
+        "A001_07172203_C358.zip"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "Blackmagic_RAW",
+        "codec": "braw",
+        "variant_compression": "Blackmagic RAW 6K (Gen 5 Film)",
+        "resolution": "6144x2560",
+        "fps": 23.976,
+        "bit_depth": 12,
+        "pix_fmt": "bayer_12b",
+        "bitrate_mbps": null,
+        "duration_sec": 9.176,
+        "frame_count": 220,
+        "size_bytes": 444891629,
+        "color_space_transfer": "blackmagic-film-gen5",
+        "sha256": "2ddeb8d665327c50409f122de64a820febe5aac23ebc15e0978795dff3142322",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "Blackmagic Design Film Gen 5 / Blackmagic Wide Gamut Gen 5",
+      "is_camera_original": true,
+      "caveats": [
+        "Proprietary/patent-gated BRAW bitstream."
+      ]
+    },
+    {
+      "id": "dji_inspire3_8k60_prores_raw",
+      "group": "raw_and_camera_proxies",
+      "track_roles": [
+        "T4_track_b_raw",
+        "T3_log_color"
+      ],
+      "title": "DJI Inspire 3 — 8K/60 Apple ProRes RAW (nature11-A005C0032_230327_4U1Q.MOV)",
+      "camera_or_creator": "DJI Inspire 3 / Zenmuse X9-8K Air (DJI official sample footage)",
+      "attribution": "Official sample footage published by SZ DJI Technology Co., Ltd. (https://www.dji.com/mobile/inspire-3/samples). All rights remain with DJI.",
+      "public_source_urls": {
+        "direct_download_url": "https://terra-1-g.djicdn.com/851d20f7b9f64838a34cd02351370894/630sample/nature11-A005C0032_230327_4U1Q.MOV",
+        "source_page_url": "https://www.dji.com/mobile/inspire-3/samples",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Direct DJI CDN HTTP 200 video/quicktime (~13 GB original) and DJI sample page HTTP 200 both verified."
+      },
+      "expected_filename_patterns": [
+        "nature11-A005C0032_230327_4U1Q.MOV",
+        "*Inspire3*ProResRAW*.MOV"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "ProRes_RAW",
+        "codec": "prores_raw",
+        "variant_compression": "8K/60 Apple ProRes RAW",
+        "resolution": "8192x4320",
+        "fps": 59.94,
+        "bit_depth": 12,
+        "pix_fmt": "bayer_12b",
+        "bitrate_mbps": null,
+        "duration_sec": null,
+        "frame_count": null,
+        "size_bytes": null,
+        "color_space_transfer": "dji-dlog-dgamut",
+        "sha256": null,
+        "sha256_scope": null
+      },
+      "intended_color_profile": "DJI D-Log / D-Gamut (Apple ProRes RAW)",
+      "is_camera_original": true,
+      "caveats": [
+        "Reference validation retained only a 1-frame stream-copy excerpt, not the complete ~13 GB original file."
+      ]
+    },
+    {
+      "id": "sony_fx5_xocn_c2_60fps_opengate",
+      "group": "raw_and_camera_proxies",
+      "track_roles": [
+        "T4_track_b_raw",
+        "T3_log_color"
+      ],
+      "title": "Sony FX5 — 5K Open-Gate X-OCN C2 59.94fps (partial local acquisition)",
+      "camera_or_creator": "Sony ILME-FX5 (Who Is Matt / Matt Johnson sample footage)",
+      "attribution": "Sample footage shared by Who Is Matt (https://courses.whoismatt.com/download-your-sony-fx5-x-ocn-raw-footage). All rights remain with the creator.",
+      "public_source_urls": {
+        "direct_download_url": "https://files.whoismatt.com/xocn_raw_whoismatt.zip",
+        "source_page_url": "https://courses.whoismatt.com/download-your-sony-fx5-x-ocn-raw-footage",
+        "archive_member_path": "XOCN_RAW_C2_OPENGATE_60FPS_WHOISMATT.mxf",
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http_zip",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Direct ZIP HTTP 200 application/zip verified; full file is inside archive."
+      },
+      "expected_filename_patterns": [
+        "XOCN_RAW_C2_OPENGATE_60FPS_WHOISMATT.mxf",
+        "XOCN_RAW_C2_OPENGATE_60FPS_WHOISMATT.mxf.partial"
+      ],
+      "media_metadata": {
+        "kind": "partial_file",
+        "codec_folder": "Sony_XOCN",
+        "codec": "SBRh",
+        "variant_compression": "X-OCN C2 Open Gate 5K 3:2 59.94fps (partial 64 MiB)",
+        "resolution": "5016x3344",
+        "fps": 59.94,
+        "bit_depth": 16,
+        "pix_fmt": "bayer_16b",
+        "bitrate_mbps": null,
+        "duration_sec": 0.484,
+        "frame_count": 29,
+        "declared_frame_count": 960,
+        "size_bytes": 67108864,
+        "color_space_transfer": "sony-slog3-sgamut3-cine",
+        "sha256": "5dbb36b5de166fbb3bd19b8fa10abc3d2a2d291c09384df78d8cd65675d2052f",
+        "sha256_scope": "partial_prefix"
+      },
+      "intended_color_profile": "Sony S-Log3 / S-Gamut3.Cine (scene-linear X-OCN RAW)",
+      "is_camera_original": true,
+      "caveats": [
+        "The archive contains both 24fps and 60fps open-gate X-OCN C2 clips; reference validation notes recorded a partial acquisition (first 64 MiB / 29 frames) of the 60fps open-gate version."
+      ]
+    },
+    {
+      "id": "sony_burano_8k_xocn_lt_clip4",
+      "group": "raw_and_camera_proxies",
+      "track_roles": [
+        "T4_track_b_raw",
+        "T3_log_color"
+      ],
+      "title": "Sony BURANO — 8K X-OCN LT Clip 4 (first 128 MiB prefix)",
+      "camera_or_creator": "Sony BURANO (Sony Cinematography official test footage)",
+      "attribution": "Official test footage published by Sony Corporation via Sony Ci Media Cloud. All rights remain with Sony.",
+      "public_source_urls": {
+        "direct_download_url": null,
+        "source_page_url": "https://sonyipsamarketing.cimediacloud.com/r/1YGTBzmit5h2",
+        "related_urls": [
+          "https://sony-cinematography.com/testfootage/"
+        ],
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "web_ui_sony_ci_mediabox",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Sony Ci MediaBox SPA returns HTTP 200 on GET (HTTP 404 on HEAD); interactive browser download required."
+      },
+      "expected_filename_patterns": [
+        "BURANO Clip 4*.mxf*",
+        "*burano-8k-lt*/*.mxf*"
+      ],
+      "media_metadata": {
+        "kind": "prefix_file",
+        "codec_folder": "Sony_XOCN",
+        "codec": "SBRg",
+        "variant_compression": "X-OCN LT 8K (first 128 MiB prefix)",
+        "resolution": "8640x4876",
+        "fps": 23.976,
+        "bit_depth": 16,
+        "pix_fmt": "bayer_16b",
+        "bitrate_mbps": null,
+        "duration_sec": 0.584,
+        "frame_count": 14,
+        "declared_frame_count": 388,
+        "size_bytes": 134217728,
+        "color_space_transfer": "sony-slog3-sgamut3-cine",
+        "sha256": "f6136dae9dc0bb14793ea4e15594f9d4c385079f971b17a18c7c38412b5031ba",
+        "sha256_scope": "partial_prefix"
+      },
+      "intended_color_profile": "Sony S-Log3 / S-Gamut3.Cine (scene-linear X-OCN RAW)",
+      "is_camera_original": true,
+      "caveats": [
+        "Reference validation acquired only the first 128 MiB byte prefix (14 decodable frames of 388 declared), not the complete clip.",
+        "Hosted on Sony Ci MediaBox web UI; interactive browser download required."
+      ]
+    },
+    {
+      "id": "sony_venice_6k_xocn_xt_night",
+      "group": "raw_and_camera_proxies",
+      "track_roles": [
+        "T4_track_b_raw",
+        "T3_log_color"
+      ],
+      "title": "Sony VENICE — 6K X-OCN XT Night Exterior (first 128 MiB prefix)",
+      "camera_or_creator": "Sony VENICE (Sony DMPC official test footage)",
+      "attribution": "Official test footage published by Sony Digital Motion Picture Center (DMPC) via Sony Ci Media Cloud. All rights remain with Sony.",
+      "public_source_urls": {
+        "direct_download_url": null,
+        "source_page_url": "https://dmpc.cimediacloud.com/r/HXpREBe0nagL",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "web_ui_sony_ci_mediabox",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Sony Ci MediaBox SPA returns HTTP 200 on GET (HTTP 404 on HEAD); interactive browser download required."
+      },
+      "expected_filename_patterns": [
+        "A006C004_201031PG*.mxf*"
+      ],
+      "media_metadata": {
+        "kind": "prefix_file",
+        "codec_folder": "Sony_XOCN",
+        "codec": "SBRe",
+        "variant_compression": "X-OCN XT 6K (first 128 MiB prefix)",
+        "resolution": "6080x3224",
+        "fps": 23.976,
+        "bit_depth": 16,
+        "pix_fmt": "bayer_16b",
+        "bitrate_mbps": null,
+        "duration_sec": 0.501,
+        "frame_count": 12,
+        "declared_frame_count": 542,
+        "size_bytes": 134217728,
+        "color_space_transfer": "sony-slog3-sgamut3-cine",
+        "sha256": "baca640fff3716c4390216d5905172dc3bd06c7c2a609c280547303bf92ee120",
+        "sha256_scope": "partial_prefix"
+      },
+      "intended_color_profile": "Sony S-Log3 / S-Gamut3.Cine (scene-linear X-OCN RAW)",
+      "is_camera_original": true,
+      "caveats": [
+        "Reference validation acquired only the first 128 MiB byte prefix (12 decodable frames of 542 declared), not the complete clip.",
+        "Hosted on Sony Ci MediaBox web UI; interactive browser download required."
+      ]
+    },
+    {
+      "id": "dl_360_dji_osmo360_1920x1920_100fps_hevc_dualtrack_60mbps_10bit_bt709_waimtr",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_360_spherical"
+      ],
+      "title": "360 Spherical — DJI Osmo 360 (.osv) Dual-Track 1920x1920 100fps HEVC 10-bit + djmd Gyro",
+      "camera_or_creator": "DJI Osmo 360 (Hugging Face dataset TadReamk/osmo360-the-wai)",
+      "attribution": "Public dataset sample hosted on Hugging Face (TadReamk/osmo360-the-wai). All rights remain with the dataset author.",
+      "public_source_urls": {
+        "direct_download_url": "https://huggingface.co/datasets/TadReamk/osmo360-the-wai/resolve/main/the_wai_MTR.OSV",
+        "source_page_url": "https://huggingface.co/datasets/TadReamk/osmo360-the-wai",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "360_DJI_Osmo360_1920x1920_100fps_HEVC-DualTrack-60Mbps_10bit_BT709_WaiMTR.osv",
+        "the_wai_MTR.OSV"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "360_Spherical",
+        "codec": "hevc",
+        "variant_compression": "DJI Osmo 360 (.osv) Dual-Track 1920x1920 100fps HEVC 10-bit + djmd Gyro",
+        "resolution": "1920x1920",
+        "fps": 100.0,
+        "bit_depth": 10,
+        "pix_fmt": "yuv420p10le",
+        "bitrate_mbps": 59.938,
+        "duration_sec": 33.429,
+        "frame_count": 3340,
+        "size_bytes": 506404303,
+        "color_space_transfer": "bt709",
+        "sha256": "69a1b0ef6f4f094c283e5086ec919a672a79461173dc75bc02cfb9b77a55efa0",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "bt709",
+      "is_camera_original": true,
+      "caveats": [
+        "360° spherical camera footage (360° spherical projection sample for Track T4 spherical edge-case testing)."
+      ]
+    },
+    {
+      "id": "dl_360_eac_3600x2160_30fps_vp8_6_1mbps_8bit_wikimediacoriolis",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_360_spherical"
+      ],
+      "title": "360 Spherical — Equi-Angular Cubemap (EAC) 3600x2160 30fps VP8 WebM",
+      "camera_or_creator": "Wikimedia Commons contributor (360° VR sample)",
+      "attribution": "Publicly licensed media from Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Coriolis_on_the_Playground_%28360VR%29.webm). Verify individual CC license on the Wikimedia file page.",
+      "public_source_urls": {
+        "direct_download_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Coriolis_on_the_Playground_%28360VR%29.webm",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Coriolis_on_the_Playground_%28360VR%29.webm",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "360_EAC_3600x2160_30fps_VP8-6.1Mbps_8bit_WikimediaCoriolis.webm",
+        "Coriolis_on_the_Playground_%28360VR%29.webm"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "360_Spherical",
+        "codec": "vp8",
+        "variant_compression": "Equi-Angular Cubemap (EAC) 3600x2160 30fps VP8 WebM",
+        "resolution": "3600x2160",
+        "fps": 30.0,
+        "bit_depth": 8,
+        "pix_fmt": "yuv420p",
+        "bitrate_mbps": 6.114,
+        "duration_sec": 70.057,
+        "frame_count": null,
+        "size_bytes": 53543674,
+        "color_space_transfer": "unspecified",
+        "sha256": "deb9eaf9278ae31596f2a76964dc1f1d18c1e9232ef5f3658d547a1ba4283557",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "unspecified",
+      "is_camera_original": true,
+      "caveats": [
+        "360° spherical footage (360° spherical projection sample for Track T4 spherical edge-case testing)."
+      ]
+    },
+    {
+      "id": "dl_360_equirect_1920x960_29_97fps_h264_16mbps_8bit_ricohthetas",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_360_spherical"
+      ],
+      "title": "360 Spherical — Ricoh Theta S Equirectangular 1920x960 29.97fps H.264 MP4",
+      "camera_or_creator": "Zenodo Format Exemplars dataset (record 21611765)",
+      "attribution": "Published on Zenodo record 21611765 (format-exemplars.zip). All rights and license terms per the Zenodo record.",
+      "public_source_urls": {
+        "direct_download_url": "https://zenodo.org/api/records/21611765/files/format-exemplars.zip/content",
+        "source_page_url": "https://zenodo.org/records/21611765",
+        "archive_member_path": "format-exemplars/R0012328_st_060-120s.MP4",
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "browser_required_waf_403",
+        "http_status": 403,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 403 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "360_Equirect_1920x960_29.97fps_H264-16Mbps_8bit_RicohThetaS.mp4",
+        "R0012328_st_060-120s.MP4"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "360_Spherical",
+        "codec": "h264",
+        "variant_compression": "Ricoh Theta S Equirectangular 1920x960 29.97fps H.264 MP4",
+        "resolution": "1920x960",
+        "fps": 29.97,
+        "bit_depth": 8,
+        "pix_fmt": "yuvj420p",
+        "bitrate_mbps": 15.802,
+        "duration_sec": 60.022,
+        "frame_count": 1827,
+        "size_bytes": 121415022,
+        "color_space_transfer": "unspecified",
+        "sha256": "b97c912e72e7bc1652ecc5b90a2692b741eb114bdbd0c359fc66f6cdcb25ea09",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "unspecified",
+      "is_camera_original": true,
+      "caveats": [
+        "Direct Zenodo `/api/.../content` endpoint returned HTTP 403 to automated CLI curl during audit; Zenodo record page (`https://zenodo.org/records/21611765`) returns HTTP 200 for browser download.",
+        "360° spherical camera footage (360° spherical projection sample for Track T4 spherical edge-case testing)."
+      ]
+    },
+    {
+      "id": "dl_360_equirect_2560x1280_59_94fps_vp9_27mbps_8bit_wikimediawaterfall",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_360_spherical"
+      ],
+      "title": "360 Spherical — Equirectangular 2560x1280 60fps VP9 WebM",
+      "camera_or_creator": "Wikimedia Commons contributor (360° VR sample)",
+      "attribution": "Publicly licensed media from Wikimedia Commons (https://commons.wikimedia.org/wiki/File:20180407_132600_Ess-Na-Crub_Waterfall.webm). Verify individual CC license on the Wikimedia file page.",
+      "public_source_urls": {
+        "direct_download_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/20180407_132600_Ess-Na-Crub_Waterfall.webm",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:20180407_132600_Ess-Na-Crub_Waterfall.webm",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "20180407_132600_Ess-Na-Crub_Waterfall.webm",
+        "360_Equirect_2560x1280_59.94fps_VP9-27Mbps_8bit_WikimediaWaterfall.webm"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "360_Spherical",
+        "codec": "vp9",
+        "variant_compression": "Equirectangular 2560x1280 60fps VP9 WebM",
+        "resolution": "2560x1280",
+        "fps": 59.94,
+        "bit_depth": 8,
+        "pix_fmt": "yuv420p",
+        "bitrate_mbps": 26.545,
+        "duration_sec": 10.013,
+        "frame_count": null,
+        "size_bytes": 33224194,
+        "color_space_transfer": "unspecified",
+        "sha256": "e2e0d496646e81dcf95c41eb11058f2289290db895705fc35560da45bb18a9ca",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "unspecified",
+      "is_camera_original": true,
+      "caveats": [
+        "360° spherical footage (360° spherical projection sample for Track T4 spherical edge-case testing)."
+      ]
+    },
+    {
+      "id": "dl_360_insta360x3_2880x2880_29_97fps_h264_fisheye_60mbps_8bit_bt709_zenodo",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_360_spherical"
+      ],
+      "title": "360 Spherical — Insta360 X3 (.insv) 2880x2880 29.97fps Fisheye (Real Camera)",
+      "camera_or_creator": "Zenodo Format Exemplars dataset (record 21611765)",
+      "attribution": "Published on Zenodo record 21611765 (format-exemplars.zip). All rights and license terms per the Zenodo record.",
+      "public_source_urls": {
+        "direct_download_url": "https://zenodo.org/api/records/21611765/files/format-exemplars.zip/content",
+        "source_page_url": "https://zenodo.org/records/21611765",
+        "archive_member_path": "format-exemplars/VID_20231218_150323_00_022.insv",
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "browser_required_waf_403",
+        "http_status": 403,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 403 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "360_Insta360X3_2880x2880_29.97fps_H264-Fisheye-60Mbps_8bit_BT709_Zenodo.insv",
+        "VID_20231218_150323_00_022.insv"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "360_Spherical",
+        "codec": "h264",
+        "variant_compression": "Insta360 X3 (.insv) 2880x2880 29.97fps Fisheye (Real Camera)",
+        "resolution": "2880x2880",
+        "fps": 29.97,
+        "bit_depth": 8,
+        "pix_fmt": "yuvj420p",
+        "bitrate_mbps": 59.947,
+        "duration_sec": 60.327,
+        "frame_count": 1808,
+        "size_bytes": 464299277,
+        "color_space_transfer": "bt709",
+        "sha256": "8c53b316f7ae90deed96614f7194a0b24663ccdb72a73b6086238a5be2d9ff51",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "bt709",
+      "is_camera_original": true,
+      "caveats": [
+        "Direct Zenodo `/api/.../content` endpoint returned HTTP 403 to automated CLI curl during audit; Zenodo record page (`https://zenodo.org/records/21611765`) returns HTTP 200 for browser download.",
+        "360° spherical camera footage (360° spherical projection sample for Track T4 spherical edge-case testing)."
+      ]
+    },
+    {
+      "id": "dl_av1_3840x2160_60fps_main_420_15mbps_8bit_sdr_cityhall",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_multi_codec"
+      ],
+      "title": "AV1 — 8-bit 4:2:0 Main SDR",
+      "camera_or_creator": "PhotoPrism open format test video library",
+      "attribution": "Public test sample hosted by PhotoPrism (https://dl.photoprism.app/samples/). All rights remain with the respective copyright holders.",
+      "public_source_urls": {
+        "direct_download_url": "https://dl.photoprism.app/samples/Formats/Video/AV1/CityHall_3840x2160.webm",
+        "source_page_url": "https://dl.photoprism.app/samples/Formats/Video/",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "AV1_3840x2160_60fps_Main-420-15Mbps_8bit_SDR_CityHall.webm",
+        "CityHall_3840x2160.webm"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "AV1",
+        "codec": "av1",
+        "variant_compression": "8-bit 4:2:0 Main SDR",
+        "resolution": "3840x2160",
+        "fps": 60.0,
+        "bit_depth": 8,
+        "pix_fmt": "yuv420p",
+        "bitrate_mbps": 15.073,
+        "duration_sec": 9.983,
+        "frame_count": null,
+        "size_bytes": 18809864,
+        "color_space_transfer": "unspecified",
+        "sha256": "4c0cb0b2ae4f5bb17369dbac7dea49e5f173d684b1f0500aa80bc980f993b526",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "unspecified",
+      "is_camera_original": false,
+      "caveats": []
+    },
+    {
+      "id": "dl_av1_3840x2160_60fps_main10_420_40mbps_10bit_bt709_jellyfin",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_multi_codec"
+      ],
+      "title": "AV1 — 10-bit 4:2:0 Main SDR 40Mbps",
+      "camera_or_creator": "Jellyfin Project official test video repository",
+      "attribution": "Public test video hosted by the Jellyfin Project (https://repo.jellyfin.org/test-videos/). All rights remain with the original creators/Jellyfin.",
+      "public_source_urls": {
+        "direct_download_url": "https://repo.jellyfin.org/test-videos/SDR/AV1/Test%20Jellyfin%204K%20AV1%2010bit%2040M.mp4",
+        "source_page_url": "https://repo.jellyfin.org/test-videos/",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "AV1_3840x2160_60fps_Main10-420-40Mbps_10bit_BT709_Jellyfin.mp4",
+        "Test%20Jellyfin%204K%20AV1%2010bit%2040M.mp4"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "AV1",
+        "codec": "av1",
+        "variant_compression": "10-bit 4:2:0 Main SDR 40Mbps",
+        "resolution": "3840x2160",
+        "fps": 60.0,
+        "bit_depth": 10,
+        "pix_fmt": "yuv420p10le",
+        "bitrate_mbps": 39.938,
+        "duration_sec": 29.95,
+        "frame_count": 1797,
+        "size_bytes": 149528369,
+        "color_space_transfer": "bt709",
+        "sha256": "fb983a54771f79e2011743a5baf1e89d3db177655801218de1c339e71fa27765",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "bt709",
+      "is_camera_original": false,
+      "caveats": []
+    },
+    {
+      "id": "dl_av1_3840x2160_60fps_main10_420_40mbps_10bit_hdr10_pq_jellyfin",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_multi_codec"
+      ],
+      "title": "AV1 — 10-bit 4:2:0 HDR10 PQ 40Mbps",
+      "camera_or_creator": "Jellyfin Project official test video repository",
+      "attribution": "Public test video hosted by the Jellyfin Project (https://repo.jellyfin.org/test-videos/). All rights remain with the original creators/Jellyfin.",
+      "public_source_urls": {
+        "direct_download_url": "https://repo.jellyfin.org/test-videos/HDR/HDR10/AV1/Test%20Jellyfin%204K%20AV1%20HDR10%2040M.mp4",
+        "source_page_url": "https://repo.jellyfin.org/test-videos/",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "AV1_3840x2160_60fps_Main10-420-40Mbps_10bit_HDR10-PQ_Jellyfin.mp4",
+        "Test%20Jellyfin%204K%20AV1%20HDR10%2040M.mp4"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "AV1",
+        "codec": "av1",
+        "variant_compression": "10-bit 4:2:0 HDR10 PQ 40Mbps",
+        "resolution": "3840x2160",
+        "fps": 60.0,
+        "bit_depth": 10,
+        "pix_fmt": "yuv420p10le",
+        "bitrate_mbps": 39.951,
+        "duration_sec": 29.95,
+        "frame_count": 1797,
+        "size_bytes": 149579487,
+        "color_space_transfer": "bt2020nc/smpte2084/bt2020",
+        "sha256": "b103cb6d6bd86750a7c8d79d1b8f1632618ba5c53a82a49d659f81f176f8b55a",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "bt2020nc/smpte2084/bt2020",
+      "is_camera_original": false,
+      "caveats": []
+    },
+    {
+      "id": "dl_braw_4128x2176_60fps_12to1_brlt_540mbps_12bit_bmdfilm_bmpcc4k",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_raw"
+      ],
+      "title": "Blackmagic RAW — BRAW 12:1 (brlt) BMPCC 4K 4128x2176 60fps (Real Camera)",
+      "camera_or_creator": "Blackmagic Pocket Cinema Camera 4K (public community Google Drive BRAW 12:1 sample)",
+      "attribution": "Community-shared BMPCC 4K BRAW sample hosted on Google Drive. All rights remain with the original shooter.",
+      "public_source_urls": {
+        "direct_download_url": "https://drive.usercontent.google.com/download?id=13CaWxQdsI-tFzU6Mgh2GygxO8cAzkMTd&export=download&confirm=t",
+        "source_page_url": "https://drive.google.com/file/d/13CaWxQdsI-tFzU6Mgh2GygxO8cAzkMTd/view",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "BRAW_4128x2176_60fps_12to1-brlt-540Mbps_12bit_BMDFilm_BMPCC4K.braw",
+        "download?id=13CaWxQdsI-tFzU6Mgh2GygxO8cAzkMTd&export=download&confirm=t"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "Blackmagic_RAW",
+        "codec": "brlt",
+        "variant_compression": "BRAW 12:1 (brlt) BMPCC 4K 4128x2176 60fps (Real Camera)",
+        "resolution": "4128x2176",
+        "fps": 60.0,
+        "bit_depth": null,
+        "pix_fmt": "",
+        "bitrate_mbps": 539.584,
+        "duration_sec": 4.383,
+        "frame_count": 263,
+        "size_bytes": 297466472,
+        "color_space_transfer": "unspecified",
+        "sha256": "1968797571363f00f43cb0783201c79947d74e6238bcb0a7f020c6fd05df72ad",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "unspecified",
+      "is_camera_original": true,
+      "caveats": [
+        "Community-hosted Google Drive link (not an official Blackmagic Design CDN URL); availability depends on uploader.",
+        "Proprietary/patent-gated BRAW bitstream (`brlt` 12:1); proprietary/patent-gated bitstream — evaluated strictly via black-box player capability in Track B."
+      ]
+    },
+    {
+      "id": "dl_cineform_4512x2952_24fps_raw_bayer_907mbps_12bit_ffmpegsample",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_multi_codec"
+      ],
+      "title": "CineForm — CineForm RAW Bayer 12/16-bit",
+      "camera_or_creator": "FFmpeg public sample archive",
+      "attribution": "Public codec test sample hosted on FFmpeg Samples Archive (https://samples.ffmpeg.org/). Copyright remains with original submitters.",
+      "public_source_urls": {
+        "direct_download_url": "https://samples.ffmpeg.org/V-codecs/CFHD/bigger_res.mov",
+        "source_page_url": "https://samples.ffmpeg.org/",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "CineForm_4512x2952_24fps_RAW-Bayer-907Mbps_12bit_FFmpegSample.mov",
+        "bigger_res.mov"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "CineForm",
+        "codec": "cfhd",
+        "variant_compression": "CineForm RAW Bayer 12/16-bit",
+        "resolution": "4512x2952",
+        "fps": 24.0,
+        "bit_depth": 16,
+        "pix_fmt": "bayer_rggb16le",
+        "bitrate_mbps": 907.399,
+        "duration_sec": 0.375,
+        "frame_count": 10,
+        "size_bytes": 47261844,
+        "color_space_transfer": "unspecified",
+        "sha256": "36c92625553ce8bd7354924751c3cc8dabbd8552cfc3b09ef008c4b5fc06ed11",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "unspecified",
+      "is_camera_original": true,
+      "caveats": [
+        "Short 10-frame (0.375s) CineForm 4.5K Bayer RAW test clip."
+      ]
+    },
+    {
+      "id": "dl_cinemadng_1952x1112_24fps_ljpeg_be_442mbps_12bit_bmpccog",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_raw"
+      ],
+      "title": "CinemaDNG — Lossless JPEG 12-bit Big-Endian MM (Real BMPCC OG CC0)",
+      "camera_or_creator": "Blackmagic Cinema Camera (Lossless JPEG 12-bit Big-Endian MM (Real BMPCC OG CC0), PIXLS.US Raw Samples)",
+      "attribution": "CC0 Public Domain raw sample hosted by PIXLS.US Raw Samples (https://raw.pixls.us/).",
+      "public_source_urls": {
+        "direct_download_url": "https://raw.pixls.us/data/Blackmagic/Pocket%20Cinema%20Camera/Blackmagic_Pocket_Cinema_Camera_1_2016-09-17_0053_C0022_000007.dng",
+        "source_page_url": "https://raw.pixls.us/",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http_cc0",
+        "http_status": 206,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 206 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "Blackmagic_Pocket_Cinema_Camera_1_2016-09-17_0053_C0022_000007.dng",
+        "CinemaDNG_1952x1112_24fps_LJPEG-BE-442Mbps_12bit_BMPCCOG"
+      ],
+      "media_metadata": {
+        "kind": "sequence",
+        "codec_folder": "CinemaDNG",
+        "codec": "cdng",
+        "variant_compression": "Lossless JPEG 12-bit Big-Endian MM (Real BMPCC OG CC0)",
+        "resolution": "1952x1112",
+        "fps": 24.0,
+        "bit_depth": 12,
+        "pix_fmt": "bayer_12b",
+        "bitrate_mbps": 441.99,
+        "duration_sec": 0.042,
+        "frame_count": 1,
+        "size_bytes": 2302016,
+        "color_space_transfer": "rec709",
+        "sha256": "0ce97c657f9f1084cc25f313854bd1d1d8579a76f6b6bde2d2f19b5bceede4c4",
+        "sha256_scope": "reference_package"
+      },
+      "intended_color_profile": "rec709",
+      "is_camera_original": true,
+      "caveats": [
+        "Single-frame (1-frame) genuine camera CinemaDNG file (CC0), not a multi-second playback clip."
+      ]
+    },
+    {
+      "id": "dl_cinemadng_4032x2192_24fps_ljpeg_1744mbps_12bit_ursa4k",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_raw"
+      ],
+      "title": "CinemaDNG — Lossless JPEG 12-bit Bayer (Real URSA 4K CC0)",
+      "camera_or_creator": "Blackmagic Cinema Camera (Lossless JPEG 12-bit Bayer (Real URSA 4K CC0), PIXLS.US Raw Samples)",
+      "attribution": "CC0 Public Domain raw sample hosted by PIXLS.US Raw Samples (https://raw.pixls.us/).",
+      "public_source_urls": {
+        "direct_download_url": "https://raw.pixls.us/data/Blackmagic/URSA%204K/Blackmagic%20URSA_1_1999-12-31_2153_C0003_000001.dng",
+        "source_page_url": "https://raw.pixls.us/",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http_cc0",
+        "http_status": 206,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 206 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "Blackmagic%20URSA_1_1999-12-31_2153_C0003_000001.dng",
+        "CinemaDNG_4032x2192_24fps_LJPEG-1744Mbps_12bit_URSA4K"
+      ],
+      "media_metadata": {
+        "kind": "sequence",
+        "codec_folder": "CinemaDNG",
+        "codec": "cdng",
+        "variant_compression": "Lossless JPEG 12-bit Bayer (Real URSA 4K CC0)",
+        "resolution": "4032x2192",
+        "fps": 24.0,
+        "bit_depth": 12,
+        "pix_fmt": "bayer_12b",
+        "bitrate_mbps": 1743.56,
+        "duration_sec": 0.042,
+        "frame_count": 1,
+        "size_bytes": 9081024,
+        "color_space_transfer": "rec709",
+        "sha256": "851f4d470d9bf18ef5429f40a257e2ce07a73c9329dfc0ee7e522c2f6a93d5bb",
+        "sha256_scope": "reference_package"
+      },
+      "intended_color_profile": "rec709",
+      "is_camera_original": true,
+      "caveats": [
+        "Single-frame (1-frame) genuine camera CinemaDNG file (CC0), not a multi-second playback clip."
+      ]
+    },
+    {
+      "id": "dl_cinemadng_4128x2176_24fps_uncompressed_2592mbps_12bit_bmpcc4k",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_raw"
+      ],
+      "title": "CinemaDNG — Uncompressed 12-bit Bayer (Real BMPCC 4K CC0)",
+      "camera_or_creator": "Blackmagic Cinema Camera (Uncompressed 12-bit Bayer (Real BMPCC 4K CC0), PIXLS.US Raw Samples)",
+      "attribution": "CC0 Public Domain raw sample hosted by PIXLS.US Raw Samples (https://raw.pixls.us/).",
+      "public_source_urls": {
+        "direct_download_url": "https://raw.pixls.us/data/Blackmagic/Blackmagic%20Pocket%20Cinema%20Camera%204k/BMPCC_4k_DCI_uncompressed.dng",
+        "source_page_url": "https://raw.pixls.us/",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http_cc0",
+        "http_status": 206,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 206 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "BMPCC_4k_DCI_uncompressed.dng",
+        "CinemaDNG_4128x2176_24fps_Uncompressed-2592Mbps_12bit_BMPCC4K"
+      ],
+      "media_metadata": {
+        "kind": "sequence",
+        "codec_folder": "CinemaDNG",
+        "codec": "cdng",
+        "variant_compression": "Uncompressed 12-bit Bayer (Real BMPCC 4K CC0)",
+        "resolution": "4128x2176",
+        "fps": 24.0,
+        "bit_depth": 12,
+        "pix_fmt": "bayer_12b",
+        "bitrate_mbps": 2592.08,
+        "duration_sec": 0.042,
+        "frame_count": 1,
+        "size_bytes": 13500416,
+        "color_space_transfer": "rec709",
+        "sha256": "1253e2e1fb76cf9c1ecace9849f13181f2a9abd5538ecc0290ea2b0609f79fd9",
+        "sha256_scope": "reference_package"
+      },
+      "intended_color_profile": "rec709",
+      "is_camera_original": true,
+      "caveats": [
+        "Single-frame (1-frame) genuine camera CinemaDNG file (CC0), not a multi-second playback clip."
+      ]
+    },
+    {
+      "id": "dl_cinemadng_4128x2176_30fps_ljpeg_1937mbps_12bit_bmpcc4k",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_raw"
+      ],
+      "title": "CinemaDNG — Lossless JPEG 12-bit Bayer (Real BMPCC 4K CC0)",
+      "camera_or_creator": "Blackmagic Cinema Camera (Lossless JPEG 12-bit Bayer (Real BMPCC 4K CC0), PIXLS.US Raw Samples)",
+      "attribution": "CC0 Public Domain raw sample hosted by PIXLS.US Raw Samples (https://raw.pixls.us/).",
+      "public_source_urls": {
+        "direct_download_url": "https://raw.pixls.us/data/Blackmagic/Blackmagic%20Pocket%20Cinema%20Camera%204k/BMPCC_4k_DCI_lossless.dng",
+        "source_page_url": "https://raw.pixls.us/",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http_cc0",
+        "http_status": 206,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 206 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "BMPCC_4k_DCI_lossless.dng",
+        "CinemaDNG_4128x2176_30fps_LJPEG-1937Mbps_12bit_BMPCC4K"
+      ],
+      "media_metadata": {
+        "kind": "sequence",
+        "codec_folder": "CinemaDNG",
+        "codec": "cdng",
+        "variant_compression": "Lossless JPEG 12-bit Bayer (Real BMPCC 4K CC0)",
+        "resolution": "4128x2176",
+        "fps": 30.0,
+        "bit_depth": 12,
+        "pix_fmt": "bayer_12b",
+        "bitrate_mbps": 1936.74,
+        "duration_sec": 0.033,
+        "frame_count": 1,
+        "size_bytes": 8069760,
+        "color_space_transfer": "rec709",
+        "sha256": "a90b542deab594093cdc91211c71ca9c3e451db12d400d5372fcfb6fc4cd27d3",
+        "sha256_scope": "reference_package"
+      },
+      "intended_color_profile": "rec709",
+      "is_camera_original": true,
+      "caveats": [
+        "Single-frame (1-frame) genuine camera CinemaDNG file (CC0), not a multi-second playback clip."
+      ]
+    },
+    {
+      "id": "dl_dcp_j2k_12bit_1998x1080_24fps_62mbps_xyz_51pcm_xctgong2k",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_multi_codec"
+      ],
+      "title": "DCP Unencrypted — 2K Flat SMPTE OV 12-bit XYZ J2K + 24-bit 48kHz 5.1 PCM",
+      "camera_or_creator": "0x0ndra / XC Tech (open-source unencrypted SMPTE DCP test patterns)",
+      "attribution": "Unencrypted SMPTE OV DCP test package published by 0x0ndra (https://github.com/0x0ndra/DCP_Testpatterns-releases).",
+      "public_source_urls": {
+        "direct_download_url": "https://github.com/0x0ndra/DCP_Testpatterns-releases/releases/download/gong-v1.0/XCT-GongCinematic_XSN-1_F_XX-XX_INT-TD_51_2K_NULL_20261013_NUL_SMPTE_OV.zip",
+        "source_page_url": "https://github.com/0x0ndra/DCP_Testpatterns-releases",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http_zip",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "DCP_J2K-12bit_1998x1080_24fps_62Mbps_XYZ_51PCM_XCTGong2K",
+        "XCT-GongCinematic_XSN-1_F_XX-XX_INT-TD_51_2K_NULL_20261013_NUL_SMPTE_OV.zip"
+      ],
+      "media_metadata": {
+        "kind": "dcp",
+        "codec_folder": "DCP_Unencrypted",
+        "codec": "jpeg2000",
+        "variant_compression": "2K Flat SMPTE OV 12-bit XYZ J2K + 24-bit 48kHz 5.1 PCM",
+        "resolution": "1998x1080",
+        "fps": 24.0,
+        "bit_depth": 12,
+        "pix_fmt": "xyz12le",
+        "bitrate_mbps": 62.045,
+        "duration_sec": 8.5,
+        "frame_count": null,
+        "size_bytes": 85554339,
+        "color_space_transfer": "unspecified",
+        "sha256": "e2d6f5b13c334a10ac23b18df6f79debcf6bbb013994de2e24f676cadd8e295c",
+        "sha256_scope": "reference_package"
+      },
+      "intended_color_profile": "unspecified",
+      "is_camera_original": false,
+      "caveats": []
+    },
+    {
+      "id": "dl_dcp_j2k_12bit_4096x2160_24fps_200mbps_xyz_pcm_xctechdcialign4k",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_multi_codec"
+      ],
+      "title": "DCP Unencrypted — 4K Scope SMPTE OV 12-bit XYZ J2K + 24-bit 48kHz PCM",
+      "camera_or_creator": "0x0ndra / XC Tech (open-source unencrypted SMPTE DCP test patterns)",
+      "attribution": "Unencrypted SMPTE OV DCP test package published by 0x0ndra (https://github.com/0x0ndra/DCP_Testpatterns-releases).",
+      "public_source_urls": {
+        "direct_download_url": "https://github.com/0x0ndra/DCP_Testpatterns-releases/releases/download/v2.0/XctechDCIAlign_4K_Full_SMPTE_OV.zip",
+        "source_page_url": "https://github.com/0x0ndra/DCP_Testpatterns-releases",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http_zip",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "DCP_J2K-12bit_4096x2160_24fps_200Mbps_XYZ_PCM_XCTechDCIAlign4K",
+        "XctechDCIAlign_4K_Full_SMPTE_OV.zip"
+      ],
+      "media_metadata": {
+        "kind": "dcp",
+        "codec_folder": "DCP_Unencrypted",
+        "codec": "jpeg2000",
+        "variant_compression": "4K Scope SMPTE OV 12-bit XYZ J2K + 24-bit 48kHz PCM",
+        "resolution": "4096x2160",
+        "fps": 24.0,
+        "bit_depth": 12,
+        "pix_fmt": "xyz12le",
+        "bitrate_mbps": 200.016,
+        "duration_sec": 20.0,
+        "frame_count": null,
+        "size_bytes": 517372485,
+        "color_space_transfer": "unspecified",
+        "sha256": "6497d13757ce6818b1ce095691023d381e0b8cecca9c7be02dfd82a1a43f6985",
+        "sha256_scope": "reference_package"
+      },
+      "intended_color_profile": "unspecified",
+      "is_camera_original": false,
+      "caveats": []
+    },
+    {
+      "id": "dl_dnxhd_1440x1080_29_97fps_100_cid1260_422_100mbps_8bit_bt709_ffmpegsample",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_multi_codec"
+      ],
+      "title": "DNxHR — DNxHD 100 8-bit 4:2:2 (.mov)",
+      "camera_or_creator": "FFmpeg public sample archive",
+      "attribution": "Public codec test sample hosted on FFmpeg Samples Archive (https://samples.ffmpeg.org/). Copyright remains with original submitters.",
+      "public_source_urls": {
+        "direct_download_url": "https://samples.ffmpeg.org/ffmpeg-bugs/trac/ticket4876/DNxHD100_cid1260_example.mov",
+        "source_page_url": "https://samples.ffmpeg.org/",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "DNxHD100_cid1260_example.mov",
+        "DNxHD_1440x1080_29.97fps_100-CID1260-422-100Mbps_8bit_BT709_FFmpegSample.mov"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "DNxHR",
+        "codec": "dnxhd",
+        "variant_compression": "DNxHD 100 8-bit 4:2:2 (.mov)",
+        "resolution": "1440x1080",
+        "fps": 29.97,
+        "bit_depth": 8,
+        "pix_fmt": "yuv422p",
+        "bitrate_mbps": 100.17,
+        "duration_sec": 0.367,
+        "frame_count": 11,
+        "size_bytes": 4596632,
+        "color_space_transfer": "bt709",
+        "sha256": "5937762b70c022b63552c3af029a1979b4060e0e8a1c8bb30fcb2235c3b81373",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "bt709",
+      "is_camera_original": false,
+      "caveats": []
+    },
+    {
+      "id": "dl_dnxhd_1920x1080_25fps_120_422_126mbps_8bit_bt709_premiere",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_multi_codec"
+      ],
+      "title": "DNxHR — DNxHD 120 8-bit 4:2:2 (.mxf)",
+      "camera_or_creator": "FFmpeg public sample archive",
+      "attribution": "Public codec test sample hosted on FFmpeg Samples Archive (https://samples.ffmpeg.org/). Copyright remains with original submitters.",
+      "public_source_urls": {
+        "direct_download_url": "https://samples.ffmpeg.org/ffmpeg-bugs/trac/ticket2817/DNxHD_from_Adobe_Premiere_Pro_CC.mxf",
+        "source_page_url": "https://samples.ffmpeg.org/",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "DNxHD_1920x1080_25fps_120-422-126Mbps_8bit_BT709_Premiere.mxf",
+        "DNxHD_from_Adobe_Premiere_Pro_CC.mxf"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "DNxHR",
+        "codec": "dnxhd",
+        "variant_compression": "DNxHD 120 8-bit 4:2:2 (.mxf)",
+        "resolution": "1920x1080",
+        "fps": 25.0,
+        "bit_depth": 8,
+        "pix_fmt": "yuv422p",
+        "bitrate_mbps": 126.203,
+        "duration_sec": 5.0,
+        "frame_count": null,
+        "size_bytes": 78876732,
+        "color_space_transfer": "bt709",
+        "sha256": "c54ef47c20089238eaafc04802727b54adb37bcbba1ba2009b8306b53ca460b6",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "bt709",
+      "is_camera_original": false,
+      "caveats": []
+    },
+    {
+      "id": "dl_h264_3840x2160_60fps_high_420_39mbps_8bit_bt709_jellyfin",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_multi_codec"
+      ],
+      "title": "H264 — 8-bit 4:2:0 High SDR 40Mbps",
+      "camera_or_creator": "Jellyfin Project official test video repository",
+      "attribution": "Public test video hosted by the Jellyfin Project (https://repo.jellyfin.org/test-videos/). All rights remain with the original creators/Jellyfin.",
+      "public_source_urls": {
+        "direct_download_url": "https://repo.jellyfin.org/test-videos/SDR/AVC/Test%20Jellyfin%204K%20AVC%2040M.mp4",
+        "source_page_url": "https://repo.jellyfin.org/test-videos/",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "H264_3840x2160_60fps_High-420-39Mbps_8bit_BT709_Jellyfin.mp4",
+        "Test%20Jellyfin%204K%20AVC%2040M.mp4"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "H264",
+        "codec": "h264",
+        "variant_compression": "8-bit 4:2:0 High SDR 40Mbps",
+        "resolution": "3840x2160",
+        "fps": 60.0,
+        "bit_depth": 8,
+        "pix_fmt": "yuv420p",
+        "bitrate_mbps": 39.377,
+        "duration_sec": 29.95,
+        "frame_count": 1797,
+        "size_bytes": 147427349,
+        "color_space_transfer": "bt709",
+        "sha256": "247511299989ae9d194c09012f10740f7d074d0fd7768073f2b8f0424c2060df",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "bt709",
+      "is_camera_original": false,
+      "caveats": []
+    },
+    {
+      "id": "dl_hevc_1920x1080_23_976fps_main10_420_32kbps_10bit_bt2100_hlg_haasngray",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_multi_codec"
+      ],
+      "title": "HEVC — 10-bit BT.2020 HLG Grayscale Test Pattern",
+      "camera_or_creator": "Niklas Haas (haasn/hdr-tests)",
+      "attribution": "Open-source HDR test pattern published by Niklas Haas (https://github.com/haasn/hdr-tests).",
+      "public_source_urls": {
+        "direct_download_url": "https://raw.githubusercontent.com/haasn/hdr-tests/master/Grayscale%20BT.2100%20HLG.mkv",
+        "source_page_url": "https://github.com/haasn/hdr-tests",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "Grayscale%20BT.2100%20HLG.mkv",
+        "HEVC_1920x1080_23.976fps_Main10-420-32kbps_10bit_BT2100-HLG_HaasnGray.mkv"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "HEVC",
+        "codec": "hevc",
+        "variant_compression": "10-bit BT.2020 HLG Grayscale Test Pattern",
+        "resolution": "1920x1080",
+        "fps": 23.976,
+        "bit_depth": 10,
+        "pix_fmt": "yuv420p10le",
+        "bitrate_mbps": 0.032,
+        "duration_sec": 105.117,
+        "frame_count": null,
+        "size_bytes": 426106,
+        "color_space_transfer": "bt2020nc/bt2020-10/bt2020",
+        "sha256": "7b0f7fb469cf7980cc7107a3db5e8a0a01b4c008f3248c3c80eace9e040914f4",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "bt2020nc/bt2020-10/bt2020",
+      "is_camera_original": false,
+      "caveats": []
+    },
+    {
+      "id": "dl_hevc_3840x2160_60fps_main_420_39mbps_8bit_bt709_jellyfin",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_multi_codec"
+      ],
+      "title": "HEVC — 8-bit 4:2:0 Main SDR 40Mbps",
+      "camera_or_creator": "Jellyfin Project official test video repository",
+      "attribution": "Public test video hosted by the Jellyfin Project (https://repo.jellyfin.org/test-videos/). All rights remain with the original creators/Jellyfin.",
+      "public_source_urls": {
+        "direct_download_url": "https://repo.jellyfin.org/test-videos/SDR/HEVC%208bit/Test%20Jellyfin%204K%20HEVC%208bit%2040M.mp4",
+        "source_page_url": "https://repo.jellyfin.org/test-videos/",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "HEVC_3840x2160_60fps_Main-420-39Mbps_8bit_BT709_Jellyfin.mp4",
+        "Test%20Jellyfin%204K%20HEVC%208bit%2040M.mp4"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "HEVC",
+        "codec": "hevc",
+        "variant_compression": "8-bit 4:2:0 Main SDR 40Mbps",
+        "resolution": "3840x2160",
+        "fps": 60.0,
+        "bit_depth": 8,
+        "pix_fmt": "yuv420p",
+        "bitrate_mbps": 39.374,
+        "duration_sec": 29.95,
+        "frame_count": 1797,
+        "size_bytes": 147414390,
+        "color_space_transfer": "bt709",
+        "sha256": "9156b1936fef2aad06fc20ba38b29027e8459dce6c58d7183b2ea64aaebd72c9",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "bt709",
+      "is_camera_original": false,
+      "caveats": []
+    },
+    {
+      "id": "dl_hevc_3840x2160_60fps_main10_420_39mbps_10bit_hdr10_pq_jellyfin",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_multi_codec"
+      ],
+      "title": "HEVC — 10-bit 4:2:0 Main10 HDR10 PQ 40Mbps",
+      "camera_or_creator": "Jellyfin Project official test video repository",
+      "attribution": "Public test video hosted by the Jellyfin Project (https://repo.jellyfin.org/test-videos/). All rights remain with the original creators/Jellyfin.",
+      "public_source_urls": {
+        "direct_download_url": "https://repo.jellyfin.org/test-videos/HDR/HDR10/HEVC/Test%20Jellyfin%204K%20HEVC%20HDR10%2040M.mp4",
+        "source_page_url": "https://repo.jellyfin.org/test-videos/",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "HEVC_3840x2160_60fps_Main10-420-39Mbps_10bit_HDR10-PQ_Jellyfin.mp4",
+        "Test%20Jellyfin%204K%20HEVC%20HDR10%2040M.mp4"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "HEVC",
+        "codec": "hevc",
+        "variant_compression": "10-bit 4:2:0 Main10 HDR10 PQ 40Mbps",
+        "resolution": "3840x2160",
+        "fps": 60.0,
+        "bit_depth": 10,
+        "pix_fmt": "yuv420p10le",
+        "bitrate_mbps": 39.373,
+        "duration_sec": 29.95,
+        "frame_count": 1797,
+        "size_bytes": 147413868,
+        "color_space_transfer": "bt2020nc/smpte2084/bt2020",
+        "sha256": "da108da499153ae4816b6cd50296a6dc56996ae3d30a08c7a14a1108b25a4221",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "bt2020nc/smpte2084/bt2020",
+      "is_camera_original": false,
+      "caveats": []
+    },
+    {
+      "id": "dl_hevc_3840x2160_60fps_main10_dv_p8_1_33mbps_10bit_hdr10_pq_jellyfin",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_multi_codec"
+      ],
+      "title": "HEVC — 10-bit Dolby Vision Profile 8.1 (HDR10 PQ)",
+      "camera_or_creator": "Jellyfin Project official test video repository",
+      "attribution": "Public test video hosted by the Jellyfin Project (https://repo.jellyfin.org/test-videos/). All rights remain with the original creators/Jellyfin.",
+      "public_source_urls": {
+        "direct_download_url": "https://repo.jellyfin.org/test-videos/HDR/Dolby%20Vision/Test%20Jellyfin%204K%20DV%20P8.1.mp4",
+        "source_page_url": "https://repo.jellyfin.org/test-videos/",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "HEVC_3840x2160_60fps_Main10-DV-P8.1-33Mbps_10bit_HDR10-PQ_Jellyfin.mp4",
+        "Test%20Jellyfin%204K%20DV%20P8.1.mp4"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "HEVC",
+        "codec": "hevc",
+        "variant_compression": "10-bit Dolby Vision Profile 8.1 (HDR10 PQ)",
+        "resolution": "3840x2160",
+        "fps": 60.0,
+        "bit_depth": 10,
+        "pix_fmt": "yuv420p10le",
+        "bitrate_mbps": 33.421,
+        "duration_sec": 29.95,
+        "frame_count": 1797,
+        "size_bytes": 125145092,
+        "color_space_transfer": "bt2020nc/smpte2084/bt2020",
+        "sha256": "91e20e16b1386cfd984e15404b43929e49f7558a7ea8420f085bbb8b84810695",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "bt2020nc/smpte2084/bt2020",
+      "is_camera_original": false,
+      "caveats": []
+    },
+    {
+      "id": "dl_hevc_3840x2160_60fps_main10_dv_p8_4_51mbps_10bit_hlg_jellyfin",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_multi_codec"
+      ],
+      "title": "HEVC — 10-bit Dolby Vision Profile 8.4 (HLG)",
+      "camera_or_creator": "Jellyfin Project official test video repository",
+      "attribution": "Public test video hosted by the Jellyfin Project (https://repo.jellyfin.org/test-videos/). All rights remain with the original creators/Jellyfin.",
+      "public_source_urls": {
+        "direct_download_url": "https://repo.jellyfin.org/test-videos/HDR/Dolby%20Vision/Test%20Jellyfin%204K%20DV%20P8.4.mp4",
+        "source_page_url": "https://repo.jellyfin.org/test-videos/",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "HEVC_3840x2160_60fps_Main10-DV-P8.4-51Mbps_10bit_HLG_Jellyfin.mp4",
+        "Test%20Jellyfin%204K%20DV%20P8.4.mp4"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "HEVC",
+        "codec": "hevc",
+        "variant_compression": "10-bit Dolby Vision Profile 8.4 (HLG)",
+        "resolution": "3840x2160",
+        "fps": 60.0,
+        "bit_depth": 10,
+        "pix_fmt": "yuv420p10le",
+        "bitrate_mbps": 51.27,
+        "duration_sec": 29.95,
+        "frame_count": 1797,
+        "size_bytes": 191966718,
+        "color_space_transfer": "bt2020nc/arib-std-b67/bt2020",
+        "sha256": "d557660d593a7c868ec3b7545cc51b6a875e243df127bb72d5db5e73d86bb978",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "bt2020nc/arib-std-b67/bt2020",
+      "is_camera_original": false,
+      "caveats": []
+    },
+    {
+      "id": "dl_jpeg2000_720x288_50fps_lossy_422_37mbps_8bit_bt709_palsample",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_multi_codec"
+      ],
+      "title": "JPEG2000 — 8-bit 4:2:2 MXF",
+      "camera_or_creator": "FFmpeg public sample archive",
+      "attribution": "Public codec test sample hosted on FFmpeg Samples Archive (https://samples.ffmpeg.org/). Copyright remains with original submitters.",
+      "public_source_urls": {
+        "direct_download_url": "https://samples.ffmpeg.org/ffmpeg-bugs/trac/ticket1102/PAL_J2K.mxf",
+        "source_page_url": "https://samples.ffmpeg.org/",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "JPEG2000_720x288_50fps_Lossy-422-37Mbps_8bit_BT709_PALSample.mxf",
+        "PAL_J2K.mxf"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "JPEG2000",
+        "codec": "jpeg2000",
+        "variant_compression": "8-bit 4:2:2 MXF",
+        "resolution": "720x288",
+        "fps": 50.0,
+        "bit_depth": 8,
+        "pix_fmt": "yuv422p",
+        "bitrate_mbps": 37.483,
+        "duration_sec": 3.88,
+        "frame_count": null,
+        "size_bytes": 18179132,
+        "color_space_transfer": "bt709",
+        "sha256": "745c018f232844e22660eee3086c370666ce88a2a4d41ba843910636503c43f8",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "bt709",
+      "is_camera_original": false,
+      "caveats": []
+    },
+    {
+      "id": "dl_jpegxs_31x32_24fps_tdc_444_0_6mbps_12bit_rgb_imagecodecs",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_multi_codec"
+      ],
+      "title": "JPEG XS — ISO/IEC 21122-1 Raw Codestream 12/16-bit 4:4:4 RGB",
+      "camera_or_creator": "Christoph Gohlke (imagecodecs-samples)",
+      "attribution": "Test sample from cgohlke/imagecodecs-samples (https://github.com/cgohlke/imagecodecs-samples).",
+      "public_source_urls": {
+        "direct_download_url": "https://raw.githubusercontent.com/cgohlke/imagecodecs-samples/main/images/jpegxs/rgb_u2.jxs",
+        "source_page_url": "https://github.com/cgohlke/imagecodecs-samples",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "JPEGXS_31x32_24fps_TDC-444-0.6Mbps_12bit_RGB_Imagecodecs.jxs",
+        "rgb_u2.jxs"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "JPEG_XS",
+        "codec": "jxsm",
+        "variant_compression": "ISO/IEC 21122-1 Raw Codestream 12/16-bit 4:4:4 RGB",
+        "resolution": "31x32",
+        "fps": 24.0,
+        "bit_depth": 12,
+        "pix_fmt": "bayer_12b",
+        "bitrate_mbps": 0.635,
+        "duration_sec": 0.042,
+        "frame_count": 1,
+        "size_bytes": 3309,
+        "color_space_transfer": "rec709",
+        "sha256": "6412055478a8a38e0cc93631b6b0ed4bd9c3f1f4e6724da6faf431a37289a5f0",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "rec709",
+      "is_camera_original": false,
+      "caveats": [
+        "Tiny 31x32 single-frame JPEG XS bitstream; JPEG XS pixel decode is patent-gated (evaluated strictly via black-box player capability in Track B)."
+      ]
+    },
+    {
+      "id": "dl_jpegxs_31x32_24fps_tdc_444_402kbps_8bit_rgb_imagecodecs",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_multi_codec"
+      ],
+      "title": "JPEG XS — ISO/IEC 21122-1 Raw Codestream 8-bit 4:4:4 RGB",
+      "camera_or_creator": "Christoph Gohlke (imagecodecs-samples)",
+      "attribution": "Test sample from cgohlke/imagecodecs-samples (https://github.com/cgohlke/imagecodecs-samples).",
+      "public_source_urls": {
+        "direct_download_url": "https://raw.githubusercontent.com/cgohlke/imagecodecs-samples/main/images/jpegxs/rgb_u1.jxs",
+        "source_page_url": "https://github.com/cgohlke/imagecodecs-samples",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "JPEGXS_31x32_24fps_TDC-444-402kbps_8bit_RGB_Imagecodecs.jxs",
+        "rgb_u1.jxs"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "JPEG_XS",
+        "codec": "jxsm",
+        "variant_compression": "ISO/IEC 21122-1 Raw Codestream 8-bit 4:4:4 RGB",
+        "resolution": "31x32",
+        "fps": 24.0,
+        "bit_depth": 8,
+        "pix_fmt": "bayer_8b",
+        "bitrate_mbps": 0.402,
+        "duration_sec": 0.042,
+        "frame_count": 1,
+        "size_bytes": 2094,
+        "color_space_transfer": "rec709",
+        "sha256": "3419f938145221dd6cd4cf43d42f64eaf23dff2349eb3c1b7c49f444e6384651",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "rec709",
+      "is_camera_original": false,
+      "caveats": [
+        "Tiny 31x32 single-frame JPEG XS bitstream; JPEG XS pixel decode is patent-gated (evaluated strictly via black-box player capability in Track B)."
+      ]
+    },
+    {
+      "id": "dl_mjpeg_320x240_15fps_422_fullrange_0_9mbps_8bit_bt601_canonmvi3774",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_multi_codec"
+      ],
+      "title": "MJPEG — 8-bit 4:2:2 Full-Range (.avi)",
+      "camera_or_creator": "FFmpeg public sample archive",
+      "attribution": "Public codec test sample hosted on FFmpeg Samples Archive (https://samples.ffmpeg.org/). Copyright remains with original submitters.",
+      "public_source_urls": {
+        "direct_download_url": "https://samples.ffmpeg.org/V-codecs/MJPEGs/MVI_3774.AVI",
+        "source_page_url": "https://samples.ffmpeg.org/",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "MJPEG_320x240_15fps_422-FullRange-0.9Mbps_8bit_BT601_CanonMVI3774.avi",
+        "MVI_3774.AVI"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "MJPEG",
+        "codec": "mjpeg",
+        "variant_compression": "8-bit 4:2:2 Full-Range (.avi)",
+        "resolution": "320x240",
+        "fps": 15.0,
+        "bit_depth": 8,
+        "pix_fmt": "yuvj422p",
+        "bitrate_mbps": 0.927,
+        "duration_sec": 20.4,
+        "frame_count": 306,
+        "size_bytes": 2591460,
+        "color_space_transfer": "bt470bg",
+        "sha256": "f55bdf94449ada825dcca6bb56f90eba4f10a909510e3bc4f0468699656cfebf",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "bt470bg",
+      "is_camera_original": true,
+      "caveats": []
+    },
+    {
+      "id": "dl_mjpeg_320x240_15fps_422_fullrange_1_9mbps_8bit_bt601_minolta",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_multi_codec"
+      ],
+      "title": "MJPEG — 8-bit 4:2:2 Full-Range (.mov)",
+      "camera_or_creator": "FFmpeg public sample archive",
+      "attribution": "Public codec test sample hosted on FFmpeg Samples Archive (https://samples.ffmpeg.org/). Copyright remains with original submitters.",
+      "public_source_urls": {
+        "direct_download_url": "https://samples.ffmpeg.org/V-codecs/MJPEGs/Minolta-MJPEG.mov",
+        "source_page_url": "https://samples.ffmpeg.org/",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "MJPEG_320x240_15fps_422-FullRange-1.9Mbps_8bit_BT601_Minolta.mov",
+        "Minolta-MJPEG.mov"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "MJPEG",
+        "codec": "mjpeg",
+        "variant_compression": "8-bit 4:2:2 Full-Range (.mov)",
+        "resolution": "320x240",
+        "fps": 15.0,
+        "bit_depth": 8,
+        "pix_fmt": "yuvj422p",
+        "bitrate_mbps": 1.899,
+        "duration_sec": 8.6,
+        "frame_count": 129,
+        "size_bytes": 2286904,
+        "color_space_transfer": "bt470bg",
+        "sha256": "256cc89ab0b9e7a36dd7a2431fcbd53729bc603ba531a817aeaa165b77b99220",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "bt470bg",
+      "is_camera_original": true,
+      "caveats": []
+    },
+    {
+      "id": "dl_phantomcine_1280x800_7500fps_uncompressed_u16le_123198mbps_12bit_mono_cinefilescam1",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_raw"
+      ],
+      "title": "Phantom Cine — Uncompressed 12-bit in 16-bit LE Mono 1280x800 (2f @ 7500fps)",
+      "camera_or_creator": "CineFiles.jl project (Phantom .cine test suite)",
+      "attribution": "Test file from stillyslalom/CineFiles.jl (https://github.com/stillyslalom/CineFiles.jl).",
+      "public_source_urls": {
+        "direct_download_url": "https://raw.githubusercontent.com/stillyslalom/CineFiles.jl/master/test/data/cam_1.cine",
+        "source_page_url": "https://github.com/stillyslalom/CineFiles.jl",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "PhantomCine_1280x800_7500fps_Uncompressed-U16LE-123198Mbps_12bit_Mono_CineFilesCam1.cine",
+        "cam_1.cine"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "Phantom_Cine",
+        "codec": "rawvideo",
+        "variant_compression": "Uncompressed 12-bit in 16-bit LE Mono 1280x800 (2f @ 7500fps)",
+        "resolution": "1280x800",
+        "fps": 7500.0,
+        "bit_depth": 16,
+        "pix_fmt": "gray16le",
+        "bitrate_mbps": 123044.075,
+        "duration_sec": 0.0,
+        "frame_count": null,
+        "size_bytes": 4106596,
+        "color_space_transfer": "unspecified",
+        "sha256": "3b94c8b1b5cb8b6af1f78948545358873e9c967815aa9b0def351459b95affde",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "unspecified",
+      "is_camera_original": true,
+      "caveats": [
+        "Short scientific high-speed monochrome Phantom .cine test fixture."
+      ]
+    },
+    {
+      "id": "dl_phantomcine_128x128_460000fps_uncompressed_p10packed_88408mbps_10bit_mono_cinefiles",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_raw"
+      ],
+      "title": "Phantom Cine — Uncompressed 10-bit P10 Packed (3f)",
+      "camera_or_creator": "CineFiles.jl project (Phantom .cine test suite)",
+      "attribution": "Test file from stillyslalom/CineFiles.jl (https://github.com/stillyslalom/CineFiles.jl).",
+      "public_source_urls": {
+        "direct_download_url": "https://raw.githubusercontent.com/stillyslalom/CineFiles.jl/master/test/data/packed_10.cine",
+        "source_page_url": "https://github.com/stillyslalom/CineFiles.jl",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "PhantomCine_128x128_460000fps_Uncompressed-P10Packed-88408Mbps_10bit_Mono_CineFiles.cine",
+        "packed_10.cine"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "Phantom_Cine",
+        "codec": "rawvideo",
+        "variant_compression": "Uncompressed 10-bit P10 Packed (3f)",
+        "resolution": "128x128",
+        "fps": 460000.0,
+        "bit_depth": 16,
+        "pix_fmt": "gray16le",
+        "bitrate_mbps": 82368.0,
+        "duration_sec": 0.0,
+        "frame_count": null,
+        "size_bytes": 72072,
+        "color_space_transfer": "unspecified",
+        "sha256": "23fcb76e6ac81292967dc679f96a0f30334f7c87ab8e557c3e4d7294ed88303d",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "unspecified",
+      "is_camera_original": true,
+      "caveats": [
+        "Short scientific high-speed monochrome Phantom .cine test fixture."
+      ]
+    },
+    {
+      "id": "dl_phantomcine_128x16_10000fps_uncompressed_u16le_335mbps_12bit_mono_cinefiles",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_raw"
+      ],
+      "title": "Phantom Cine — Uncompressed 12-bit in 16-bit LE Mono (202f @ 10000fps)",
+      "camera_or_creator": "CineFiles.jl project (Phantom .cine test suite)",
+      "attribution": "Test file from stillyslalom/CineFiles.jl (https://github.com/stillyslalom/CineFiles.jl).",
+      "public_source_urls": {
+        "direct_download_url": "https://raw.githubusercontent.com/stillyslalom/CineFiles.jl/master/test/data/12bpp.cine",
+        "source_page_url": "https://github.com/stillyslalom/CineFiles.jl",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "12bpp.cine",
+        "PhantomCine_128x16_10000fps_Uncompressed-U16LE-335Mbps_12bit_Mono_CineFiles.cine"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "Phantom_Cine",
+        "codec": "rawvideo",
+        "variant_compression": "Uncompressed 12-bit in 16-bit LE Mono (202f @ 10000fps)",
+        "resolution": "128x16",
+        "fps": 10000.0,
+        "bit_depth": 16,
+        "pix_fmt": "gray16le",
+        "bitrate_mbps": 334.718,
+        "duration_sec": 0.02,
+        "frame_count": null,
+        "size_bytes": 845164,
+        "color_space_transfer": "unspecified",
+        "sha256": "f76dfb85703faecad8e79c2732a63e6ff3e7f8e125130875e4c13a7bbc2dabc6",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "unspecified",
+      "is_camera_original": true,
+      "caveats": [
+        "Short scientific high-speed monochrome Phantom .cine test fixture."
+      ]
+    },
+    {
+      "id": "dl_phantomcine_128x16_10000fps_uncompressed_u8_171mbps_8bit_mono_cinefiles",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_raw"
+      ],
+      "title": "Phantom Cine — Uncompressed 8-bit Mono (202f @ 10000fps)",
+      "camera_or_creator": "CineFiles.jl project (Phantom .cine test suite)",
+      "attribution": "Test file from stillyslalom/CineFiles.jl (https://github.com/stillyslalom/CineFiles.jl).",
+      "public_source_urls": {
+        "direct_download_url": "https://raw.githubusercontent.com/stillyslalom/CineFiles.jl/master/test/data/8bpp.cine",
+        "source_page_url": "https://github.com/stillyslalom/CineFiles.jl",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "8bpp.cine",
+        "PhantomCine_128x16_10000fps_Uncompressed-U8-171Mbps_8bit_Mono_CineFiles.cine"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "Phantom_Cine",
+        "codec": "rawvideo",
+        "variant_compression": "Uncompressed 8-bit Mono (202f @ 10000fps)",
+        "resolution": "128x16",
+        "fps": 10000.0,
+        "bit_depth": 8,
+        "pix_fmt": "gray",
+        "bitrate_mbps": 170.878,
+        "duration_sec": 0.02,
+        "frame_count": null,
+        "size_bytes": 431468,
+        "color_space_transfer": "unspecified",
+        "sha256": "062c73282b891e255a63c3c2ae7428b276cf51b59ca1d45e3b5dec5ea64bd538",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "unspecified",
+      "is_camera_original": true,
+      "caveats": [
+        "Short scientific high-speed monochrome Phantom .cine test fixture."
+      ]
+    },
+    {
+      "id": "dl_phantomcine_1920x1080_1050fps_uncompressed_u16le_34861mbps_14bit_bayercolor_flashcine1",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_raw"
+      ],
+      "title": "Phantom Cine — Uncompressed 14-bit Bayer Color 1920x1080 (2f @ 1050fps)",
+      "camera_or_creator": "FFmpeg public sample archive",
+      "attribution": "Public codec test sample hosted on FFmpeg Samples Archive (https://samples.ffmpeg.org/). Copyright remains with original submitters.",
+      "public_source_urls": {
+        "direct_download_url": "https://samples.ffmpeg.org/V-codecs/Phantom_Cine/phantom_cine2/roll7_FlashCine1.cine",
+        "source_page_url": "https://samples.ffmpeg.org/",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "PhantomCine_1920x1080_1050fps_Uncompressed-U16LE-34861Mbps_14bit_BayerColor_FlashCine1.cine",
+        "roll7_FlashCine1.cine"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "Phantom_Cine",
+        "codec": "rawvideo",
+        "variant_compression": "Uncompressed 14-bit Bayer Color 1920x1080 (2f @ 1050fps)",
+        "resolution": "1920x1080",
+        "fps": 1050.0,
+        "bit_depth": 16,
+        "pix_fmt": "bayer_rggb16le",
+        "bitrate_mbps": 34856.886,
+        "duration_sec": 0.002,
+        "frame_count": null,
+        "size_bytes": 8300296,
+        "color_space_transfer": "unspecified",
+        "sha256": "e90669f49616517459744af3fd22740d59aa748cb046e8c6c2c4b3d2166e37c2",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "unspecified",
+      "is_camera_original": true,
+      "caveats": [
+        "Very short high-speed sample (1050fps, 0.002s / 2 frames)."
+      ]
+    },
+    {
+      "id": "dl_phantomcine_64x64_24fps_uncompressed_p10_1_0mbps_10bit_mono_cinefilesdt",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_raw"
+      ],
+      "title": "Phantom Cine — Uncompressed 10-bit P10 Mono (101f @ 24fps)",
+      "camera_or_creator": "CineFiles.jl project (Phantom .cine test suite)",
+      "attribution": "Test file from stillyslalom/CineFiles.jl (https://github.com/stillyslalom/CineFiles.jl).",
+      "public_source_urls": {
+        "direct_download_url": "https://raw.githubusercontent.com/stillyslalom/CineFiles.jl/master/test/data/dt_test.cine",
+        "source_page_url": "https://github.com/stillyslalom/CineFiles.jl",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "PhantomCine_64x64_24fps_Uncompressed-P10-1.0Mbps_10bit_Mono_CineFilesDT.cine",
+        "dt_test.cine"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "Phantom_Cine",
+        "codec": "rawvideo",
+        "variant_compression": "Uncompressed 10-bit P10 Mono (101f @ 24fps)",
+        "resolution": "64x64",
+        "fps": 24.0,
+        "bit_depth": 16,
+        "pix_fmt": "gray16le",
+        "bitrate_mbps": 1.01,
+        "duration_sec": 4.208,
+        "frame_count": null,
+        "size_bytes": 531548,
+        "color_space_transfer": "unspecified",
+        "sha256": "612683548008d8942a0cc8e59cd1ed275dedf0fcfc7c9b89c03504e78ca46cda",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "unspecified",
+      "is_camera_original": true,
+      "caveats": [
+        "Short scientific high-speed monochrome Phantom .cine test fixture."
+      ]
+    },
+    {
+      "id": "dl_red_red1_4096x2304_23_976fps_j2k_v4_4_312mbps_12bit_a002c024_001",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_raw"
+      ],
+      "title": "RED R3D — RED1 J2K 4K Camera Clip (Real Camera)",
+      "camera_or_creator": "FFmpeg public sample archive",
+      "attribution": "Public codec test sample hosted on FFmpeg Samples Archive (https://samples.ffmpeg.org/). Copyright remains with original submitters.",
+      "public_source_urls": {
+        "direct_download_url": "https://samples.ffmpeg.org/ffmpeg-bugs/trac/ticket2690/A002_C024_0205C9_001.R3D",
+        "source_page_url": "https://samples.ffmpeg.org/",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "A002_C024_0205C9_001.R3D",
+        "RED_RED1_4096x2304_23.976fps_J2K-v4.4-312Mbps_12bit_A002C024_001.R3D"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "RED_R3D",
+        "codec": "jpeg2000",
+        "variant_compression": "RED1 J2K 4K Camera Clip (Real Camera)",
+        "resolution": "4096x2304",
+        "fps": 23.976,
+        "bit_depth": null,
+        "pix_fmt": "",
+        "bitrate_mbps": 311.738,
+        "duration_sec": 4.463,
+        "frame_count": null,
+        "size_bytes": 173902848,
+        "color_space_transfer": "unspecified",
+        "sha256": "11d1626f52cedcb098b84645a5a4bd5feb5b95adf79a2bd89c523d8e98ef28be",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "unspecified",
+      "is_camera_original": true,
+      "caveats": []
+    },
+    {
+      "id": "dl_red_red1_4096x2304_24fps_j2k_build12_248mbps_12bit_colordots_001",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_raw"
+      ],
+      "title": "RED R3D — RED1 J2K 12-bit 4K Color Dots Test Chart (Real Camera)",
+      "camera_or_creator": "FFmpeg public sample archive",
+      "attribution": "Public codec test sample hosted on FFmpeg Samples Archive (https://samples.ffmpeg.org/). Copyright remains with original submitters.",
+      "public_source_urls": {
+        "direct_download_url": "https://samples.ffmpeg.org/r3d/build%2312_4k-ColorDots-T8-1-21-1.R3D",
+        "source_page_url": "https://samples.ffmpeg.org/",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "RED_RED1_4096x2304_24fps_J2K-Build12-248Mbps_12bit_ColorDots_001.R3D",
+        "build%2312_4k-ColorDots-T8-1-21-1.R3D"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "RED_R3D",
+        "codec": "RED1",
+        "variant_compression": "RED1 J2K 12-bit 4K Color Dots Test Chart (Real Camera)",
+        "resolution": "4096x2304",
+        "fps": 24.0,
+        "bit_depth": 12,
+        "pix_fmt": "bayer_12b",
+        "bitrate_mbps": 248.13,
+        "duration_sec": 0.417,
+        "frame_count": 10,
+        "size_bytes": 12923448,
+        "color_space_transfer": "red-log3g10-rwg",
+        "sha256": "afb436feb6afc13617a1cce2c9dc42153fb962bd3c20e79c8c4aed432e7cd104",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "red-log3g10-rwg",
+      "is_camera_original": true,
+      "caveats": []
+    },
+    {
+      "id": "dl_red_red1_4096x2304_24fps_j2k_build16_pcm32_212mbps_12bit_ffmpegsample_001",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_raw"
+      ],
+      "title": "RED R3D — RED1 J2K 4K + 32-bit PCM Audio (Real Camera)",
+      "camera_or_creator": "FFmpeg public sample archive",
+      "attribution": "Public codec test sample hosted on FFmpeg Samples Archive (https://samples.ffmpeg.org/). Copyright remains with original submitters.",
+      "public_source_urls": {
+        "direct_download_url": "https://samples.ffmpeg.org/r3d/build%2316_sample.R3D",
+        "source_page_url": "https://samples.ffmpeg.org/",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "RED_RED1_4096x2304_24fps_J2K-Build16-PCM32-212Mbps_12bit_FFmpegSample_001.R3D",
+        "build%2316_sample.R3D"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "RED_R3D",
+        "codec": "jpeg2000",
+        "variant_compression": "RED1 J2K 4K + 32-bit PCM Audio (Real Camera)",
+        "resolution": "4096x2304",
+        "fps": 24.0,
+        "bit_depth": null,
+        "pix_fmt": "",
+        "bitrate_mbps": 212.461,
+        "duration_sec": 0.792,
+        "frame_count": null,
+        "size_bytes": 21024824,
+        "color_space_transfer": "unspecified",
+        "sha256": "68e3f2669a0799b3070151dfb446541d16c58853fe04cf1ffbac0f4810e15f10",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "unspecified",
+      "is_camera_original": true,
+      "caveats": []
+    },
+    {
+      "id": "dl_red_red2_6144x3160_23_976fps_rd5_3_33_1270mbps_12bit_f099c001_001",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_raw"
+      ],
+      "title": "RED R3D — RED2 5.3.33 6K (6144x3160) 12-bit (Real Camera)",
+      "camera_or_creator": "FFmpeg public sample archive",
+      "attribution": "Public codec test sample hosted on FFmpeg Samples Archive (https://samples.ffmpeg.org/). Copyright remains with original submitters.",
+      "public_source_urls": {
+        "direct_download_url": "https://samples.ffmpeg.org/r3d/F099_C001_0317IH.R3D",
+        "source_page_url": "https://samples.ffmpeg.org/",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "F099_C001_0317IH.R3D",
+        "RED_RED2_6144x3160_23.976fps_RD5.3.33-1270Mbps_12bit_F099C001_001.R3D"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "RED_R3D",
+        "codec": "RED2",
+        "variant_compression": "RED2 5.3.33 6K (6144x3160) 12-bit (Real Camera)",
+        "resolution": "6144x3160",
+        "fps": 23.976,
+        "bit_depth": 12,
+        "pix_fmt": "bayer_12b",
+        "bitrate_mbps": 1269.605,
+        "duration_sec": 0.042,
+        "frame_count": 1,
+        "size_bytes": 6619136,
+        "color_space_transfer": "red-log3g10-rwg",
+        "sha256": "084786df236b9a5313ad0bb4ec81f12869af1eb9600ccfe59735171793e69778",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "red-log3g10-rwg",
+      "is_camera_original": true,
+      "caveats": [
+        "Single-frame (1-frame) RED2 6K test clip; RED2 compressed bitstream is patent-gated (evaluated strictly via black-box player capability in Track B)."
+      ]
+    },
+    {
+      "id": "dl_utvideo_320x240_25fps_uqy2_lossless_422_9_2mbps_10bit_ffmpegsample",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_multi_codec"
+      ],
+      "title": "UtVideo — UQY2 Lossless 10-bit 4:2:2",
+      "camera_or_creator": "FFmpeg public sample archive",
+      "attribution": "Public codec test sample hosted on FFmpeg Samples Archive (https://samples.ffmpeg.org/). Copyright remains with original submitters.",
+      "public_source_urls": {
+        "direct_download_url": "https://samples.ffmpeg.org/ffmpeg-bugs/trac/ticket4044/utvideo-yuv422p10le_UQY2_crc32-A431CD5F.avi",
+        "source_page_url": "https://samples.ffmpeg.org/",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "UtVideo_320x240_25fps_UQY2-Lossless-422-9.2Mbps_10bit_FFmpegSample.avi",
+        "utvideo-yuv422p10le_UQY2_crc32-A431CD5F.avi"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "UtVideo",
+        "codec": "utvideo",
+        "variant_compression": "UQY2 Lossless 10-bit 4:2:2",
+        "resolution": "320x240",
+        "fps": 25.0,
+        "bit_depth": 10,
+        "pix_fmt": "yuv422p10le",
+        "bitrate_mbps": 9.187,
+        "duration_sec": 5.0,
+        "frame_count": 125,
+        "size_bytes": 5706982,
+        "color_space_transfer": "unspecified",
+        "sha256": "8f35bc8014fc464cfd6b61987dc4395cf11b7de2e2b19b3f70768c27274341f8",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "unspecified",
+      "is_camera_original": false,
+      "caveats": []
+    },
+    {
+      "id": "dl_vp9_320x180_29_97fps_profile2_420_266kbps_10bit_photoprismbear",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_multi_codec"
+      ],
+      "title": "VP9 — 10-bit Profile 2 4:2:0",
+      "camera_or_creator": "PhotoPrism open format test video library",
+      "attribution": "Public test sample hosted by PhotoPrism (https://dl.photoprism.app/samples/). All rights remain with the respective copyright holders.",
+      "public_source_urls": {
+        "direct_download_url": "https://dl.photoprism.app/samples/Formats/Video/WebM/bear-320x180-hi10p-vp9.webm",
+        "source_page_url": "https://dl.photoprism.app/samples/Formats/Video/",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "VP9_320x180_29.97fps_Profile2-420-266kbps_10bit_PhotoPrismBear.webm",
+        "bear-320x180-hi10p-vp9.webm"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "VP9",
+        "codec": "vp9",
+        "variant_compression": "10-bit Profile 2 4:2:0",
+        "resolution": "320x180",
+        "fps": 29.97,
+        "bit_depth": 10,
+        "pix_fmt": "yuv420p10le",
+        "bitrate_mbps": 0.266,
+        "duration_sec": 2.702,
+        "frame_count": null,
+        "size_bytes": 89862,
+        "color_space_transfer": "unspecified",
+        "sha256": "ef447d40cd663cb339da1cd0af0fa78d025ccfa8705a1f436efa2fcb49e0db0e",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "unspecified",
+      "is_camera_original": false,
+      "caveats": []
+    },
+    {
+      "id": "dl_vp9_320x180_29_97fps_profile2_420_267kbps_12bit_photoprismbear",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_multi_codec"
+      ],
+      "title": "VP9 — 12-bit Profile 2 4:2:0",
+      "camera_or_creator": "PhotoPrism open format test video library",
+      "attribution": "Public test sample hosted by PhotoPrism (https://dl.photoprism.app/samples/). All rights remain with the respective copyright holders.",
+      "public_source_urls": {
+        "direct_download_url": "https://dl.photoprism.app/samples/Formats/Video/WebM/bear-320x180-hi12p-vp9.webm",
+        "source_page_url": "https://dl.photoprism.app/samples/Formats/Video/",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "VP9_320x180_29.97fps_Profile2-420-267kbps_12bit_PhotoPrismBear.webm",
+        "bear-320x180-hi12p-vp9.webm"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "VP9",
+        "codec": "vp9",
+        "variant_compression": "12-bit Profile 2 4:2:0",
+        "resolution": "320x180",
+        "fps": 29.97,
+        "bit_depth": 12,
+        "pix_fmt": "yuv420p12le",
+        "bitrate_mbps": 0.267,
+        "duration_sec": 2.702,
+        "frame_count": null,
+        "size_bytes": 90303,
+        "color_space_transfer": "unspecified",
+        "sha256": "a3772254abd7a6e7d6640112431fd9330699ab9a5da280e96d1148f14f5afbe6",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "unspecified",
+      "is_camera_original": false,
+      "caveats": []
+    },
+    {
+      "id": "dl_vp9_320x240_30fps_profile2_420_236kbps_10bit_chromiumbear",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_multi_codec"
+      ],
+      "title": "VP9 — 10-bit Profile 2 4:2:0",
+      "camera_or_creator": "The Chromium Authors (BSD-3-Clause test media)",
+      "attribution": "Open-source test media from Chromium (https://github.com/chromium/chromium/blob/main/media/test/data/bear-320x240-vp9_profile2.webm).",
+      "public_source_urls": {
+        "direct_download_url": "https://raw.githubusercontent.com/chromium/chromium/master/media/test/data/bear-320x240-vp9_profile2.webm",
+        "source_page_url": "https://chromium.googlesource.com/chromium/src/+/refs/heads/main/media/test/data/bear-320x240-vp9_profile2.webm",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http_rate_limited_429",
+        "http_status": 429,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 429 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "VP9_320x240_30fps_Profile2-420-236kbps_10bit_ChromiumBear.webm",
+        "bear-320x240-vp9_profile2.webm"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "VP9",
+        "codec": "vp9",
+        "variant_compression": "10-bit Profile 2 4:2:0",
+        "resolution": "320x240",
+        "fps": 30.0,
+        "bit_depth": 10,
+        "pix_fmt": "yuv420p10le",
+        "bitrate_mbps": 0.236,
+        "duration_sec": 2.733,
+        "frame_count": null,
+        "size_bytes": 80621,
+        "color_space_transfer": "unspecified",
+        "sha256": "49e4c269afd8ce0be6786cc7fb898c4e958cd749cdfb13ed3ecd37a046bc8f82",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "unspecified",
+      "is_camera_original": false,
+      "caveats": [
+        "GitHub raw URL returned HTTP 429 (rate-limited on the Chromium mirror repo during audit); also available via Chromium Gitiles mirror."
+      ]
+    },
+    {
+      "id": "dl_vp9_3840x2160_23_976fps_profile0_420_9_6mbps_8bit_bt709_planetearth",
+      "group": "public_open_downloads",
+      "track_roles": [
+        "T4_track_b_multi_codec"
+      ],
+      "title": "VP9 — 8-bit Profile 0 4:2:0",
+      "camera_or_creator": "PhotoPrism open format test video library",
+      "attribution": "Public test sample hosted by PhotoPrism (https://dl.photoprism.app/samples/). All rights remain with the respective copyright holders.",
+      "public_source_urls": {
+        "direct_download_url": "https://dl.photoprism.app/samples/Formats/Video/VP9/planet_earth.4k.vp9.webm",
+        "source_page_url": "https://dl.photoprism.app/samples/Formats/Video/",
+        "archive_member_path": null,
+        "legacy_urls": []
+      },
+      "link_audit": {
+        "access_type": "direct_http",
+        "http_status": 200,
+        "verified_utc": "2026-11-29",
+        "notes": "Verified HTTP 200 during 2026-11-29 verification."
+      },
+      "expected_filename_patterns": [
+        "VP9_3840x2160_23.976fps_Profile0-420-9.6Mbps_8bit_BT709_PlanetEarth.webm",
+        "planet_earth.4k.vp9.webm"
+      ],
+      "media_metadata": {
+        "kind": "file",
+        "codec_folder": "VP9",
+        "codec": "vp9",
+        "variant_compression": "8-bit Profile 0 4:2:0",
+        "resolution": "3840x2160",
+        "fps": 23.976,
+        "bit_depth": 8,
+        "pix_fmt": "yuv420p",
+        "bitrate_mbps": 9.598,
+        "duration_sec": 97.261,
+        "frame_count": null,
+        "size_bytes": 116692784,
+        "color_space_transfer": "bt709",
+        "sha256": "e2a690d19c6e3ed4458be9987728385bd7b363bee2e0e89ca8013c59f553a7d6",
+        "sha256_scope": "exact_original"
+      },
+      "intended_color_profile": "bt709",
+      "is_camera_original": false,
+      "caveats": []
+    }
+  ]
+}

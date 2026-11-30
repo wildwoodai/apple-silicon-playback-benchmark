@@ -1,0 +1,1797 @@
+{
+  "schema_version": "ASPB-3.0",
+  "player_id": "catalyst_browse",
+  "player_name": "Sony Catalyst Browse",
+  "player_version": "2026.1.1",
+  "player_profile": "default",
+  "launch_method": "shipping_app_bundle",
+  "measurement_probe": "macos_sck_120hz_v3",
+  "timestamp_utc": "2026-11-30T01:07:23Z",
+  "idle_phys_footprint_mb": 176.3,
+  "tracks": {
+    "t1_core_fluency": {
+      "h264_8b_420_4k60": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 18.87,
+            "cpu_pct_peak": 18.87,
+            "phys_footprint_peak_mb": 3005.9,
+            "rss_peak_mb": 3005.9,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      },
+      "hevc_10b_422_4k60": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 22.32,
+            "cpu_pct_peak": 22.32,
+            "phys_footprint_peak_mb": 2986.0,
+            "rss_peak_mb": 2986.0,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      },
+      "hevc_10b_420_4k60_hdr10": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 21.64,
+            "cpu_pct_peak": 21.64,
+            "phys_footprint_peak_mb": 3072.1,
+            "rss_peak_mb": 3072.1,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      },
+      "av1_8b_420_4k60": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 17.54,
+            "cpu_pct_peak": 17.54,
+            "phys_footprint_peak_mb": 3078.3,
+            "rss_peak_mb": 3078.3,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      },
+      "vp9_8b_420_4k60": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 16.02,
+            "cpu_pct_peak": 16.02,
+            "phys_footprint_peak_mb": 1045.0,
+            "rss_peak_mb": 1045.0,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      },
+      "h264_8b_420_4k120": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 120.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 18.07,
+            "cpu_pct_peak": 18.07,
+            "phys_footprint_peak_mb": 3239.9,
+            "rss_peak_mb": 3239.9,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      },
+      "prores_422hq_4k120": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 120.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 17.55,
+            "cpu_pct_peak": 17.55,
+            "phys_footprint_peak_mb": 2992.6,
+            "rss_peak_mb": 2992.6,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      },
+      "prores_422_hq_4k60": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 18.73,
+            "cpu_pct_peak": 18.73,
+            "phys_footprint_peak_mb": 3051.8,
+            "rss_peak_mb": 3051.8,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      },
+      "prores_4444_10b_4k60": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 17.98,
+            "cpu_pct_peak": 17.98,
+            "phys_footprint_peak_mb": 2963.8,
+            "rss_peak_mb": 2963.8,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      },
+      "dnxhr_hqx_10b_4k60": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 19.51,
+            "cpu_pct_peak": 19.51,
+            "phys_footprint_peak_mb": 3131.2,
+            "rss_peak_mb": 3131.2,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      },
+      "cineform_10b_422_4k60": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 15.05,
+            "cpu_pct_peak": 15.05,
+            "phys_footprint_peak_mb": 2822.8,
+            "rss_peak_mb": 2822.8,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      },
+      "ffv1_16b_rgb_4k30": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 30.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 18.03,
+            "cpu_pct_peak": 18.03,
+            "phys_footprint_peak_mb": 2928.4,
+            "rss_peak_mb": 2928.4,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      },
+      "utvideo_8b_422_4k60": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 19.68,
+            "cpu_pct_peak": 19.68,
+            "phys_footprint_peak_mb": 3089.8,
+            "rss_peak_mb": 3089.8,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      },
+      "mjpeg_422_1080p60": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 18.71,
+            "cpu_pct_peak": 18.71,
+            "phys_footprint_peak_mb": 3052.2,
+            "rss_peak_mb": 3052.2,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      },
+      "edge_av_h264_4k60_aac2ch": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 19.05,
+            "cpu_pct_peak": 19.05,
+            "phys_footprint_peak_mb": 3054.9,
+            "rss_peak_mb": 3054.9,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      },
+      "edge_prores4444_alpha_4k30": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 30.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 18.93,
+            "cpu_pct_peak": 18.93,
+            "phys_footprint_peak_mb": 3079.2,
+            "rss_peak_mb": 3079.2,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      },
+      "cinemadng_uncomp_12b_4k24": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 24.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 17.43,
+            "cpu_pct_peak": 17.43,
+            "phys_footprint_peak_mb": 2907.0,
+            "rss_peak_mb": 2907.0,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      },
+      "dcp_unencrypted_4k24": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 24.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 17.76,
+            "cpu_pct_peak": 17.76,
+            "phys_footprint_peak_mb": 2961.5,
+            "rss_peak_mb": 2961.5,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      }
+    },
+    "t2_open_latency": {
+      "open_h264_8b_4k60": {
+        "supported": true,
+        "cold_trials": [
+          {
+            "supported": true,
+            "window_appear_ms": 3644.95,
+            "first_nonblack_frame_ms": 3726.94,
+            "first_motion_ms": 4065.79,
+            "cache_state": "cold",
+            "open_status": "ok"
+          },
+          {
+            "supported": true,
+            "window_appear_ms": 3612.79,
+            "first_nonblack_frame_ms": 3689.17,
+            "first_motion_ms": 3987.72,
+            "cache_state": "cold",
+            "open_status": "ok"
+          }
+        ],
+        "warm_trials": [
+          {
+            "supported": true,
+            "window_appear_ms": 0,
+            "first_nonblack_frame_ms": 501.22,
+            "first_motion_ms": 385.86,
+            "cache_state": "warm",
+            "open_status": "ok"
+          },
+          {
+            "supported": true,
+            "window_appear_ms": 0,
+            "first_nonblack_frame_ms": 80.54,
+            "first_motion_ms": 123.51,
+            "cache_state": "warm",
+            "open_status": "ok"
+          }
+        ]
+      },
+      "open_hevc_10b_422_4k60": {
+        "supported": true,
+        "cold_trials": [
+          {
+            "supported": true,
+            "window_appear_ms": 3638.38,
+            "first_nonblack_frame_ms": 3724.5,
+            "first_motion_ms": 4016.16,
+            "cache_state": "cold",
+            "open_status": "ok"
+          },
+          {
+            "supported": true,
+            "window_appear_ms": 3638.16,
+            "first_nonblack_frame_ms": 3726.97,
+            "first_motion_ms": 4019.83,
+            "cache_state": "cold",
+            "open_status": "ok"
+          }
+        ],
+        "warm_trials": [
+          {
+            "supported": true,
+            "window_appear_ms": 0,
+            "first_nonblack_frame_ms": 121.85,
+            "first_motion_ms": 395.13,
+            "cache_state": "warm",
+            "open_status": "ok"
+          },
+          {
+            "supported": true,
+            "window_appear_ms": 0,
+            "first_nonblack_frame_ms": 83.99,
+            "first_motion_ms": null,
+            "cache_state": "warm",
+            "open_status": "ok"
+          }
+        ]
+      },
+      "open_av1_8b_4k60": {
+        "supported": true,
+        "cold_trials": [
+          {
+            "supported": true,
+            "window_appear_ms": 3646.98,
+            "first_nonblack_frame_ms": 3726.52,
+            "first_motion_ms": 4031.7,
+            "cache_state": "cold",
+            "open_status": "ok"
+          },
+          {
+            "supported": true,
+            "window_appear_ms": 3634.76,
+            "first_nonblack_frame_ms": 3731.71,
+            "first_motion_ms": 4071.89,
+            "cache_state": "cold",
+            "open_status": "ok"
+          }
+        ],
+        "warm_trials": [
+          {
+            "supported": true,
+            "window_appear_ms": 0,
+            "first_nonblack_frame_ms": 102.02,
+            "first_motion_ms": 352.95,
+            "cache_state": "warm",
+            "open_status": "ok"
+          },
+          {
+            "supported": true,
+            "window_appear_ms": 0,
+            "first_nonblack_frame_ms": 82.64,
+            "first_motion_ms": null,
+            "cache_state": "warm",
+            "open_status": "ok"
+          }
+        ]
+      },
+      "open_prores_422_hq_4k60": {
+        "supported": true,
+        "cold_trials": [
+          {
+            "supported": true,
+            "window_appear_ms": 3571.87,
+            "first_nonblack_frame_ms": 3666,
+            "first_motion_ms": 3937.41,
+            "cache_state": "cold",
+            "open_status": "ok"
+          },
+          {
+            "supported": true,
+            "window_appear_ms": 3619.78,
+            "first_nonblack_frame_ms": 3707.12,
+            "first_motion_ms": 4009.32,
+            "cache_state": "cold",
+            "open_status": "ok"
+          }
+        ],
+        "warm_trials": [
+          {
+            "supported": true,
+            "window_appear_ms": 0,
+            "first_nonblack_frame_ms": 107.04,
+            "first_motion_ms": 387.44,
+            "cache_state": "warm",
+            "open_status": "ok"
+          },
+          {
+            "supported": true,
+            "window_appear_ms": 0,
+            "first_nonblack_frame_ms": 89.56,
+            "first_motion_ms": null,
+            "cache_state": "warm",
+            "open_status": "ok"
+          }
+        ]
+      },
+      "open_dnxhr_hqx_4k60": {
+        "supported": true,
+        "cold_trials": [
+          {
+            "supported": true,
+            "window_appear_ms": 3651.49,
+            "first_nonblack_frame_ms": 3737.78,
+            "first_motion_ms": 4041.77,
+            "cache_state": "cold",
+            "open_status": "ok"
+          },
+          {
+            "supported": true,
+            "window_appear_ms": 3672.26,
+            "first_nonblack_frame_ms": 3756.47,
+            "first_motion_ms": 4067.44,
+            "cache_state": "cold",
+            "open_status": "ok"
+          }
+        ],
+        "warm_trials": [
+          {
+            "supported": true,
+            "window_appear_ms": 0,
+            "first_nonblack_frame_ms": 246.41,
+            "first_motion_ms": 426.9,
+            "cache_state": "warm",
+            "open_status": "ok"
+          },
+          {
+            "supported": true,
+            "window_appear_ms": 0,
+            "first_nonblack_frame_ms": 86.24,
+            "first_motion_ms": null,
+            "cache_state": "warm",
+            "open_status": "ok"
+          }
+        ]
+      },
+      "open_ffv1_16b_4k30": {
+        "supported": true,
+        "cold_trials": [
+          {
+            "supported": true,
+            "window_appear_ms": 3616.76,
+            "first_nonblack_frame_ms": 3696.86,
+            "first_motion_ms": 3993,
+            "cache_state": "cold",
+            "open_status": "ok"
+          },
+          {
+            "supported": true,
+            "window_appear_ms": 3595.75,
+            "first_nonblack_frame_ms": 3675.38,
+            "first_motion_ms": 3978.63,
+            "cache_state": "cold",
+            "open_status": "ok"
+          }
+        ],
+        "warm_trials": [
+          {
+            "supported": true,
+            "window_appear_ms": 0,
+            "first_nonblack_frame_ms": 508.7,
+            "first_motion_ms": 389.35,
+            "cache_state": "warm",
+            "open_status": "ok"
+          },
+          {
+            "supported": true,
+            "window_appear_ms": 0,
+            "first_nonblack_frame_ms": 82.77,
+            "first_motion_ms": null,
+            "cache_state": "warm",
+            "open_status": "ok"
+          }
+        ]
+      }
+    },
+    "t3_color_fidelity": {
+      "color_rec709_8b_sdr": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 30.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 18.56,
+            "cpu_pct_peak": 18.56,
+            "phys_footprint_peak_mb": 3014.2,
+            "rss_peak_mb": 3014.2,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      },
+      "color_rec709_10b_sdr": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 30.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 18.14,
+            "cpu_pct_peak": 18.14,
+            "phys_footprint_peak_mb": 3119.4,
+            "rss_peak_mb": 3119.4,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      },
+      "color_bt601_matrix_sdr": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 30.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 19.15,
+            "cpu_pct_peak": 19.15,
+            "phys_footprint_peak_mb": 3053.6,
+            "rss_peak_mb": 3053.6,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      },
+      "color_full_range_sdr": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 30.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 19.11,
+            "cpu_pct_peak": 19.11,
+            "phys_footprint_peak_mb": 3074.8,
+            "rss_peak_mb": 3074.8,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      },
+      "color_slog3_10b": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 30.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 21.3,
+            "cpu_pct_peak": 21.3,
+            "phys_footprint_peak_mb": 3144.2,
+            "rss_peak_mb": 3144.2,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      },
+      "color_hdr10_pq_10b": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 30.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 21.4,
+            "cpu_pct_peak": 21.4,
+            "phys_footprint_peak_mb": 3059.8,
+            "rss_peak_mb": 3059.8,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      },
+      "color_hlg_10b": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 30.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 20.68,
+            "cpu_pct_peak": 20.68,
+            "phys_footprint_peak_mb": 3032.9,
+            "rss_peak_mb": 3032.9,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      },
+      "real_color_sony_slog3": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 25.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 17.42,
+            "cpu_pct_peak": 17.42,
+            "phys_footprint_peak_mb": 2944.8,
+            "rss_peak_mb": 2944.8,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      },
+      "real_color_canon_clog2": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 25.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 16.16,
+            "cpu_pct_peak": 16.16,
+            "phys_footprint_peak_mb": 2581.8,
+            "rss_peak_mb": 2581.8,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      },
+      "real_color_fuji_flog2": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 25.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 16.1,
+            "cpu_pct_peak": 16.1,
+            "phys_footprint_peak_mb": 2206.9,
+            "rss_peak_mb": 2206.9,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      },
+      "real_color_panasonic_vlog": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 25.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 18.85,
+            "cpu_pct_peak": 18.85,
+            "phys_footprint_peak_mb": 1025.3,
+            "rss_peak_mb": 1025.3,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      },
+      "real_color_nikon_nlog": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 50.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 18.1,
+            "cpu_pct_peak": 18.1,
+            "phys_footprint_peak_mb": 1034.3,
+            "rss_peak_mb": 1034.3,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      },
+      "real_color_apple_log": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 24.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 16.33,
+            "cpu_pct_peak": 16.33,
+            "phys_footprint_peak_mb": 1763.0,
+            "rss_peak_mb": 1763.0,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1)."
+          }
+        ]
+      }
+    },
+    "t4_real_world_stress": {
+      "stress_avsync_h264_4k60_aac2ch": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 19.91,
+            "cpu_pct_peak": 19.91,
+            "phys_footprint_peak_mb": 3007.9,
+            "rss_peak_mb": 3007.9,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1).",
+            "is_track_b_real_camera": false
+          }
+        ]
+      },
+      "stress_avsync_prores_4k60_pcm51": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 19.74,
+            "cpu_pct_peak": 19.74,
+            "phys_footprint_peak_mb": 2979.3,
+            "rss_peak_mb": 2979.3,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1).",
+            "is_track_b_real_camera": false
+          }
+        ]
+      },
+      "stress_prores4444_alpha_4k30": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 30.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 18.76,
+            "cpu_pct_peak": 18.76,
+            "phys_footprint_peak_mb": 3104.9,
+            "rss_peak_mb": 3104.9,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1).",
+            "is_track_b_real_camera": false
+          }
+        ]
+      },
+      "stress_vfr_h264_24_60_4k": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 42.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 19.85,
+            "cpu_pct_peak": 19.85,
+            "phys_footprint_peak_mb": 3494.7,
+            "rss_peak_mb": 3494.7,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1).",
+            "is_track_b_real_camera": false
+          }
+        ]
+      },
+      "stress_oddres_hevc_1918x1078_60": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 18.1,
+            "cpu_pct_peak": 18.1,
+            "phys_footprint_peak_mb": 3134.5,
+            "rss_peak_mb": 3134.5,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1).",
+            "is_track_b_real_camera": false
+          }
+        ]
+      },
+      "stress_anamorphic_1440x1080_dar169": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 29.97,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 19.83,
+            "cpu_pct_peak": 19.83,
+            "phys_footprint_peak_mb": 3094.6,
+            "rss_peak_mb": 3094.6,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1).",
+            "is_track_b_real_camera": false
+          }
+        ]
+      },
+      "tb_braw_bmcc6k_5to1": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 23.976,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 10.5,
+            "cpu_pct_peak": 10.5,
+            "phys_footprint_peak_mb": 2946.6,
+            "rss_peak_mb": 2946.6,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1).",
+            "is_track_b_real_camera": true
+          }
+        ]
+      },
+      "tb_red2_komodox_6k_r3d": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 24.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 12.58,
+            "cpu_pct_peak": 12.58,
+            "phys_footprint_peak_mb": 770.0,
+            "rss_peak_mb": 770.0,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1).",
+            "is_track_b_real_camera": true
+          }
+        ]
+      },
+      "tb_nikon_z8_nraw_nlog": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 23.976,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 13.29,
+            "cpu_pct_peak": 13.29,
+            "phys_footprint_peak_mb": 1198.1,
+            "rss_peak_mb": 1198.1,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1).",
+            "is_track_b_real_camera": true
+          }
+        ]
+      },
+      "tb_sony_venice_xocn_xt": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 23.976,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 17.57,
+            "cpu_pct_peak": 17.57,
+            "phys_footprint_peak_mb": 1562.0,
+            "rss_peak_mb": 1562.0,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1).",
+            "is_track_b_real_camera": true
+          }
+        ]
+      },
+      "tb_sony_venice_xocn_st": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 25.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 17.49,
+            "cpu_pct_peak": 17.49,
+            "phys_footprint_peak_mb": 1380.8,
+            "rss_peak_mb": 1380.8,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1).",
+            "is_track_b_real_camera": true
+          }
+        ]
+      },
+      "tb_arri_alexa35_logc4_mxf": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 24.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 17.7,
+            "cpu_pct_peak": 17.7,
+            "phys_footprint_peak_mb": 1823.5,
+            "rss_peak_mb": 1823.5,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1).",
+            "is_track_b_real_camera": true
+          }
+        ]
+      },
+      "tb_canon_c400_clog2_mxf": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 25.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 17.3,
+            "cpu_pct_peak": 17.3,
+            "phys_footprint_peak_mb": 2597.3,
+            "rss_peak_mb": 2597.3,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1).",
+            "is_track_b_real_camera": true
+          }
+        ]
+      },
+      "tb_phantom_14b_bayer_cine": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 12.83,
+            "cpu_pct_peak": 12.83,
+            "phys_footprint_peak_mb": 2243.4,
+            "rss_peak_mb": 2243.4,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1).",
+            "is_track_b_real_camera": true
+          }
+        ]
+      },
+      "tb_dcp_xctech_4k": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 24.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 12.65,
+            "cpu_pct_peak": 12.65,
+            "phys_footprint_peak_mb": 759.3,
+            "rss_peak_mb": 759.3,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1).",
+            "is_track_b_real_camera": true
+          }
+        ]
+      },
+      "tb_hevc_dv_p81_hdr10": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 19.35,
+            "cpu_pct_peak": 19.35,
+            "phys_footprint_peak_mb": 1038.5,
+            "rss_peak_mb": 1038.5,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1).",
+            "is_track_b_real_camera": true
+          }
+        ]
+      }
+    },
+    "t5_interactive_seek": {
+      "seek_h264_4k60_gop120": {
+        "supported": false,
+        "seeks": []
+      },
+      "seek_prores422hq_4k60": {
+        "supported": false,
+        "seeks": []
+      }
+    },
+    "t6_sustained_soak": {
+      "soak_hevc10_422_4k60_60s": {
+        "supported": false,
+        "duration_s": 0.0,
+        "target_fps": 60.0
+      },
+      "soak_prores422hq_4k60_60s": {
+        "supported": false,
+        "duration_s": 0.0,
+        "target_fps": 60.0
+      }
+    }
+  }
+}

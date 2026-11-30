@@ -1,0 +1,5306 @@
+{
+  "schema_version": "ASPB-3.0",
+  "player_id": "resolve",
+  "player_name": "DaVinci Resolve Studio",
+  "player_version": "21.2.0",
+  "player_profile": "default",
+  "launch_method": "shipping_app_bundle",
+  "measurement_probe": "macos_sck_120hz_v3",
+  "timestamp_utc": "2026-11-29T23:59:15Z",
+  "idle_phys_footprint_mb": 1242.6,
+  "tracks": {
+    "t1_core_fluency": {
+      "h264_8b_420_4k60": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 60.03,
+            "sc_capture_fps": 110.37,
+            "frames_expected": 228,
+            "frames_presented": 218,
+            "frames_dropped": 10,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 17.613,
+            "p95_jitter_ms": 7.733,
+            "p99_jitter_ms": 8.096,
+            "max_stall_ms": 24.27,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 59.02,
+            "cpu_pct_peak": 73.88,
+            "phys_footprint_peak_mb": 3505.6,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 1685.8,
+            "gpu_device_util_avg": 54.3,
+            "gpu_watts_avg": 1.398,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 24.59,
+            "thermal_state_peak": "nominal",
+            "audio_active": true,
+            "audio_present": true,
+            "audio_rms_dbfs": -33.83,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=218, sc_hz=110.4, stalls250=0, max_stall=24.3ms, patch_anch=False, audio_db=-33.83, profile=default",
+            "patch_rgbs_srgb": [
+              [
+                36.03,
+                36.03,
+                40.8
+              ],
+              [
+                48.55,
+                48.55,
+                52.53
+              ],
+              [
+                48.42,
+                48.42,
+                52.38
+              ],
+              [
+                46.46,
+                46.46,
+                50.67
+              ],
+              [
+                52.12,
+                52.12,
+                56.15
+              ],
+              [
+                61.79,
+                61.79,
+                65.25
+              ],
+              [
+                51.66,
+                46.36,
+                50.29
+              ],
+              [
+                51.36,
+                51.36,
+                55.31
+              ],
+              [
+                33.0,
+                33.0,
+                37.99
+              ],
+              [
+                43.63,
+                43.63,
+                47.99
+              ],
+              [
+                65.59,
+                65.59,
+                69.87
+              ],
+              [
+                71.4,
+                71.4,
+                75.58
+              ]
+            ],
+            "gray_ramp_rgbs_srgb": [
+              [
+                25.02,
+                24.99,
+                25.02
+              ],
+              [
+                186.0,
+                186.0,
+                186.0
+              ],
+              [
+                161.16,
+                110.01,
+                63.14
+              ],
+              [
+                148.69,
+                130.0,
+                155.35
+              ],
+              [
+                92.72,
+                119.01,
+                98.05
+              ],
+              [
+                95.68,
+                79.0,
+                38.33
+              ]
+            ]
+          },
+          {
+            "supported": false,
+            "open_status": "unsupported",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 0.0,
+            "cpu_pct_peak": 0.0,
+            "phys_footprint_peak_mb": 0.0,
+            "rss_peak_mb": 0.0,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "Resolve MediaPool rejected t1_01_h264_8b_420_4k60.mp4."
+          }
+        ]
+      },
+      "hevc_10b_422_4k60": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 60.08,
+            "sc_capture_fps": 107.37,
+            "frames_expected": 226,
+            "frames_presented": 217,
+            "frames_dropped": 9,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 17.684,
+            "p95_jitter_ms": 8.223,
+            "p99_jitter_ms": 10.98,
+            "max_stall_ms": 28.32,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 70.46,
+            "cpu_pct_peak": 80.81,
+            "phys_footprint_peak_mb": 3603.9,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 1345.8,
+            "gpu_device_util_avg": 56.0,
+            "gpu_watts_avg": 1.407,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 24.66,
+            "thermal_state_peak": "nominal",
+            "audio_active": true,
+            "audio_present": true,
+            "audio_rms_dbfs": -33.83,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=217, sc_hz=107.4, stalls250=0, max_stall=28.3ms, patch_anch=False, audio_db=-33.83, profile=default",
+            "patch_rgbs_srgb": [
+              [
+                36.03,
+                36.03,
+                40.8
+              ],
+              [
+                48.55,
+                48.55,
+                52.53
+              ],
+              [
+                48.42,
+                48.42,
+                52.38
+              ],
+              [
+                46.46,
+                46.46,
+                50.67
+              ],
+              [
+                52.12,
+                52.12,
+                56.15
+              ],
+              [
+                61.79,
+                61.79,
+                65.25
+              ],
+              [
+                51.66,
+                46.36,
+                50.29
+              ],
+              [
+                51.36,
+                51.36,
+                55.31
+              ],
+              [
+                33.0,
+                33.0,
+                37.99
+              ],
+              [
+                43.63,
+                43.63,
+                47.99
+              ],
+              [
+                65.59,
+                65.59,
+                69.87
+              ],
+              [
+                71.4,
+                71.4,
+                75.58
+              ]
+            ],
+            "gray_ramp_rgbs_srgb": [
+              [
+                24.89,
+                24.84,
+                25.09
+              ],
+              [
+                186.15,
+                186.12,
+                186.2
+              ],
+              [
+                161.93,
+                110.11,
+                63.32
+              ],
+              [
+                148.84,
+                129.67,
+                154.96
+              ],
+              [
+                93.3,
+                118.37,
+                98.74
+              ],
+              [
+                95.73,
+                79.0,
+                37.99
+              ]
+            ]
+          },
+          {
+            "supported": false,
+            "open_status": "unsupported",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 0.0,
+            "cpu_pct_peak": 0.0,
+            "phys_footprint_peak_mb": 0.0,
+            "rss_peak_mb": 0.0,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "Resolve MediaPool rejected t1_06_hevc_10b_422_4k60.mp4."
+          }
+        ]
+      },
+      "hevc_10b_420_4k60_hdr10": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 59.33,
+            "sc_capture_fps": 98.42,
+            "frames_expected": 225,
+            "frames_presented": 215,
+            "frames_dropped": 10,
+            "drop_rate": 0.0112,
+            "p50_interval_ms": 17.521,
+            "p95_jitter_ms": 8.384,
+            "p99_jitter_ms": 10.57,
+            "max_stall_ms": 33.07,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 66.28,
+            "cpu_pct_peak": 79.87,
+            "phys_footprint_peak_mb": 3607.7,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 1386.8,
+            "gpu_device_util_avg": 52.15,
+            "gpu_watts_avg": 1.265,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 22.25,
+            "thermal_state_peak": "nominal",
+            "audio_active": true,
+            "audio_present": true,
+            "audio_rms_dbfs": -33.83,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=215, sc_hz=98.4, stalls250=0, max_stall=33.1ms, patch_anch=False, audio_db=-33.83, profile=default",
+            "patch_rgbs_srgb": [
+              [
+                36.87,
+                36.87,
+                41.67
+              ],
+              [
+                49.47,
+                49.47,
+                53.68
+              ],
+              [
+                51.1,
+                51.1,
+                55.08
+              ],
+              [
+                47.46,
+                47.46,
+                51.66
+              ],
+              [
+                52.68,
+                52.68,
+                56.76
+              ],
+              [
+                62.32,
+                62.32,
+                65.89
+              ],
+              [
+                52.38,
+                47.02,
+                51.1
+              ],
+              [
+                53.01,
+                53.01,
+                56.87
+              ],
+              [
+                33.61,
+                33.61,
+                38.68
+              ],
+              [
+                44.55,
+                44.55,
+                49.01
+              ],
+              [
+                69.21,
+                69.21,
+                73.36
+              ],
+              [
+                77.65,
+                77.65,
+                81.4
+              ]
+            ],
+            "gray_ramp_rgbs_srgb": [
+              [
+                48.4,
+                48.4,
+                48.4
+              ],
+              [
+                140.25,
+                139.66,
+                140.22
+              ],
+              [
+                130.38,
+                110.64,
+                91.29
+              ],
+              [
+                125.64,
+                121.05,
+                130.31
+              ],
+              [
+                106.62,
+                117.4,
+                106.69
+              ],
+              [
+                81.98,
+                77.39,
+                60.15
+              ]
+            ],
+            "hdr_peak_linear_rgb": [
+              0.563,
+              0.563,
+              0.563
+            ]
+          },
+          {
+            "supported": false,
+            "open_status": "unsupported",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 0.0,
+            "cpu_pct_peak": 0.0,
+            "phys_footprint_peak_mb": 0.0,
+            "rss_peak_mb": 0.0,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "Resolve MediaPool rejected t1_07_hevc_10b_420_4k60_hdr10.mp4."
+          }
+        ]
+      },
+      "av1_8b_420_4k60": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 60.02,
+            "sc_capture_fps": 107.47,
+            "frames_expected": 224,
+            "frames_presented": 216,
+            "frames_dropped": 8,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 17.522,
+            "p95_jitter_ms": 7.763,
+            "p99_jitter_ms": 8.429,
+            "max_stall_ms": 24.96,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 55.0,
+            "cpu_pct_peak": 76.25,
+            "phys_footprint_peak_mb": 3772.1,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 1444.0,
+            "gpu_device_util_avg": 55.25,
+            "gpu_watts_avg": 1.414,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 24.69,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=180, sc_hz=107.5, stalls250=0, max_stall=25.0ms, patch_anch=False, audio_db=-140, profile=default",
+            "patch_rgbs_srgb": [
+              [
+                36.03,
+                36.03,
+                40.8
+              ],
+              [
+                48.55,
+                48.55,
+                52.53
+              ],
+              [
+                48.42,
+                48.42,
+                52.38
+              ],
+              [
+                46.46,
+                46.46,
+                50.67
+              ],
+              [
+                52.12,
+                52.12,
+                56.15
+              ],
+              [
+                61.79,
+                61.79,
+                65.25
+              ],
+              [
+                51.66,
+                46.36,
+                50.29
+              ],
+              [
+                51.36,
+                51.36,
+                55.31
+              ],
+              [
+                33.0,
+                33.0,
+                37.99
+              ],
+              [
+                43.63,
+                43.63,
+                47.99
+              ],
+              [
+                65.59,
+                65.59,
+                69.87
+              ],
+              [
+                71.4,
+                71.4,
+                75.58
+              ]
+            ],
+            "gray_ramp_rgbs_srgb": [
+              [
+                25.37,
+                25.4,
+                25.5
+              ],
+              [
+                128.09,
+                107.0,
+                107.35
+              ],
+              [
+                109.65,
+                194.11,
+                89.99
+              ],
+              [
+                122.27,
+                137.78,
+                166.67
+              ],
+              [
+                100.55,
+                215.04,
+                208.97
+              ],
+              [
+                98.99,
+                99.63,
+                99.63
+              ]
+            ]
+          },
+          {
+            "supported": false,
+            "open_status": "unsupported",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 0.0,
+            "cpu_pct_peak": 0.0,
+            "phys_footprint_peak_mb": 0.0,
+            "rss_peak_mb": 0.0,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "Resolve MediaPool rejected 28_av1_8b_420_4k60.mp4."
+          }
+        ]
+      },
+      "vp9_8b_420_4k60": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 60.58,
+            "sc_capture_fps": 109.31,
+            "frames_expected": 226,
+            "frames_presented": 221,
+            "frames_dropped": 5,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 17.635,
+            "p95_jitter_ms": 7.939,
+            "p99_jitter_ms": 8.509,
+            "max_stall_ms": 76.4,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 168.64,
+            "cpu_pct_peak": 426.43,
+            "phys_footprint_peak_mb": 4780.4,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 2279.9,
+            "gpu_device_util_avg": 50.65,
+            "gpu_watts_avg": 1.579,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 27.2,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=180, sc_hz=109.3, stalls250=0, max_stall=76.4ms, patch_anch=False, audio_db=-140, profile=default",
+            "patch_rgbs_srgb": [
+              [
+                36.03,
+                36.03,
+                40.8
+              ],
+              [
+                48.55,
+                48.55,
+                52.53
+              ],
+              [
+                48.42,
+                48.42,
+                52.38
+              ],
+              [
+                46.46,
+                46.46,
+                50.67
+              ],
+              [
+                52.12,
+                52.12,
+                56.15
+              ],
+              [
+                61.79,
+                61.79,
+                65.25
+              ],
+              [
+                51.66,
+                46.36,
+                50.29
+              ],
+              [
+                51.36,
+                51.36,
+                55.31
+              ],
+              [
+                33.0,
+                33.0,
+                37.99
+              ],
+              [
+                43.63,
+                43.63,
+                47.99
+              ],
+              [
+                65.59,
+                65.59,
+                69.87
+              ],
+              [
+                71.4,
+                71.4,
+                75.58
+              ]
+            ],
+            "gray_ramp_rgbs_srgb": [
+              [
+                25.65,
+                24.71,
+                26.7
+              ],
+              [
+                130.31,
+                106.95,
+                110.47
+              ],
+              [
+                110.21,
+                193.77,
+                91.26
+              ],
+              [
+                124.34,
+                137.85,
+                168.81
+              ],
+              [
+                101.8,
+                215.07,
+                209.92
+              ],
+              [
+                99.22,
+                99.58,
+                99.76
+              ]
+            ]
+          },
+          {
+            "supported": false,
+            "open_status": "unsupported",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 0.0,
+            "cpu_pct_peak": 0.0,
+            "phys_footprint_peak_mb": 0.0,
+            "rss_peak_mb": 0.0,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "Resolve MediaPool rejected 30_vp9_8b_420_4k60.webm."
+          }
+        ]
+      },
+      "h264_8b_420_4k120": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 120.0,
+            "measured_fps": 111.53,
+            "sc_capture_fps": 111.53,
+            "frames_expected": 450,
+            "frames_presented": 401,
+            "frames_dropped": 49,
+            "drop_rate": 0.0706,
+            "p50_interval_ms": 8.733,
+            "p95_jitter_ms": 2.599,
+            "p99_jitter_ms": 3.218,
+            "max_stall_ms": 11.81,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 57.57,
+            "cpu_pct_peak": 65.65,
+            "phys_footprint_peak_mb": 4715.0,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 2205.1,
+            "gpu_device_util_avg": 58.25,
+            "gpu_watts_avg": 1.929,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 18.21,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=401, sc_hz=111.5, stalls250=0, max_stall=11.8ms, patch_anch=False, audio_db=-140, profile=default",
+            "patch_rgbs_srgb": [
+              [
+                36.03,
+                36.03,
+                40.8
+              ],
+              [
+                48.55,
+                48.55,
+                52.53
+              ],
+              [
+                48.42,
+                48.42,
+                52.38
+              ],
+              [
+                46.46,
+                46.46,
+                50.67
+              ],
+              [
+                52.12,
+                52.12,
+                56.15
+              ],
+              [
+                61.79,
+                61.79,
+                65.25
+              ],
+              [
+                51.66,
+                46.36,
+                50.29
+              ],
+              [
+                51.36,
+                51.36,
+                55.31
+              ],
+              [
+                33.0,
+                33.0,
+                37.99
+              ],
+              [
+                43.63,
+                43.63,
+                47.99
+              ],
+              [
+                73.77,
+                73.77,
+                77.85
+              ],
+              [
+                80.96,
+                80.96,
+                84.89
+              ]
+            ],
+            "gray_ramp_rgbs_srgb": [
+              [
+                25.04,
+                25.04,
+                25.09
+              ],
+              [
+                186.0,
+                186.0,
+                186.0
+              ],
+              [
+                160.93,
+                110.01,
+                63.37
+              ],
+              [
+                148.87,
+                129.95,
+                155.27
+              ],
+              [
+                92.77,
+                119.03,
+                98.28
+              ],
+              [
+                95.68,
+                79.0,
+                38.33
+              ]
+            ]
+          },
+          {
+            "supported": false,
+            "open_status": "unsupported",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 120.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 0.0,
+            "cpu_pct_peak": 0.0,
+            "phys_footprint_peak_mb": 0.0,
+            "rss_peak_mb": 0.0,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "Resolve MediaPool rejected t1_13_h264_8b_420_4k120.mp4."
+          }
+        ]
+      },
+      "prores_422hq_4k120": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 120.0,
+            "measured_fps": 111.65,
+            "sc_capture_fps": 111.65,
+            "frames_expected": 446,
+            "frames_presented": 400,
+            "frames_dropped": 46,
+            "drop_rate": 0.0696,
+            "p50_interval_ms": 8.828,
+            "p95_jitter_ms": 2.205,
+            "p99_jitter_ms": 2.715,
+            "max_stall_ms": 11.58,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 63.82,
+            "cpu_pct_peak": 75.7,
+            "phys_footprint_peak_mb": 4036.2,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 1635.0,
+            "gpu_device_util_avg": 62.35,
+            "gpu_watts_avg": 1.653,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 15.52,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=400, sc_hz=111.7, stalls250=0, max_stall=11.6ms, patch_anch=False, audio_db=-140, profile=default",
+            "patch_rgbs_srgb": [
+              [
+                36.03,
+                36.03,
+                40.8
+              ],
+              [
+                48.55,
+                48.55,
+                52.53
+              ],
+              [
+                48.42,
+                48.42,
+                52.38
+              ],
+              [
+                46.46,
+                46.46,
+                50.67
+              ],
+              [
+                52.12,
+                52.12,
+                56.15
+              ],
+              [
+                61.79,
+                61.79,
+                65.25
+              ],
+              [
+                51.66,
+                46.36,
+                50.29
+              ],
+              [
+                51.36,
+                51.36,
+                55.31
+              ],
+              [
+                33.0,
+                33.0,
+                37.99
+              ],
+              [
+                43.63,
+                43.63,
+                47.99
+              ],
+              [
+                73.77,
+                73.77,
+                77.85
+              ],
+              [
+                80.91,
+                80.91,
+                84.84
+              ]
+            ],
+            "gray_ramp_rgbs_srgb": [
+              [
+                24.99,
+                24.99,
+                24.99
+              ],
+              [
+                186.0,
+                186.0,
+                186.0
+              ],
+              [
+                161.16,
+                110.01,
+                63.16
+              ],
+              [
+                148.66,
+                129.67,
+                154.66
+              ],
+              [
+                93.33,
+                118.35,
+                97.33
+              ],
+              [
+                95.68,
+                79.0,
+                37.99
+              ]
+            ]
+          },
+          {
+            "supported": false,
+            "open_status": "unsupported",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 120.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 0.0,
+            "cpu_pct_peak": 0.0,
+            "phys_footprint_peak_mb": 0.0,
+            "rss_peak_mb": 0.0,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "Resolve MediaPool rejected t1_16_prores_422hq_4k120.mov."
+          }
+        ]
+      },
+      "prores_422_hq_4k60": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 60.13,
+            "sc_capture_fps": 110.47,
+            "frames_expected": 224,
+            "frames_presented": 216,
+            "frames_dropped": 8,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 17.595,
+            "p95_jitter_ms": 6.394,
+            "p99_jitter_ms": 7.93,
+            "max_stall_ms": 20.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 39.64,
+            "cpu_pct_peak": 45.22,
+            "phys_footprint_peak_mb": 3749.3,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 1572.8,
+            "gpu_device_util_avg": 52.6,
+            "gpu_watts_avg": 1.422,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 24.75,
+            "thermal_state_peak": "nominal",
+            "audio_active": true,
+            "audio_present": true,
+            "audio_rms_dbfs": -33.82,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=216, sc_hz=110.5, stalls250=0, max_stall=20.0ms, patch_anch=False, audio_db=-33.82, profile=default",
+            "patch_rgbs_srgb": [
+              [
+                36.03,
+                36.03,
+                40.8
+              ],
+              [
+                48.55,
+                48.55,
+                52.53
+              ],
+              [
+                48.42,
+                48.42,
+                52.38
+              ],
+              [
+                46.46,
+                46.46,
+                50.67
+              ],
+              [
+                52.12,
+                52.12,
+                56.15
+              ],
+              [
+                61.79,
+                61.79,
+                65.25
+              ],
+              [
+                51.66,
+                46.36,
+                50.29
+              ],
+              [
+                51.36,
+                51.36,
+                55.31
+              ],
+              [
+                33.0,
+                33.0,
+                37.99
+              ],
+              [
+                43.63,
+                43.63,
+                47.99
+              ],
+              [
+                65.59,
+                65.59,
+                69.87
+              ],
+              [
+                71.4,
+                71.4,
+                75.58
+              ]
+            ],
+            "gray_ramp_rgbs_srgb": [
+              [
+                24.99,
+                24.99,
+                24.99
+              ],
+              [
+                186.0,
+                186.0,
+                186.0
+              ],
+              [
+                161.16,
+                110.01,
+                63.16
+              ],
+              [
+                148.66,
+                129.67,
+                154.66
+              ],
+              [
+                93.33,
+                118.35,
+                97.33
+              ],
+              [
+                95.68,
+                79.0,
+                37.99
+              ]
+            ]
+          },
+          {
+            "supported": false,
+            "open_status": "unsupported",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 0.0,
+            "cpu_pct_peak": 0.0,
+            "phys_footprint_peak_mb": 0.0,
+            "rss_peak_mb": 0.0,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "Resolve MediaPool rejected t1_20_prores_422_hq_4k60.mov."
+          }
+        ]
+      },
+      "prores_4444_10b_4k60": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 60.2,
+            "sc_capture_fps": 110.65,
+            "frames_expected": 224,
+            "frames_presented": 217,
+            "frames_dropped": 7,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 17.589,
+            "p95_jitter_ms": 7.572,
+            "p99_jitter_ms": 7.921,
+            "max_stall_ms": 20.26,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 40.78,
+            "cpu_pct_peak": 52.74,
+            "phys_footprint_peak_mb": 3798.3,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 1674.5,
+            "gpu_device_util_avg": 54.65,
+            "gpu_watts_avg": 1.399,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 24.25,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=217, sc_hz=110.7, stalls250=0, max_stall=20.3ms, patch_anch=False, audio_db=-140, profile=default",
+            "patch_rgbs_srgb": [
+              [
+                36.03,
+                36.03,
+                40.8
+              ],
+              [
+                48.55,
+                48.55,
+                52.53
+              ],
+              [
+                48.42,
+                48.42,
+                52.38
+              ],
+              [
+                46.46,
+                46.46,
+                50.67
+              ],
+              [
+                52.12,
+                52.12,
+                56.15
+              ],
+              [
+                61.79,
+                61.79,
+                65.25
+              ],
+              [
+                51.66,
+                46.36,
+                50.29
+              ],
+              [
+                51.36,
+                51.36,
+                55.31
+              ],
+              [
+                33.0,
+                33.0,
+                37.99
+              ],
+              [
+                43.63,
+                43.63,
+                47.99
+              ],
+              [
+                65.59,
+                65.59,
+                69.87
+              ],
+              [
+                71.4,
+                71.4,
+                75.58
+              ]
+            ],
+            "gray_ramp_rgbs_srgb": [
+              [
+                24.99,
+                24.99,
+                24.99
+              ],
+              [
+                186.0,
+                186.0,
+                186.0
+              ],
+              [
+                161.16,
+                110.01,
+                63.16
+              ],
+              [
+                148.66,
+                129.67,
+                154.66
+              ],
+              [
+                93.33,
+                118.35,
+                97.33
+              ],
+              [
+                95.68,
+                79.0,
+                37.99
+              ]
+            ]
+          },
+          {
+            "supported": false,
+            "open_status": "unsupported",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 0.0,
+            "cpu_pct_peak": 0.0,
+            "phys_footprint_peak_mb": 0.0,
+            "rss_peak_mb": 0.0,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "Resolve MediaPool rejected t1_21_prores_4444_10b_4k60.mov."
+          }
+        ]
+      },
+      "dnxhr_hqx_10b_4k60": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 60.16,
+            "sc_capture_fps": 110.56,
+            "frames_expected": 224,
+            "frames_presented": 217,
+            "frames_dropped": 7,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 17.678,
+            "p95_jitter_ms": 7.961,
+            "p99_jitter_ms": 8.514,
+            "max_stall_ms": 25.18,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 290.03,
+            "cpu_pct_peak": 318.55,
+            "phys_footprint_peak_mb": 4363.9,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 2274.3,
+            "gpu_device_util_avg": 55.5,
+            "gpu_watts_avg": 1.667,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 29.0,
+            "thermal_state_peak": "nominal",
+            "audio_active": true,
+            "audio_present": true,
+            "audio_rms_dbfs": -33.82,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=217, sc_hz=110.6, stalls250=0, max_stall=25.2ms, patch_anch=False, audio_db=-33.82, profile=default",
+            "patch_rgbs_srgb": [
+              [
+                36.03,
+                36.03,
+                40.8
+              ],
+              [
+                48.55,
+                48.55,
+                52.53
+              ],
+              [
+                48.42,
+                48.42,
+                52.38
+              ],
+              [
+                46.46,
+                46.46,
+                50.67
+              ],
+              [
+                52.12,
+                52.12,
+                56.15
+              ],
+              [
+                61.79,
+                61.79,
+                65.25
+              ],
+              [
+                51.66,
+                46.36,
+                50.29
+              ],
+              [
+                51.36,
+                51.36,
+                55.31
+              ],
+              [
+                33.0,
+                33.0,
+                37.99
+              ],
+              [
+                43.63,
+                43.63,
+                47.99
+              ],
+              [
+                65.59,
+                65.59,
+                69.87
+              ],
+              [
+                71.4,
+                71.4,
+                75.58
+              ]
+            ],
+            "gray_ramp_rgbs_srgb": [
+              [
+                24.99,
+                24.99,
+                24.99
+              ],
+              [
+                186.0,
+                186.0,
+                186.0
+              ],
+              [
+                157.34,
+                111.51,
+                61.99
+              ],
+              [
+                148.66,
+                129.67,
+                154.66
+              ],
+              [
+                93.33,
+                118.35,
+                97.33
+              ],
+              [
+                95.68,
+                79.0,
+                37.99
+              ]
+            ]
+          },
+          {
+            "supported": false,
+            "open_status": "unsupported",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 0.0,
+            "cpu_pct_peak": 0.0,
+            "phys_footprint_peak_mb": 0.0,
+            "rss_peak_mb": 0.0,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "Resolve MediaPool rejected t1_26_dnxhr_hqx_10b_4k60.mov."
+          }
+        ]
+      },
+      "cineform_10b_422_4k60": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 60.17,
+            "sc_capture_fps": 110.78,
+            "frames_expected": 223,
+            "frames_presented": 215,
+            "frames_dropped": 8,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 17.699,
+            "p95_jitter_ms": 7.556,
+            "p99_jitter_ms": 7.908,
+            "max_stall_ms": 22.31,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 286.18,
+            "cpu_pct_peak": 309.45,
+            "phys_footprint_peak_mb": 4629.6,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 2574.6,
+            "gpu_device_util_avg": 51.55,
+            "gpu_watts_avg": 1.514,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 26.36,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=180, sc_hz=110.8, stalls250=0, max_stall=22.3ms, patch_anch=False, audio_db=-140, profile=default",
+            "patch_rgbs_srgb": [
+              [
+                36.03,
+                36.03,
+                40.8
+              ],
+              [
+                48.55,
+                48.55,
+                52.53
+              ],
+              [
+                48.42,
+                48.42,
+                52.38
+              ],
+              [
+                46.46,
+                46.46,
+                50.67
+              ],
+              [
+                52.12,
+                52.12,
+                56.15
+              ],
+              [
+                61.79,
+                61.79,
+                65.25
+              ],
+              [
+                51.66,
+                46.36,
+                50.29
+              ],
+              [
+                51.36,
+                51.36,
+                55.31
+              ],
+              [
+                33.0,
+                33.0,
+                37.99
+              ],
+              [
+                43.63,
+                43.63,
+                47.99
+              ],
+              [
+                65.59,
+                65.59,
+                69.87
+              ],
+              [
+                71.4,
+                71.4,
+                75.58
+              ]
+            ],
+            "gray_ramp_rgbs_srgb": [
+              [
+                25.53,
+                25.47,
+                25.7
+              ],
+              [
+                129.03,
+                107.13,
+                107.38
+              ],
+              [
+                110.41,
+                194.18,
+                91.34
+              ],
+              [
+                122.94,
+                138.08,
+                167.23
+              ],
+              [
+                101.92,
+                214.86,
+                209.81
+              ],
+              [
+                99.22,
+                99.3,
+                99.2
+              ]
+            ]
+          },
+          {
+            "supported": false,
+            "open_status": "unsupported",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 0.0,
+            "cpu_pct_peak": 0.0,
+            "phys_footprint_peak_mb": 0.0,
+            "rss_peak_mb": 0.0,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "Resolve MediaPool rejected CineForm_3840x2160_60fps_Film1-422-3300Mbps_10bit_BT709_ASPB20.mov."
+          }
+        ]
+      },
+      "ffv1_16b_rgb_4k30": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 30.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 988.16,
+            "cpu_pct_peak": 988.16,
+            "phys_footprint_peak_mb": 6826.3,
+            "rss_peak_mb": 6826.3,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=2). profile=default"
+          }
+        ]
+      },
+      "utvideo_8b_422_4k60": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "unsupported",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 0.0,
+            "cpu_pct_peak": 0.0,
+            "phys_footprint_peak_mb": 0.0,
+            "rss_peak_mb": 0.0,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "Resolve MediaPool rejected t1_38_utvideo_8b_422_4k60.mov."
+          }
+        ]
+      },
+      "mjpeg_422_1080p60": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 60.12,
+            "sc_capture_fps": 111.53,
+            "frames_expected": 222,
+            "frames_presented": 215,
+            "frames_dropped": 7,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 17.634,
+            "p95_jitter_ms": 7.806,
+            "p99_jitter_ms": 8.027,
+            "max_stall_ms": 20.57,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 65.03,
+            "cpu_pct_peak": 75.24,
+            "phys_footprint_peak_mb": 3195.3,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 1451.5,
+            "gpu_device_util_avg": 50.9,
+            "gpu_watts_avg": 1.432,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 24.88,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=215, sc_hz=111.5, stalls250=0, max_stall=20.6ms, patch_anch=False, audio_db=-140, profile=default",
+            "patch_rgbs_srgb": [
+              [
+                36.03,
+                36.03,
+                40.8
+              ],
+              [
+                48.55,
+                48.55,
+                52.53
+              ],
+              [
+                48.42,
+                48.42,
+                52.38
+              ],
+              [
+                46.46,
+                46.46,
+                50.67
+              ],
+              [
+                52.12,
+                52.12,
+                56.15
+              ],
+              [
+                61.79,
+                61.79,
+                65.25
+              ],
+              [
+                51.66,
+                46.36,
+                50.29
+              ],
+              [
+                51.36,
+                51.36,
+                55.31
+              ],
+              [
+                33.0,
+                33.0,
+                37.99
+              ],
+              [
+                43.63,
+                43.63,
+                47.99
+              ],
+              [
+                65.59,
+                65.59,
+                69.87
+              ],
+              [
+                71.4,
+                71.4,
+                75.58
+              ]
+            ],
+            "gray_ramp_rgbs_srgb": [
+              [
+                24.0,
+                24.99,
+                23.51
+              ],
+              [
+                184.16,
+                186.0,
+                184.01
+              ],
+              [
+                151.83,
+                113.32,
+                61.0
+              ],
+              [
+                147.49,
+                129.0,
+                153.0
+              ],
+              [
+                92.67,
+                118.68,
+                96.34
+              ],
+              [
+                95.34,
+                79.0,
+                38.66
+              ]
+            ]
+          },
+          {
+            "supported": false,
+            "open_status": "unsupported",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 0.0,
+            "cpu_pct_peak": 0.0,
+            "phys_footprint_peak_mb": 0.0,
+            "rss_peak_mb": 0.0,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "Resolve MediaPool rejected t1_40_mjpeg_422_1080p60.mov."
+          }
+        ]
+      },
+      "edge_av_h264_4k60_aac2ch": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 60.09,
+            "sc_capture_fps": 110.91,
+            "frames_expected": 223,
+            "frames_presented": 215,
+            "frames_dropped": 8,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 17.595,
+            "p95_jitter_ms": 7.947,
+            "p99_jitter_ms": 8.44,
+            "max_stall_ms": 27.56,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 56.91,
+            "cpu_pct_peak": 80.02,
+            "phys_footprint_peak_mb": 3426.3,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 1131.9,
+            "gpu_device_util_avg": 55.6,
+            "gpu_watts_avg": 1.524,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 26.63,
+            "thermal_state_peak": "nominal",
+            "audio_active": true,
+            "audio_present": true,
+            "audio_rms_dbfs": -26.63,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=215, sc_hz=110.9, stalls250=0, max_stall=27.6ms, patch_anch=False, audio_db=-26.63, profile=default",
+            "patch_rgbs_srgb": [
+              [
+                36.03,
+                36.03,
+                40.8
+              ],
+              [
+                48.55,
+                48.55,
+                52.53
+              ],
+              [
+                48.42,
+                48.42,
+                52.38
+              ],
+              [
+                46.46,
+                46.46,
+                50.67
+              ],
+              [
+                52.12,
+                52.12,
+                56.15
+              ],
+              [
+                61.79,
+                61.79,
+                65.25
+              ],
+              [
+                51.66,
+                46.36,
+                50.29
+              ],
+              [
+                51.36,
+                51.36,
+                55.31
+              ],
+              [
+                33.0,
+                33.0,
+                37.99
+              ],
+              [
+                43.63,
+                43.63,
+                47.99
+              ],
+              [
+                65.59,
+                65.59,
+                69.87
+              ],
+              [
+                71.4,
+                71.4,
+                75.58
+              ]
+            ],
+            "gray_ramp_rgbs_srgb": [
+              [
+                25.02,
+                24.99,
+                25.02
+              ],
+              [
+                186.0,
+                186.0,
+                186.0
+              ],
+              [
+                161.16,
+                110.01,
+                63.16
+              ],
+              [
+                148.66,
+                130.0,
+                155.32
+              ],
+              [
+                92.67,
+                119.01,
+                97.97
+              ],
+              [
+                95.68,
+                79.0,
+                38.33
+              ]
+            ]
+          },
+          {
+            "supported": false,
+            "open_status": "unsupported",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 0.0,
+            "cpu_pct_peak": 0.0,
+            "phys_footprint_peak_mb": 0.0,
+            "rss_peak_mb": 0.0,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "Resolve MediaPool rejected t4_01_av_h264_4k60_aac2ch.mp4."
+          }
+        ]
+      },
+      "edge_prores4444_alpha_4k30": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 30.0,
+            "measured_fps": 30.12,
+            "sc_capture_fps": 106.92,
+            "frames_expected": 112,
+            "frames_presented": 108,
+            "frames_dropped": 4,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 34.554,
+            "p95_jitter_ms": 6.639,
+            "p99_jitter_ms": 7.093,
+            "max_stall_ms": 38.66,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 30.59,
+            "cpu_pct_peak": 61.39,
+            "phys_footprint_peak_mb": 3896.7,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 1526.0,
+            "gpu_device_util_avg": 49.55,
+            "gpu_watts_avg": 1.521,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 53.03,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=108, sc_hz=106.9, stalls250=0, max_stall=38.7ms, patch_anch=False, audio_db=-140, profile=default",
+            "patch_rgbs_srgb": [
+              [
+                36.03,
+                36.03,
+                40.8
+              ],
+              [
+                48.55,
+                48.55,
+                52.53
+              ],
+              [
+                48.42,
+                48.42,
+                52.38
+              ],
+              [
+                46.46,
+                46.46,
+                50.67
+              ],
+              [
+                52.12,
+                52.12,
+                56.15
+              ],
+              [
+                61.79,
+                61.79,
+                65.25
+              ],
+              [
+                51.59,
+                46.41,
+                50.34
+              ],
+              [
+                51.36,
+                51.36,
+                55.31
+              ],
+              [
+                33.0,
+                33.0,
+                37.99
+              ],
+              [
+                43.63,
+                43.63,
+                47.99
+              ],
+              [
+                65.59,
+                65.59,
+                69.87
+              ],
+              [
+                71.4,
+                71.4,
+                75.58
+              ]
+            ],
+            "gray_ramp_rgbs_srgb": [
+              [
+                24.99,
+                24.99,
+                24.99
+              ],
+              [
+                185.0,
+                185.0,
+                185.0
+              ],
+              [
+                160.5,
+                110.01,
+                63.16
+              ],
+              [
+                148.0,
+                129.67,
+                154.66
+              ],
+              [
+                93.33,
+                117.99,
+                97.33
+              ],
+              [
+                95.34,
+                79.0,
+                37.99
+              ]
+            ],
+            "alpha_matte_verified": true
+          },
+          {
+            "supported": false,
+            "open_status": "unsupported",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 30.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 0.0,
+            "cpu_pct_peak": 0.0,
+            "phys_footprint_peak_mb": 0.0,
+            "rss_peak_mb": 0.0,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "Resolve MediaPool rejected t4_03_prores4444_alpha_4k30.mov."
+          }
+        ]
+      },
+      "cinemadng_uncomp_12b_4k24": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 24.0,
+            "measured_fps": 24.07,
+            "sc_capture_fps": 109.07,
+            "frames_expected": 89,
+            "frames_presented": 86,
+            "frames_dropped": 3,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 43.56,
+            "p95_jitter_ms": 6.444,
+            "p99_jitter_ms": 12.377,
+            "max_stall_ms": 49.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 38.38,
+            "cpu_pct_peak": 54.42,
+            "phys_footprint_peak_mb": 4557.0,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 1762.5,
+            "gpu_device_util_avg": 68.55,
+            "gpu_watts_avg": 5.008,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 218.97,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=True, bc_unique=1, vis_unique=72, sc_hz=109.1, stalls250=0, max_stall=49.0ms, patch_anch=True, audio_db=-140, profile=default",
+            "patch_rgbs_srgb": [
+              [
+                157.44,
+                181.64,
+                172.97
+              ],
+              [
+                160.96,
+                187.14,
+                172.97
+              ],
+              [
+                158.61,
+                189.21,
+                166.36
+              ],
+              [
+                162.21,
+                191.94,
+                164.6
+              ],
+              [
+                163.68,
+                194.49,
+                159.35
+              ],
+              [
+                165.39,
+                195.43,
+                150.91
+              ],
+              [
+                171.0,
+                199.05,
+                147.11
+              ],
+              [
+                179.01,
+                200.69,
+                141.78
+              ],
+              [
+                184.21,
+                199.16,
+                130.92
+              ],
+              [
+                193.7,
+                198.36,
+                123.04
+              ],
+              [
+                198.44,
+                193.39,
+                116.18
+              ],
+              [
+                203.03,
+                187.04,
+                117.94
+              ]
+            ],
+            "gray_ramp_rgbs_srgb": [
+              [
+                160.57,
+                185.67,
+                173.2
+              ],
+              [
+                163.53,
+                192.68,
+                166.11
+              ],
+              [
+                167.23,
+                197.73,
+                152.54
+              ],
+              [
+                178.32,
+                203.69,
+                137.67
+              ],
+              [
+                199.74,
+                207.9,
+                124.39
+              ],
+              [
+                207.29,
+                196.27,
+                114.19
+              ]
+            ]
+          },
+          {
+            "supported": false,
+            "open_status": "unsupported",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 24.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 0.0,
+            "cpu_pct_peak": 0.0,
+            "phys_footprint_peak_mb": 0.0,
+            "rss_peak_mb": 0.0,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "Resolve MediaPool rejected CDNG_UNCOMP_000001.dng."
+          }
+        ]
+      },
+      "dcp_unencrypted_4k24": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 24.0,
+            "measured_fps": 24.1,
+            "sc_capture_fps": 108.91,
+            "frames_expected": 89,
+            "frames_presented": 86,
+            "frames_dropped": 3,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 43.333,
+            "p95_jitter_ms": 6.024,
+            "p99_jitter_ms": 9.273,
+            "max_stall_ms": 46.76,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 273.27,
+            "cpu_pct_peak": 491.12,
+            "phys_footprint_peak_mb": 5007.9,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 2653.4,
+            "gpu_device_util_avg": 48.45,
+            "gpu_watts_avg": 1.353,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 59.61,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=72, sc_hz=108.9, stalls250=0, max_stall=46.8ms, patch_anch=False, audio_db=-140, profile=default",
+            "patch_rgbs_srgb": [
+              [
+                36.03,
+                36.03,
+                40.8
+              ],
+              [
+                48.55,
+                48.55,
+                52.53
+              ],
+              [
+                48.42,
+                48.42,
+                52.38
+              ],
+              [
+                46.46,
+                46.46,
+                50.67
+              ],
+              [
+                52.12,
+                52.12,
+                56.15
+              ],
+              [
+                61.79,
+                61.79,
+                65.25
+              ],
+              [
+                51.66,
+                46.36,
+                50.29
+              ],
+              [
+                51.36,
+                51.36,
+                55.31
+              ],
+              [
+                33.0,
+                33.0,
+                37.99
+              ],
+              [
+                43.63,
+                43.63,
+                47.99
+              ],
+              [
+                65.59,
+                65.59,
+                69.87
+              ],
+              [
+                71.4,
+                71.4,
+                75.58
+              ]
+            ],
+            "gray_ramp_rgbs_srgb": [
+              [
+                4.87,
+                92.23,
+                4.62
+              ],
+              [
+                141.83,
+                145.02,
+                146.04
+              ],
+              [
+                160.11,
+                160.32,
+                244.67
+              ],
+              [
+                241.36,
+                137.29,
+                179.85
+              ],
+              [
+                248.14,
+                142.83,
+                255.0
+              ],
+              [
+                178.68,
+                126.66,
+                178.68
+              ]
+            ]
+          },
+          {
+            "supported": false,
+            "open_status": "unsupported",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 24.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 0.0,
+            "cpu_pct_peak": 0.0,
+            "phys_footprint_peak_mb": 0.0,
+            "rss_peak_mb": 0.0,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "Resolve MediaPool rejected ASSETMAP.xml."
+          }
+        ]
+      }
+    },
+    "t2_open_latency": {
+      "open_h264_8b_4k60": {
+        "supported": true,
+        "cold_trials": [
+          {
+            "supported": true,
+            "window_appear_ms": 11001.66,
+            "first_nonblack_frame_ms": 11001.66,
+            "first_motion_ms": 11001.66,
+            "cache_state": "cold",
+            "open_status": "ok"
+          },
+          {
+            "supported": true,
+            "window_appear_ms": 9941.07,
+            "first_nonblack_frame_ms": 9941.07,
+            "first_motion_ms": 9941.07,
+            "cache_state": "cold",
+            "open_status": "ok"
+          }
+        ],
+        "warm_trials": [
+          {
+            "supported": false,
+            "window_appear_ms": null,
+            "first_nonblack_frame_ms": null,
+            "first_motion_ms": null,
+            "cache_state": "warm",
+            "open_status": "unsupported"
+          },
+          {
+            "supported": false,
+            "window_appear_ms": null,
+            "first_nonblack_frame_ms": null,
+            "first_motion_ms": null,
+            "cache_state": "warm",
+            "open_status": "unsupported"
+          },
+          {
+            "supported": false,
+            "window_appear_ms": null,
+            "first_nonblack_frame_ms": null,
+            "first_motion_ms": null,
+            "cache_state": "warm",
+            "open_status": "unsupported"
+          }
+        ]
+      },
+      "open_hevc_10b_422_4k60": {
+        "supported": true,
+        "cold_trials": [
+          {
+            "supported": true,
+            "window_appear_ms": 9849.43,
+            "first_nonblack_frame_ms": 9849.43,
+            "first_motion_ms": 9849.43,
+            "cache_state": "cold",
+            "open_status": "ok"
+          },
+          {
+            "supported": true,
+            "window_appear_ms": 9879.71,
+            "first_nonblack_frame_ms": 9879.71,
+            "first_motion_ms": 9879.71,
+            "cache_state": "cold",
+            "open_status": "ok"
+          }
+        ],
+        "warm_trials": [
+          {
+            "supported": false,
+            "window_appear_ms": null,
+            "first_nonblack_frame_ms": null,
+            "first_motion_ms": null,
+            "cache_state": "warm",
+            "open_status": "unsupported"
+          },
+          {
+            "supported": false,
+            "window_appear_ms": null,
+            "first_nonblack_frame_ms": null,
+            "first_motion_ms": null,
+            "cache_state": "warm",
+            "open_status": "unsupported"
+          },
+          {
+            "supported": false,
+            "window_appear_ms": null,
+            "first_nonblack_frame_ms": null,
+            "first_motion_ms": null,
+            "cache_state": "warm",
+            "open_status": "unsupported"
+          }
+        ]
+      },
+      "open_av1_8b_4k60": {
+        "supported": true,
+        "cold_trials": [
+          {
+            "supported": true,
+            "window_appear_ms": 10157.6,
+            "first_nonblack_frame_ms": 10157.6,
+            "first_motion_ms": 10157.6,
+            "cache_state": "cold",
+            "open_status": "ok"
+          },
+          {
+            "supported": true,
+            "window_appear_ms": 10047.24,
+            "first_nonblack_frame_ms": 10047.24,
+            "first_motion_ms": 10047.24,
+            "cache_state": "cold",
+            "open_status": "ok"
+          }
+        ],
+        "warm_trials": [
+          {
+            "supported": false,
+            "window_appear_ms": null,
+            "first_nonblack_frame_ms": null,
+            "first_motion_ms": null,
+            "cache_state": "warm",
+            "open_status": "unsupported"
+          },
+          {
+            "supported": false,
+            "window_appear_ms": null,
+            "first_nonblack_frame_ms": null,
+            "first_motion_ms": null,
+            "cache_state": "warm",
+            "open_status": "unsupported"
+          },
+          {
+            "supported": false,
+            "window_appear_ms": null,
+            "first_nonblack_frame_ms": null,
+            "first_motion_ms": null,
+            "cache_state": "warm",
+            "open_status": "unsupported"
+          }
+        ]
+      },
+      "open_prores_422_hq_4k60": {
+        "supported": true,
+        "cold_trials": [
+          {
+            "supported": true,
+            "window_appear_ms": 9847.57,
+            "first_nonblack_frame_ms": 9847.57,
+            "first_motion_ms": 9847.57,
+            "cache_state": "cold",
+            "open_status": "ok"
+          },
+          {
+            "supported": true,
+            "window_appear_ms": 9960.09,
+            "first_nonblack_frame_ms": 9960.09,
+            "first_motion_ms": 9960.09,
+            "cache_state": "cold",
+            "open_status": "ok"
+          }
+        ],
+        "warm_trials": [
+          {
+            "supported": false,
+            "window_appear_ms": null,
+            "first_nonblack_frame_ms": null,
+            "first_motion_ms": null,
+            "cache_state": "warm",
+            "open_status": "unsupported"
+          },
+          {
+            "supported": false,
+            "window_appear_ms": null,
+            "first_nonblack_frame_ms": null,
+            "first_motion_ms": null,
+            "cache_state": "warm",
+            "open_status": "unsupported"
+          },
+          {
+            "supported": false,
+            "window_appear_ms": null,
+            "first_nonblack_frame_ms": null,
+            "first_motion_ms": null,
+            "cache_state": "warm",
+            "open_status": "unsupported"
+          }
+        ]
+      },
+      "open_dnxhr_hqx_4k60": {
+        "supported": true,
+        "cold_trials": [
+          {
+            "supported": true,
+            "window_appear_ms": 6840.36,
+            "first_nonblack_frame_ms": 6840.36,
+            "first_motion_ms": 6840.36,
+            "cache_state": "cold",
+            "open_status": "ok"
+          },
+          {
+            "supported": true,
+            "window_appear_ms": 6751.06,
+            "first_nonblack_frame_ms": 6751.06,
+            "first_motion_ms": 6751.06,
+            "cache_state": "cold",
+            "open_status": "ok"
+          }
+        ],
+        "warm_trials": [
+          {
+            "supported": false,
+            "window_appear_ms": null,
+            "first_nonblack_frame_ms": null,
+            "first_motion_ms": null,
+            "cache_state": "warm",
+            "open_status": "unsupported"
+          },
+          {
+            "supported": false,
+            "window_appear_ms": null,
+            "first_nonblack_frame_ms": null,
+            "first_motion_ms": null,
+            "cache_state": "warm",
+            "open_status": "unsupported"
+          },
+          {
+            "supported": false,
+            "window_appear_ms": null,
+            "first_nonblack_frame_ms": null,
+            "first_motion_ms": null,
+            "cache_state": "warm",
+            "open_status": "unsupported"
+          }
+        ]
+      },
+      "open_ffv1_16b_4k30": {
+        "supported": true,
+        "cold_trials": [
+          {
+            "supported": true,
+            "window_appear_ms": 16739.22,
+            "first_nonblack_frame_ms": 16739.22,
+            "first_motion_ms": 16739.22,
+            "cache_state": "cold",
+            "open_status": "ok"
+          },
+          {
+            "supported": true,
+            "window_appear_ms": 18252.2,
+            "first_nonblack_frame_ms": 18252.2,
+            "first_motion_ms": 18252.2,
+            "cache_state": "cold",
+            "open_status": "ok"
+          }
+        ],
+        "warm_trials": [
+          {
+            "supported": false,
+            "window_appear_ms": null,
+            "first_nonblack_frame_ms": null,
+            "first_motion_ms": null,
+            "cache_state": "warm",
+            "open_status": "unsupported"
+          },
+          {
+            "supported": false,
+            "window_appear_ms": null,
+            "first_nonblack_frame_ms": null,
+            "first_motion_ms": null,
+            "cache_state": "warm",
+            "open_status": "unsupported"
+          },
+          {
+            "supported": false,
+            "window_appear_ms": null,
+            "first_nonblack_frame_ms": null,
+            "first_motion_ms": null,
+            "cache_state": "warm",
+            "open_status": "unsupported"
+          }
+        ]
+      }
+    },
+    "t3_color_fidelity": {
+      "color_rec709_8b_sdr": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 30.0,
+            "measured_fps": 30.06,
+            "sc_capture_fps": 109.91,
+            "frames_expected": 110,
+            "frames_presented": 107,
+            "frames_dropped": 3,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 34.755,
+            "p95_jitter_ms": 5.976,
+            "p99_jitter_ms": 8.083,
+            "max_stall_ms": 42.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 44.18,
+            "cpu_pct_peak": 57.08,
+            "phys_footprint_peak_mb": 3507.3,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 2374.6,
+            "gpu_device_util_avg": 53.0,
+            "gpu_watts_avg": 1.396,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 48.09,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=107, sc_hz=109.9, stalls250=0, max_stall=42.0ms, patch_anch=False, audio_db=-140, profile=default",
+            "patch_rgbs_srgb": [
+              [
+                36.03,
+                36.03,
+                40.8
+              ],
+              [
+                48.55,
+                48.55,
+                52.53
+              ],
+              [
+                48.42,
+                48.42,
+                52.38
+              ],
+              [
+                46.46,
+                46.46,
+                50.67
+              ],
+              [
+                52.12,
+                52.12,
+                56.15
+              ],
+              [
+                61.79,
+                61.79,
+                65.25
+              ],
+              [
+                51.66,
+                46.36,
+                50.29
+              ],
+              [
+                51.36,
+                51.36,
+                55.31
+              ],
+              [
+                33.0,
+                33.0,
+                37.99
+              ],
+              [
+                43.63,
+                43.63,
+                47.99
+              ],
+              [
+                65.59,
+                65.59,
+                69.87
+              ],
+              [
+                71.4,
+                71.4,
+                75.58
+              ]
+            ],
+            "gray_ramp_rgbs_srgb": [
+              [
+                24.99,
+                24.99,
+                24.99
+              ],
+              [
+                186.0,
+                186.0,
+                186.0
+              ],
+              [
+                161.16,
+                110.01,
+                63.14
+              ],
+              [
+                148.66,
+                130.0,
+                155.35
+              ],
+              [
+                92.67,
+                119.01,
+                98.0
+              ],
+              [
+                95.68,
+                79.0,
+                38.33
+              ]
+            ]
+          }
+        ]
+      },
+      "color_rec709_10b_sdr": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 30.0,
+            "measured_fps": 30.04,
+            "sc_capture_fps": 109.68,
+            "frames_expected": 110,
+            "frames_presented": 107,
+            "frames_dropped": 3,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 34.992,
+            "p95_jitter_ms": 7.273,
+            "p99_jitter_ms": 7.9,
+            "max_stall_ms": 40.7,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 35.87,
+            "cpu_pct_peak": 54.38,
+            "phys_footprint_peak_mb": 3724.5,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 2500.3,
+            "gpu_device_util_avg": 50.35,
+            "gpu_watts_avg": 1.519,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 52.39,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=107, sc_hz=109.7, stalls250=0, max_stall=40.7ms, patch_anch=False, audio_db=-140, profile=default",
+            "patch_rgbs_srgb": [
+              [
+                36.03,
+                36.03,
+                40.8
+              ],
+              [
+                48.55,
+                48.55,
+                52.53
+              ],
+              [
+                48.42,
+                48.42,
+                52.38
+              ],
+              [
+                46.46,
+                46.46,
+                50.67
+              ],
+              [
+                52.12,
+                52.12,
+                56.15
+              ],
+              [
+                61.79,
+                61.79,
+                65.25
+              ],
+              [
+                51.66,
+                46.36,
+                50.29
+              ],
+              [
+                51.36,
+                51.36,
+                55.31
+              ],
+              [
+                33.0,
+                33.0,
+                37.99
+              ],
+              [
+                43.63,
+                43.63,
+                47.99
+              ],
+              [
+                65.59,
+                65.59,
+                69.87
+              ],
+              [
+                71.4,
+                71.4,
+                75.58
+              ]
+            ],
+            "gray_ramp_rgbs_srgb": [
+              [
+                24.99,
+                24.99,
+                24.99
+              ],
+              [
+                185.0,
+                185.0,
+                185.0
+              ],
+              [
+                160.5,
+                110.01,
+                63.16
+              ],
+              [
+                148.0,
+                129.67,
+                154.66
+              ],
+              [
+                93.33,
+                117.99,
+                97.33
+              ],
+              [
+                95.34,
+                79.0,
+                37.99
+              ]
+            ]
+          }
+        ]
+      },
+      "color_bt601_matrix_sdr": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 30.0,
+            "measured_fps": 30.24,
+            "sc_capture_fps": 108.13,
+            "frames_expected": 108,
+            "frames_presented": 107,
+            "frames_dropped": 1,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 34.834,
+            "p95_jitter_ms": 6.517,
+            "p99_jitter_ms": 7.894,
+            "max_stall_ms": 39.58,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 48.82,
+            "cpu_pct_peak": 55.99,
+            "phys_footprint_peak_mb": 3638.4,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 2413.5,
+            "gpu_device_util_avg": 50.6,
+            "gpu_watts_avg": 1.389,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 47.2,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=107, sc_hz=108.1, stalls250=0, max_stall=39.6ms, patch_anch=False, audio_db=-140, profile=default",
+            "patch_rgbs_srgb": [
+              [
+                36.03,
+                36.03,
+                40.8
+              ],
+              [
+                48.55,
+                48.55,
+                52.53
+              ],
+              [
+                48.42,
+                48.42,
+                52.38
+              ],
+              [
+                46.46,
+                46.46,
+                50.67
+              ],
+              [
+                52.12,
+                52.12,
+                56.15
+              ],
+              [
+                61.79,
+                61.79,
+                65.25
+              ],
+              [
+                51.66,
+                46.36,
+                50.29
+              ],
+              [
+                51.36,
+                51.36,
+                55.31
+              ],
+              [
+                33.0,
+                33.0,
+                37.99
+              ],
+              [
+                43.63,
+                43.63,
+                47.99
+              ],
+              [
+                65.59,
+                65.59,
+                69.87
+              ],
+              [
+                71.4,
+                71.4,
+                75.58
+              ]
+            ],
+            "gray_ramp_rgbs_srgb": [
+              [
+                24.99,
+                24.99,
+                24.99
+              ],
+              [
+                186.0,
+                186.0,
+                186.0
+              ],
+              [
+                161.16,
+                110.16,
+                62.86
+              ],
+              [
+                148.0,
+                130.0,
+                153.66
+              ],
+              [
+                93.33,
+                118.35,
+                97.67
+              ],
+              [
+                95.68,
+                79.0,
+                37.33
+              ]
+            ]
+          }
+        ]
+      },
+      "color_full_range_sdr": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 30.0,
+            "measured_fps": 30.21,
+            "sc_capture_fps": 108.39,
+            "frames_expected": 110,
+            "frames_presented": 108,
+            "frames_dropped": 2,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 34.949,
+            "p95_jitter_ms": 8.047,
+            "p99_jitter_ms": 13.971,
+            "max_stall_ms": 42.71,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 49.5,
+            "cpu_pct_peak": 57.6,
+            "phys_footprint_peak_mb": 3639.7,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 2415.7,
+            "gpu_device_util_avg": 52.65,
+            "gpu_watts_avg": 1.36,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 46.4,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=108, sc_hz=108.4, stalls250=0, max_stall=42.7ms, patch_anch=False, audio_db=-140, profile=default",
+            "patch_rgbs_srgb": [
+              [
+                36.03,
+                36.03,
+                40.8
+              ],
+              [
+                48.55,
+                48.55,
+                52.53
+              ],
+              [
+                48.42,
+                48.42,
+                52.38
+              ],
+              [
+                46.46,
+                46.46,
+                50.67
+              ],
+              [
+                52.12,
+                52.12,
+                56.15
+              ],
+              [
+                61.79,
+                61.79,
+                65.25
+              ],
+              [
+                51.66,
+                46.36,
+                50.29
+              ],
+              [
+                51.36,
+                51.36,
+                55.31
+              ],
+              [
+                33.0,
+                33.0,
+                37.99
+              ],
+              [
+                43.63,
+                43.63,
+                47.99
+              ],
+              [
+                65.59,
+                65.59,
+                69.87
+              ],
+              [
+                71.4,
+                71.4,
+                75.58
+              ]
+            ],
+            "gray_ramp_rgbs_srgb": [
+              [
+                24.05,
+                25.02,
+                23.69
+              ],
+              [
+                184.16,
+                186.0,
+                184.01
+              ],
+              [
+                159.5,
+                110.34,
+                63.16
+              ],
+              [
+                147.34,
+                129.0,
+                153.0
+              ],
+              [
+                92.67,
+                118.68,
+                96.34
+              ],
+              [
+                95.34,
+                79.0,
+                38.66
+              ]
+            ]
+          }
+        ]
+      },
+      "color_slog3_10b": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 30.0,
+            "measured_fps": 30.19,
+            "sc_capture_fps": 108.9,
+            "frames_expected": 109,
+            "frames_presented": 108,
+            "frames_dropped": 1,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 34.785,
+            "p95_jitter_ms": 6.934,
+            "p99_jitter_ms": 10.752,
+            "max_stall_ms": 44.09,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 50.32,
+            "cpu_pct_peak": 56.45,
+            "phys_footprint_peak_mb": 3645.5,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 2417.2,
+            "gpu_device_util_avg": 52.85,
+            "gpu_watts_avg": 1.328,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 45.24,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=108, sc_hz=108.9, stalls250=0, max_stall=44.1ms, patch_anch=False, audio_db=-140, profile=default",
+            "patch_rgbs_srgb": [
+              [
+                36.03,
+                36.03,
+                40.8
+              ],
+              [
+                48.55,
+                48.55,
+                52.53
+              ],
+              [
+                48.42,
+                48.42,
+                52.38
+              ],
+              [
+                46.46,
+                46.46,
+                50.67
+              ],
+              [
+                52.12,
+                52.12,
+                56.15
+              ],
+              [
+                61.79,
+                61.79,
+                65.25
+              ],
+              [
+                51.66,
+                46.36,
+                50.29
+              ],
+              [
+                51.36,
+                51.36,
+                55.31
+              ],
+              [
+                33.0,
+                33.0,
+                37.99
+              ],
+              [
+                43.63,
+                43.63,
+                47.99
+              ],
+              [
+                65.59,
+                65.59,
+                69.87
+              ],
+              [
+                71.4,
+                71.4,
+                75.58
+              ]
+            ],
+            "gray_ramp_rgbs_srgb": [
+              [
+                43.22,
+                42.99,
+                43.1
+              ],
+              [
+                142.34,
+                142.01,
+                142.14
+              ],
+              [
+                130.33,
+                108.32,
+                87.59
+              ],
+              [
+                125.61,
+                121.0,
+                131.73
+              ],
+              [
+                105.31,
+                117.22,
+                104.96
+              ],
+              [
+                69.69,
+                65.31,
+                46.51
+              ]
+            ]
+          }
+        ]
+      },
+      "color_hdr10_pq_10b": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 30.0,
+            "measured_fps": 30.1,
+            "sc_capture_fps": 100.0,
+            "frames_expected": 109,
+            "frames_presented": 107,
+            "frames_dropped": 2,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 34.572,
+            "p95_jitter_ms": 8.548,
+            "p99_jitter_ms": 15.187,
+            "max_stall_ms": 48.31,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 50.29,
+            "cpu_pct_peak": 56.45,
+            "phys_footprint_peak_mb": 3650.3,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 2419.2,
+            "gpu_device_util_avg": 47.05,
+            "gpu_watts_avg": 1.247,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 42.68,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=107, sc_hz=100.0, stalls250=0, max_stall=48.3ms, patch_anch=False, audio_db=-140, profile=default",
+            "patch_rgbs_srgb": [
+              [
+                36.87,
+                36.87,
+                41.67
+              ],
+              [
+                49.47,
+                49.47,
+                53.68
+              ],
+              [
+                51.1,
+                51.1,
+                55.08
+              ],
+              [
+                47.46,
+                47.46,
+                51.66
+              ],
+              [
+                52.68,
+                52.68,
+                56.76
+              ],
+              [
+                62.32,
+                62.32,
+                65.89
+              ],
+              [
+                52.38,
+                47.02,
+                51.1
+              ],
+              [
+                53.01,
+                53.01,
+                56.87
+              ],
+              [
+                33.61,
+                33.61,
+                38.68
+              ],
+              [
+                44.55,
+                44.55,
+                49.01
+              ],
+              [
+                69.21,
+                69.21,
+                73.36
+              ],
+              [
+                77.65,
+                77.65,
+                81.4
+              ]
+            ],
+            "gray_ramp_rgbs_srgb": [
+              [
+                48.4,
+                48.4,
+                48.4
+              ],
+              [
+                140.48,
+                139.51,
+                140.35
+              ],
+              [
+                130.33,
+                110.67,
+                91.14
+              ],
+              [
+                125.59,
+                121.05,
+                130.28
+              ],
+              [
+                106.67,
+                117.25,
+                106.82
+              ],
+              [
+                81.98,
+                77.39,
+                60.15
+              ]
+            ],
+            "hdr_peak_linear_rgb": [
+              0.555,
+              0.555,
+              0.555
+            ]
+          }
+        ]
+      },
+      "color_hlg_10b": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 30.0,
+            "measured_fps": 30.12,
+            "sc_capture_fps": 100.35,
+            "frames_expected": 109,
+            "frames_presented": 107,
+            "frames_dropped": 2,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 34.654,
+            "p95_jitter_ms": 8.325,
+            "p99_jitter_ms": 8.596,
+            "max_stall_ms": 41.95,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 49.9,
+            "cpu_pct_peak": 55.78,
+            "phys_footprint_peak_mb": 3648.9,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 2420.1,
+            "gpu_device_util_avg": 49.1,
+            "gpu_watts_avg": 1.261,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 43.2,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=107, sc_hz=100.3, stalls250=0, max_stall=42.0ms, patch_anch=False, audio_db=-140, profile=default",
+            "patch_rgbs_srgb": [
+              [
+                36.87,
+                36.87,
+                41.67
+              ],
+              [
+                49.47,
+                49.47,
+                53.68
+              ],
+              [
+                51.1,
+                51.1,
+                55.08
+              ],
+              [
+                47.46,
+                47.46,
+                51.66
+              ],
+              [
+                52.68,
+                52.68,
+                56.76
+              ],
+              [
+                62.32,
+                62.32,
+                65.89
+              ],
+              [
+                52.38,
+                47.02,
+                51.1
+              ],
+              [
+                53.01,
+                53.01,
+                56.87
+              ],
+              [
+                33.61,
+                33.61,
+                38.68
+              ],
+              [
+                44.55,
+                44.55,
+                49.01
+              ],
+              [
+                69.21,
+                69.21,
+                73.36
+              ],
+              [
+                77.65,
+                77.65,
+                81.4
+              ]
+            ],
+            "gray_ramp_rgbs_srgb": [
+              [
+                45.01,
+                44.73,
+                44.78
+              ],
+              [
+                210.99,
+                210.99,
+                210.94
+              ],
+              [
+                187.22,
+                146.27,
+                107.99
+              ],
+              [
+                178.3,
+                174.39,
+                192.75
+              ],
+              [
+                142.65,
+                168.5,
+                140.33
+              ],
+              [
+                100.67,
+                93.18,
+                57.96
+              ]
+            ],
+            "hdr_peak_linear_rgb": [
+              0.998,
+              0.998,
+              0.998
+            ]
+          }
+        ]
+      },
+      "real_color_sony_slog3": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 25.0,
+            "measured_fps": 25.04,
+            "sc_capture_fps": 108.9,
+            "frames_expected": 91,
+            "frames_presented": 89,
+            "frames_dropped": 2,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 40.979,
+            "p95_jitter_ms": 10.906,
+            "p99_jitter_ms": 11.885,
+            "max_stall_ms": 47.82,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 26.29,
+            "cpu_pct_peak": 30.65,
+            "phys_footprint_peak_mb": 2611.6,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 2373.1,
+            "gpu_device_util_avg": 47.15,
+            "gpu_watts_avg": 1.406,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 57.75,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=89, sc_hz=108.9, stalls250=0, max_stall=47.8ms, patch_anch=False, audio_db=-140, luma=61..139(std=25.1,sat95=0.21), profile=default",
+            "color_fidelity_mode": "unconverted_log_or_clipped"
+          }
+        ]
+      },
+      "real_color_canon_clog2": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 25.0,
+            "measured_fps": 25.02,
+            "sc_capture_fps": 108.04,
+            "frames_expected": 90,
+            "frames_presented": 89,
+            "frames_dropped": 1,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 39.942,
+            "p95_jitter_ms": 11.887,
+            "p99_jitter_ms": 14.158,
+            "max_stall_ms": 53.25,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 46.3,
+            "cpu_pct_peak": 56.61,
+            "phys_footprint_peak_mb": 3794.2,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 2756.3,
+            "gpu_device_util_avg": 48.25,
+            "gpu_watts_avg": 1.366,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 55.99,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=89, sc_hz=108.0, stalls250=0, max_stall=53.2ms, patch_anch=False, audio_db=-140, luma=104..176(std=24.1,sat95=0.05), profile=default",
+            "color_fidelity_mode": "unconverted_log_or_clipped"
+          }
+        ]
+      },
+      "real_color_fuji_flog2": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 25.0,
+            "measured_fps": 25.15,
+            "sc_capture_fps": 107.66,
+            "frames_expected": 91,
+            "frames_presented": 90,
+            "frames_dropped": 1,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 40.257,
+            "p95_jitter_ms": 10.287,
+            "p99_jitter_ms": 16.007,
+            "max_stall_ms": 49.27,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 43.83,
+            "cpu_pct_peak": 52.39,
+            "phys_footprint_peak_mb": 6336.9,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 1303.9,
+            "gpu_device_util_avg": 49.6,
+            "gpu_watts_avg": 1.401,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 57.21,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=90, sc_hz=107.7, stalls250=0, max_stall=49.3ms, patch_anch=False, audio_db=-140, luma=68..189(std=37.0,sat95=0.15), profile=default",
+            "color_fidelity_mode": "unconverted_log_or_clipped"
+          }
+        ]
+      },
+      "real_color_panasonic_vlog": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 25.0,
+            "measured_fps": 24.97,
+            "sc_capture_fps": 108.82,
+            "frames_expected": 91,
+            "frames_presented": 88,
+            "frames_dropped": 3,
+            "drop_rate": 0.0012,
+            "p50_interval_ms": 41.616,
+            "p95_jitter_ms": 11.449,
+            "p99_jitter_ms": 13.797,
+            "max_stall_ms": 53.8,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 45.06,
+            "cpu_pct_peak": 48.66,
+            "phys_footprint_peak_mb": 3150.9,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 1261.6,
+            "gpu_device_util_avg": 48.35,
+            "gpu_watts_avg": 1.32,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 54.81,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=88, sc_hz=108.8, stalls250=0, max_stall=53.8ms, patch_anch=False, audio_db=-140, luma=87..178(std=29.7,sat95=0.15), profile=default",
+            "color_fidelity_mode": "unconverted_log_or_clipped"
+          }
+        ]
+      },
+      "real_color_nikon_nlog": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 50.0,
+            "measured_fps": 49.94,
+            "sc_capture_fps": 108.41,
+            "frames_expected": 182,
+            "frames_presented": 177,
+            "frames_dropped": 5,
+            "drop_rate": 0.0012,
+            "p50_interval_ms": 18.091,
+            "p95_jitter_ms": 7.902,
+            "p99_jitter_ms": 9.218,
+            "max_stall_ms": 28.23,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 61.01,
+            "cpu_pct_peak": 71.18,
+            "phys_footprint_peak_mb": 2652.4,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 1160.3,
+            "gpu_device_util_avg": 54.5,
+            "gpu_watts_avg": 1.279,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 26.54,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=177, sc_hz=108.4, stalls250=0, max_stall=28.2ms, patch_anch=False, audio_db=-140, luma=93..222(std=40.8,sat95=0.19), profile=default",
+            "color_fidelity_mode": "unconverted_log_or_clipped"
+          }
+        ]
+      },
+      "real_color_apple_log": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 24.0,
+            "measured_fps": 24.11,
+            "sc_capture_fps": 108.35,
+            "frames_expected": 87,
+            "frames_presented": 86,
+            "frames_dropped": 1,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 42.854,
+            "p95_jitter_ms": 6.338,
+            "p99_jitter_ms": 15.525,
+            "max_stall_ms": 47.85,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 44.06,
+            "cpu_pct_peak": 52.05,
+            "phys_footprint_peak_mb": 3866.1,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 1459.3,
+            "gpu_device_util_avg": 48.9,
+            "gpu_watts_avg": 1.317,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 55.91,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=86, sc_hz=108.3, stalls250=0, max_stall=47.9ms, patch_anch=False, audio_db=-140, luma=60..155(std=34.8,sat95=0.13), profile=default",
+            "color_fidelity_mode": "unconverted_log_or_clipped"
+          }
+        ]
+      }
+    },
+    "t4_real_world_stress": {
+      "stress_avsync_h264_4k60_aac2ch": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 59.96,
+            "sc_capture_fps": 111.27,
+            "frames_expected": 224,
+            "frames_presented": 216,
+            "frames_dropped": 8,
+            "drop_rate": 0.0007,
+            "p50_interval_ms": 17.581,
+            "p95_jitter_ms": 6.236,
+            "p99_jitter_ms": 8.345,
+            "max_stall_ms": 20.12,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 60.05,
+            "cpu_pct_peak": 82.17,
+            "phys_footprint_peak_mb": 3899.2,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 1365.8,
+            "gpu_device_util_avg": 57.45,
+            "gpu_watts_avg": 1.412,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 24.65,
+            "thermal_state_peak": "nominal",
+            "audio_active": true,
+            "audio_present": true,
+            "audio_rms_dbfs": -26.63,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=216, sc_hz=111.3, stalls250=0, max_stall=20.1ms, patch_anch=False, audio_db=-26.63, profile=default",
+            "patch_rgbs_srgb": [
+              [
+                36.03,
+                36.03,
+                40.8
+              ],
+              [
+                48.55,
+                48.55,
+                52.53
+              ],
+              [
+                48.42,
+                48.42,
+                52.38
+              ],
+              [
+                46.46,
+                46.46,
+                50.67
+              ],
+              [
+                52.12,
+                52.12,
+                56.15
+              ],
+              [
+                61.79,
+                61.79,
+                65.25
+              ],
+              [
+                51.66,
+                46.36,
+                50.29
+              ],
+              [
+                51.36,
+                51.36,
+                55.31
+              ],
+              [
+                33.0,
+                33.0,
+                37.99
+              ],
+              [
+                43.63,
+                43.63,
+                47.99
+              ],
+              [
+                65.59,
+                65.59,
+                69.87
+              ],
+              [
+                71.4,
+                71.4,
+                75.58
+              ]
+            ],
+            "gray_ramp_rgbs_srgb": [
+              [
+                24.99,
+                25.02,
+                25.02
+              ],
+              [
+                186.0,
+                186.0,
+                186.0
+              ],
+              [
+                161.16,
+                110.01,
+                63.21
+              ],
+              [
+                148.66,
+                130.0,
+                155.35
+              ],
+              [
+                92.67,
+                119.01,
+                98.02
+              ],
+              [
+                95.68,
+                79.0,
+                38.33
+              ]
+            ],
+            "is_track_b_real_camera": false
+          }
+        ]
+      },
+      "stress_avsync_prores_4k60_pcm51": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 60.02,
+            "sc_capture_fps": 109.15,
+            "frames_expected": 224,
+            "frames_presented": 216,
+            "frames_dropped": 8,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 17.589,
+            "p95_jitter_ms": 6.332,
+            "p99_jitter_ms": 7.866,
+            "max_stall_ms": 20.34,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 40.79,
+            "cpu_pct_peak": 63.2,
+            "phys_footprint_peak_mb": 4066.1,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 1584.7,
+            "gpu_device_util_avg": 52.75,
+            "gpu_watts_avg": 1.436,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 25.04,
+            "thermal_state_peak": "nominal",
+            "audio_active": true,
+            "audio_present": true,
+            "audio_rms_dbfs": -11.1,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=216, sc_hz=109.2, stalls250=0, max_stall=20.3ms, patch_anch=False, audio_db=-11.1, profile=default",
+            "patch_rgbs_srgb": [
+              [
+                36.03,
+                36.03,
+                40.8
+              ],
+              [
+                48.55,
+                48.55,
+                52.53
+              ],
+              [
+                48.42,
+                48.42,
+                52.38
+              ],
+              [
+                46.46,
+                46.46,
+                50.67
+              ],
+              [
+                52.12,
+                52.12,
+                56.15
+              ],
+              [
+                61.79,
+                61.79,
+                65.25
+              ],
+              [
+                51.66,
+                46.36,
+                50.29
+              ],
+              [
+                51.36,
+                51.36,
+                55.31
+              ],
+              [
+                33.0,
+                33.0,
+                37.99
+              ],
+              [
+                43.63,
+                43.63,
+                47.99
+              ],
+              [
+                65.59,
+                65.59,
+                69.87
+              ],
+              [
+                71.4,
+                71.4,
+                75.58
+              ]
+            ],
+            "gray_ramp_rgbs_srgb": [
+              [
+                24.99,
+                24.99,
+                24.99
+              ],
+              [
+                186.0,
+                186.0,
+                186.0
+              ],
+              [
+                161.16,
+                110.01,
+                63.16
+              ],
+              [
+                148.66,
+                129.67,
+                154.66
+              ],
+              [
+                93.33,
+                118.35,
+                97.33
+              ],
+              [
+                95.68,
+                79.0,
+                37.99
+              ]
+            ],
+            "is_track_b_real_camera": false
+          }
+        ]
+      },
+      "stress_prores4444_alpha_4k30": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 30.0,
+            "measured_fps": 30.08,
+            "sc_capture_fps": 109.06,
+            "frames_expected": 111,
+            "frames_presented": 108,
+            "frames_dropped": 3,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 34.936,
+            "p95_jitter_ms": 6.303,
+            "p99_jitter_ms": 7.218,
+            "max_stall_ms": 37.56,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 30.6,
+            "cpu_pct_peak": 44.92,
+            "phys_footprint_peak_mb": 4406.5,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 1948.1,
+            "gpu_device_util_avg": 51.15,
+            "gpu_watts_avg": 1.468,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 50.7,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=108, sc_hz=109.1, stalls250=0, max_stall=37.6ms, patch_anch=False, audio_db=-140, profile=default",
+            "patch_rgbs_srgb": [
+              [
+                36.03,
+                36.03,
+                40.8
+              ],
+              [
+                48.55,
+                48.55,
+                52.53
+              ],
+              [
+                48.42,
+                48.42,
+                52.38
+              ],
+              [
+                46.46,
+                46.46,
+                50.67
+              ],
+              [
+                52.12,
+                52.12,
+                56.15
+              ],
+              [
+                61.79,
+                61.79,
+                65.25
+              ],
+              [
+                51.66,
+                46.36,
+                50.29
+              ],
+              [
+                51.36,
+                51.36,
+                55.31
+              ],
+              [
+                33.0,
+                33.0,
+                37.99
+              ],
+              [
+                43.63,
+                43.63,
+                47.99
+              ],
+              [
+                65.59,
+                65.59,
+                69.87
+              ],
+              [
+                71.4,
+                71.4,
+                75.58
+              ]
+            ],
+            "gray_ramp_rgbs_srgb": [
+              [
+                24.99,
+                24.99,
+                24.99
+              ],
+              [
+                185.0,
+                185.0,
+                185.0
+              ],
+              [
+                160.5,
+                110.01,
+                63.16
+              ],
+              [
+                148.0,
+                129.67,
+                154.66
+              ],
+              [
+                93.33,
+                117.99,
+                97.33
+              ],
+              [
+                95.34,
+                79.0,
+                37.99
+              ]
+            ],
+            "alpha_matte_verified": true,
+            "is_track_b_real_camera": false
+          }
+        ]
+      },
+      "stress_vfr_h264_24_60_4k": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 47.952,
+            "measured_fps": 30.54,
+            "sc_capture_fps": 110.13,
+            "frames_expected": 180,
+            "frames_presented": 110,
+            "frames_dropped": 70,
+            "drop_rate": 0.3631,
+            "p50_interval_ms": 26.0,
+            "p95_jitter_ms": 42.371,
+            "p99_jitter_ms": 50.073,
+            "max_stall_ms": 412.03,
+            "stalls_over_250ms": 1,
+            "cpu_pct_avg": 61.41,
+            "cpu_pct_peak": 75.45,
+            "phys_footprint_peak_mb": 4009.5,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 1622.3,
+            "gpu_device_util_avg": 54.2,
+            "gpu_watts_avg": 1.398,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 48.07,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=110, sc_hz=110.1, stalls250=1, max_stall=412.0ms, patch_anch=False, audio_db=-140, profile=default",
+            "patch_rgbs_srgb": [
+              [
+                36.03,
+                36.03,
+                40.8
+              ],
+              [
+                48.55,
+                48.55,
+                52.53
+              ],
+              [
+                48.42,
+                48.42,
+                52.38
+              ],
+              [
+                46.46,
+                46.46,
+                50.67
+              ],
+              [
+                52.12,
+                52.12,
+                56.15
+              ],
+              [
+                61.79,
+                61.79,
+                65.25
+              ],
+              [
+                51.66,
+                46.36,
+                50.29
+              ],
+              [
+                51.36,
+                51.36,
+                55.31
+              ],
+              [
+                33.0,
+                33.0,
+                37.99
+              ],
+              [
+                43.63,
+                43.63,
+                47.99
+              ],
+              [
+                65.59,
+                65.59,
+                69.87
+              ],
+              [
+                71.4,
+                71.4,
+                75.58
+              ]
+            ],
+            "gray_ramp_rgbs_srgb": [
+              [
+                24.94,
+                25.02,
+                25.09
+              ],
+              [
+                186.0,
+                186.0,
+                186.0
+              ],
+              [
+                161.16,
+                110.01,
+                63.21
+              ],
+              [
+                148.66,
+                130.0,
+                155.29
+              ],
+              [
+                92.67,
+                119.01,
+                98.05
+              ],
+              [
+                95.68,
+                79.0,
+                38.33
+              ]
+            ],
+            "is_track_b_real_camera": false
+          }
+        ]
+      },
+      "stress_oddres_hevc_1918x1078_60": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 60.06,
+            "sc_capture_fps": 110.09,
+            "frames_expected": 224,
+            "frames_presented": 216,
+            "frames_dropped": 8,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 17.593,
+            "p95_jitter_ms": 7.643,
+            "p99_jitter_ms": 8.018,
+            "max_stall_ms": 24.51,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 50.07,
+            "cpu_pct_peak": 57.38,
+            "phys_footprint_peak_mb": 3089.0,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 1542.0,
+            "gpu_device_util_avg": 55.75,
+            "gpu_watts_avg": 1.329,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 23.15,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=216, sc_hz=110.1, stalls250=0, max_stall=24.5ms, patch_anch=False, audio_db=-140, profile=default",
+            "patch_rgbs_srgb": [
+              [
+                36.03,
+                36.03,
+                40.8
+              ],
+              [
+                48.55,
+                48.55,
+                52.53
+              ],
+              [
+                48.42,
+                48.42,
+                52.38
+              ],
+              [
+                46.46,
+                46.46,
+                50.67
+              ],
+              [
+                52.12,
+                52.12,
+                56.15
+              ],
+              [
+                61.79,
+                61.79,
+                65.25
+              ],
+              [
+                51.66,
+                46.36,
+                50.29
+              ],
+              [
+                51.36,
+                51.36,
+                55.31
+              ],
+              [
+                33.0,
+                33.0,
+                37.99
+              ],
+              [
+                43.63,
+                43.63,
+                47.99
+              ],
+              [
+                65.59,
+                65.59,
+                69.87
+              ],
+              [
+                71.4,
+                71.4,
+                75.58
+              ]
+            ],
+            "gray_ramp_rgbs_srgb": [
+              [
+                24.96,
+                24.84,
+                24.99
+              ],
+              [
+                186.02,
+                186.0,
+                186.02
+              ],
+              [
+                164.37,
+                107.53,
+                63.09
+              ],
+              [
+                148.97,
+                129.67,
+                155.09
+              ],
+              [
+                93.25,
+                118.37,
+                98.71
+              ],
+              [
+                95.7,
+                79.0,
+                37.99
+              ]
+            ],
+            "is_track_b_real_camera": false
+          }
+        ]
+      },
+      "stress_anamorphic_1440x1080_dar169": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 29.97,
+            "measured_fps": 30.19,
+            "sc_capture_fps": 108.18,
+            "frames_expected": 112,
+            "frames_presented": 109,
+            "frames_dropped": 3,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 34.841,
+            "p95_jitter_ms": 8.336,
+            "p99_jitter_ms": 12.288,
+            "max_stall_ms": 45.66,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 51.7,
+            "cpu_pct_peak": 61.04,
+            "phys_footprint_peak_mb": 2932.0,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 1506.4,
+            "gpu_device_util_avg": 50.6,
+            "gpu_watts_avg": 1.222,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 42.28,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=109, sc_hz=108.2, stalls250=0, max_stall=45.7ms, patch_anch=False, audio_db=-140, profile=default",
+            "patch_rgbs_srgb": [
+              [
+                36.03,
+                36.03,
+                40.8
+              ],
+              [
+                48.55,
+                48.55,
+                52.53
+              ],
+              [
+                48.42,
+                48.42,
+                52.38
+              ],
+              [
+                46.46,
+                46.46,
+                50.67
+              ],
+              [
+                52.12,
+                52.12,
+                56.15
+              ],
+              [
+                61.79,
+                61.79,
+                65.25
+              ],
+              [
+                51.66,
+                46.36,
+                50.29
+              ],
+              [
+                51.36,
+                51.36,
+                55.31
+              ],
+              [
+                33.0,
+                33.0,
+                37.99
+              ],
+              [
+                43.63,
+                43.63,
+                47.99
+              ],
+              [
+                65.59,
+                65.59,
+                69.87
+              ],
+              [
+                71.4,
+                71.4,
+                75.58
+              ]
+            ],
+            "gray_ramp_rgbs_srgb": [
+              [
+                26.01,
+                26.01,
+                26.01
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                26.01,
+                26.01,
+                26.01
+              ]
+            ],
+            "is_track_b_real_camera": false
+          }
+        ]
+      },
+      "tb_braw_bmcc6k_5to1": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 23.976,
+            "measured_fps": 24.26,
+            "sc_capture_fps": 109.47,
+            "frames_expected": 89,
+            "frames_presented": 87,
+            "frames_dropped": 2,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 43.193,
+            "p95_jitter_ms": 6.99,
+            "p99_jitter_ms": 33.416,
+            "max_stall_ms": 53.89,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 96.68,
+            "cpu_pct_peak": 109.93,
+            "phys_footprint_peak_mb": 5385.4,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 2325.3,
+            "gpu_device_util_avg": 48.7,
+            "gpu_watts_avg": 2.076,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 89.36,
+            "thermal_state_peak": "nominal",
+            "audio_active": true,
+            "audio_present": true,
+            "audio_rms_dbfs": -38.92,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=76, sc_hz=109.5, stalls250=0, max_stall=53.9ms, patch_anch=False, audio_db=-38.92, luma=34..128(std=31.6,sat95=0.37), profile=default",
+            "color_fidelity_mode": "unconverted_log_or_clipped",
+            "is_track_b_real_camera": true
+          }
+        ]
+      },
+      "tb_red2_komodox_6k_r3d": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 24.0,
+            "measured_fps": 24.0,
+            "sc_capture_fps": 107.22,
+            "frames_expected": 89,
+            "frames_presented": 86,
+            "frames_dropped": 3,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 42.331,
+            "p95_jitter_ms": 4.898,
+            "p99_jitter_ms": 6.46,
+            "max_stall_ms": 46.5,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 444.78,
+            "cpu_pct_peak": 1003.47,
+            "phys_footprint_peak_mb": 8045.1,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 2329.6,
+            "gpu_device_util_avg": 59.7,
+            "gpu_watts_avg": 5.361,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 235.04,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=86, sc_hz=107.2, stalls250=0, max_stall=46.5ms, patch_anch=False, audio_db=-140, luma=72..129(std=18.0,sat95=0.10), profile=default",
+            "color_fidelity_mode": "unconverted_log_or_clipped",
+            "is_track_b_real_camera": true
+          }
+        ]
+      },
+      "tb_nikon_z8_nraw_nlog": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 23.976,
+            "measured_fps": 24.02,
+            "sc_capture_fps": 106.93,
+            "frames_expected": 89,
+            "frames_presented": 86,
+            "frames_dropped": 3,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 42.055,
+            "p95_jitter_ms": 5.054,
+            "p99_jitter_ms": 6.785,
+            "max_stall_ms": 46.57,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 96.34,
+            "cpu_pct_peak": 118.82,
+            "phys_footprint_peak_mb": 6913.8,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 3347.5,
+            "gpu_device_util_avg": 60.2,
+            "gpu_watts_avg": 5.046,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 220.77,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=86, sc_hz=106.9, stalls250=0, max_stall=46.6ms, patch_anch=False, audio_db=-140, luma=48..153(std=31.8,sat95=0.21), profile=default",
+            "color_fidelity_mode": "unconverted_log_or_clipped",
+            "is_track_b_real_camera": true
+          }
+        ]
+      },
+      "tb_sony_venice_xocn_xt": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 23.976,
+            "measured_fps": 24.11,
+            "sc_capture_fps": 108.68,
+            "frames_expected": 89,
+            "frames_presented": 86,
+            "frames_dropped": 3,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 43.08,
+            "p95_jitter_ms": 5.938,
+            "p99_jitter_ms": 14.11,
+            "max_stall_ms": 49.51,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 92.1,
+            "cpu_pct_peak": 102.01,
+            "phys_footprint_peak_mb": 5437.1,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 2450.5,
+            "gpu_device_util_avg": 54.75,
+            "gpu_watts_avg": 4.841,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 209.55,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -64.9,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=72, sc_hz=108.7, stalls250=0, max_stall=49.5ms, patch_anch=False, audio_db=-64.9, luma=38..121(std=25.2,sat95=0.28), profile=default",
+            "color_fidelity_mode": "unconverted_log_or_clipped",
+            "is_track_b_real_camera": true
+          }
+        ]
+      },
+      "tb_sony_venice_xocn_st": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "unsupported",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 25.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 0.0,
+            "cpu_pct_peak": 0.0,
+            "phys_footprint_peak_mb": 0.0,
+            "rss_peak_mb": 0.0,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "Resolve MediaPool rejected SonyXOCN_4128x2192_25fps_ST-696Mbps_12bit_SLog3_VeniceFogarty.mxf.",
+            "is_track_b_real_camera": true
+          }
+        ]
+      },
+      "tb_arri_alexa35_logc4_mxf": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 24.0,
+            "measured_fps": 24.24,
+            "sc_capture_fps": 109.8,
+            "frames_expected": 90,
+            "frames_presented": 88,
+            "frames_dropped": 2,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 43.577,
+            "p95_jitter_ms": 6.183,
+            "p99_jitter_ms": 30.982,
+            "max_stall_ms": 46.09,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 43.64,
+            "cpu_pct_peak": 50.22,
+            "phys_footprint_peak_mb": 3739.0,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 2434.4,
+            "gpu_device_util_avg": 51.55,
+            "gpu_watts_avg": 1.251,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 53.71,
+            "thermal_state_peak": "nominal",
+            "audio_active": true,
+            "audio_present": true,
+            "audio_rms_dbfs": -29.07,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=88, sc_hz=109.8, stalls250=0, max_stall=46.1ms, patch_anch=False, audio_db=-29.07, luma=49..155(std=30.3,sat95=0.20), profile=default",
+            "color_fidelity_mode": "unconverted_log_or_clipped",
+            "is_track_b_real_camera": true
+          }
+        ]
+      },
+      "tb_canon_c400_clog2_mxf": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 25.0,
+            "measured_fps": 25.09,
+            "sc_capture_fps": 108.21,
+            "frames_expected": 94,
+            "frames_presented": 91,
+            "frames_dropped": 3,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 40.818,
+            "p95_jitter_ms": 10.369,
+            "p99_jitter_ms": 13.978,
+            "max_stall_ms": 53.98,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 46.76,
+            "cpu_pct_peak": 57.78,
+            "phys_footprint_peak_mb": 4393.7,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 2345.9,
+            "gpu_device_util_avg": 50.25,
+            "gpu_watts_avg": 1.284,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 53.53,
+            "thermal_state_peak": "nominal",
+            "audio_active": true,
+            "audio_present": true,
+            "audio_rms_dbfs": -9.63,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=91, sc_hz=108.2, stalls250=0, max_stall=54.0ms, patch_anch=False, audio_db=-9.63, luma=104..176(std=24.1,sat95=0.05), profile=default",
+            "color_fidelity_mode": "unconverted_log_or_clipped",
+            "is_track_b_real_camera": true
+          }
+        ]
+      },
+      "tb_phantom_14b_bayer_cine": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 24.12,
+            "sc_capture_fps": 106.94,
+            "frames_expected": 224,
+            "frames_presented": 24,
+            "frames_dropped": 200,
+            "drop_rate": 0.598,
+            "p50_interval_ms": 44.089,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 54.07,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 40.48,
+            "cpu_pct_peak": 60.08,
+            "phys_footprint_peak_mb": 3475.2,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 2168.8,
+            "gpu_device_util_avg": 53.0,
+            "gpu_watts_avg": 1.359,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 213.19,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=3, sc_hz=106.9, stalls250=0, max_stall=54.1ms, patch_anch=False, audio_db=-140, luma=18..92(std=23.2,sat95=1.00), profile=default",
+            "is_track_b_real_camera": true
+          }
+        ]
+      },
+      "tb_dcp_xctech_4k": {
+        "trials": [
+          {
+            "supported": false,
+            "open_status": "frozen",
+            "measurement_method": "optical_barcode_sck_120hz",
+            "target_fps": 24.0,
+            "measured_fps": 0.0,
+            "sc_capture_fps": null,
+            "frames_expected": 0,
+            "frames_presented": 0,
+            "frames_dropped": 0,
+            "drop_rate": 1.0,
+            "p50_interval_ms": 0.0,
+            "p95_jitter_ms": null,
+            "p99_jitter_ms": null,
+            "max_stall_ms": 0.0,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 371.88,
+            "cpu_pct_peak": 371.88,
+            "phys_footprint_peak_mb": 5460.4,
+            "rss_peak_mb": 5460.4,
+            "gpu_device_util_avg": 0.0,
+            "gpu_watts_avg": null,
+            "system_watts_delta_avg": null,
+            "mj_per_frame": null,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "notes": "No optical frame motion (bc_unique=0, vis_unique=1). profile=default",
+            "is_track_b_real_camera": true
+          }
+        ]
+      },
+      "tb_hevc_dv_p81_hdr10": {
+        "trials": [
+          {
+            "supported": true,
+            "open_status": "ok",
+            "measurement_method": "optical_visual_hash_sck_120hz",
+            "target_fps": 60.0,
+            "measured_fps": 60.08,
+            "sc_capture_fps": 109.21,
+            "frames_expected": 224,
+            "frames_presented": 215,
+            "frames_dropped": 9,
+            "drop_rate": 0.0,
+            "p50_interval_ms": 17.588,
+            "p95_jitter_ms": 7.78,
+            "p99_jitter_ms": 8.127,
+            "max_stall_ms": 22.9,
+            "stalls_over_250ms": 0,
+            "cpu_pct_avg": 63.76,
+            "cpu_pct_peak": 79.9,
+            "phys_footprint_peak_mb": 4301.0,
+            "phys_footprint_idle_mb": 1242.6,
+            "rss_peak_mb": 2306.9,
+            "gpu_device_util_avg": 53.7,
+            "gpu_watts_avg": 1.637,
+            "system_watts_delta_avg": 0.0,
+            "mj_per_frame": 28.63,
+            "thermal_state_peak": "nominal",
+            "audio_active": false,
+            "audio_present": false,
+            "audio_rms_dbfs": -140,
+            "av_offset_median_ms": null,
+            "av_offset_jitter_ms": null,
+            "measured_dar": 1.811,
+            "notes": "bc_locked=False, bc_unique=0, vis_unique=215, sc_hz=109.2, stalls250=0, max_stall=22.9ms, patch_anch=False, audio_db=-140, luma=0..124(std=51.3,sat95=0.28), profile=default",
+            "is_track_b_real_camera": true
+          }
+        ]
+      }
+    },
+    "t5_interactive_seek": {
+      "seek_h264_4k60_gop120": {
+        "supported": false,
+        "seeks": []
+      },
+      "seek_prores422hq_4k60": {
+        "supported": false,
+        "seeks": []
+      }
+    },
+    "t6_sustained_soak": {
+      "soak_hevc10_422_4k60_60s": {
+        "supported": false,
+        "duration_s": 0.0,
+        "target_fps": 60.0
+      },
+      "soak_prores422hq_4k60_60s": {
+        "supported": false,
+        "duration_s": 0.0,
+        "target_fps": 60.0
+      }
+    }
+  }
+}

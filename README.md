@@ -31,7 +31,7 @@ The reference Apple Silicon leaderboard evaluates 9 unmodified shipping macOS vi
 - **Apple QuickTime Player** (`10.5`)
 - **ASSIMILATE Play Pro** (`9.9.1216`)
 - **DaVinci Resolve Studio** (`21.2.0`, `default` YRGB profile)
-- **Framecraft** (`1.5.4`)
+- **Framecraft** (`1.5.5`)
 - **IINA** (`1.5.1`)
 - **Sony Catalyst Browse** (`2026.1.1`)
 - **Sony Catalyst Prepare** (`3.0.2`)
@@ -53,9 +53,9 @@ Community drivers for additional players (e.g., `mpv`, `Infuse`, `Elmedia Player
 
 | PQE Rank | Player | Version | Profile | **PQE-1000** | 95% Bootstrap CI | T1 Coverage (vs. 51-clip registry) | ASPB-3.0 Composite | T1 PQE Rank Stability |
 |---:|---|---|---|---:|:---:|---:|---:|---:|
-| #1 | **Framecraft** | `1.5.4` | `default` | **798.9** | `[705.6, 861.7]` | `16/51` (31.4%) | 443.9 (#1) | 97.9% |
+| #1 | **Framecraft** | `1.5.5` | `default` | **912.2** | `[889.6, 964.6]` | `16/51` (31.4%) | 515.8 (#1) | 100.0% |
 | #2 | **VLC media player** | `3.0.24` | `default` | **726.9** | `[569.7, 815.4]` | `14/51` (27.5%) | 401.5 (#3) | 21.0% |
-| #3 | **Video Village Screen** | `1.9.3` | `default` | **725.5** | `[711.2, 889.9]` | `14/51` (27.5%) | 373.7 (#4) | 98.1% |
+| #3 | **Video Village Screen** | `1.9.3` | `default` | **725.5** | `[711.2, 889.9]` | `14/51` (27.5%) | 373.7 (#4) | 99.7% |
 | #4 | **IINA** | `1.5.1` | `default` | **721.0** | `[631.2, 775.7]` | `16/51` (31.4%) | 407.3 (#2) | 37.1% |
 | #5 | **ASSIMILATE Play Pro** | `9.9.1216` | `default` | **681.5** | `[643.8, 733.0]` | `18/51` (35.3%) | 361.5 (#5) | 52.0% |
 | #6 | **Apple QuickTime Player** | `10.5` | `default` | **599.7** | `[476.2, 686.3]` | `10/51` (19.6%) | 265.7 (#6) | 93.7% |
@@ -67,7 +67,7 @@ Community drivers for additional players (e.g., `mpv`, `Infuse`, `Elmedia Player
 
 | Player | T1 Fluency (Supp) | T2 Open Warm / Cold (ms) | T3 Color Mean ΔE2000 | T4 Edge Cases | Track B Real Camera | T5 Seek Med (ms) | T6 60s Soak · Leak · Energy |
 |---|---:|---:|---:|---:|---:|---:|---|
-| **Framecraft** | 813.5 (`16/18`) | 92 / 1401 | 7.46 (689.6) | 743.6 (`6/6`) | 680.9 (`3/18`) | 165.3 (721.1) | 974.5 · -8.6 MB/m · 19.1 mJ/f |
+| **Framecraft** | 941.6 (`16/18`) | 125 / 435 | 1.38 (797.2) | 919.8 (`6/6`) | 879.3 (`6/18`) | 164.8 (722.1) | 997.6 · 2.9 MB/m · 7.5 mJ/f |
 | **VLC media player** | 721.5 (`14/18`) | 105 / 1151 | 7.56 (465.3) | 777.5 (`6/6`) | 710.4 (`3/18`) | 165.6 (720.8) | 978.4 · 8.9 MB/m · 19.0 mJ/f |
 | **Video Village Screen** | 812.9 (`14/18`) | 93 / 3898 | 5.69 (540.4) | 814.3 (`6/6`) | 754.4 (`6/18`) | 180.2 (698.0) | 519.2 · 0.1 MB/m · 61847.4 mJ/f |
 | **IINA** | 730.8 (`16/18`) | 129 / 1057 | 8.28 (439.6) | 706.8 (`6/6`) | 683.1 (`3/18`) | 165.7 (720.5) | 938.5 · 28.3 MB/m · 50.2 mJ/f |
@@ -81,7 +81,7 @@ Community drivers for additional players (e.g., `mpv`, `Infuse`, `Elmedia Player
 - **Standard preset (`18` stratified T1 clips):** T1 Coverage percentages divide supported clips against the full `51`-clip T1 registry; out of the `18` evaluated `--preset standard` T1 clips, ASSIMILATE Play Pro decoded `18/18`, Framecraft / IINA / DaVinci Resolve decoded `16/18`, VLC / Video Village Screen decoded `14/18`, and QuickTime Player decoded `10/18`.
 - **Sony Catalyst Browse & Catalyst Prepare:** Both completed Track T2 (`6/6` clips, `111–135 ms` warm / `3.7–4.0 s` cold) and single-clip live tests, but stalled under consecutive automated multi-clip `open -a` invocations in T1/T3/T4/T5/T6. See the Pairwise Head-to-Head Matrix in [`RESULTS-Apple-M6.md`](RESULTS-Apple-M6.md) for matched-codec comparisons across all 7 active players.
 - **DaVinci Resolve Studio (`default` profile):** Evaluated out-of-the-box in default DaVinci YRGB color management rather than RCM Auto; Track T3 color scores reflect out-of-the-box behavior, while Track B reflects broad native RAW coverage (`8/18`).
-- **Shipping `.app` black-box coverage:** Every player was launched strictly as its unmodified shipping macOS bundle (`open -a`). On Track B real-camera RAW/LOG originals, `ASSIMILATE Play Pro` (`10/18`), `DaVinci Resolve Studio` (`8/18`), and `Video Village Screen` (`6/18`) achieved the broadest black-box coverage; shipping `Framecraft 1.5.4` reported no optional Blackmagic RAW bridge on `.braw` and opened `3/18` Track B clips via `open -a`.
+- **Shipping `.app` black-box coverage:** Every player was launched strictly as its unmodified shipping macOS bundle (`open -a`). On Track B real-camera RAW/LOG originals, `ASSIMILATE Play Pro` (`10/18`), `DaVinci Resolve Studio` (`8/18`), `Framecraft` (`6/18`), and `Video Village Screen` (`6/18`) led black-box coverage.
 
 Full Track T1 category tables, `N × N` pairwise Wilcoxon significance matrix, 1,000-draw Dirichlet weight-sensitivity diagnostics, and raw per-player JSON telemetry are published in [`RESULTS-Apple-M6.md`](RESULTS-Apple-M6.md) and [`results/apple-m6-v3/`](results/apple-m6-v3/).
 

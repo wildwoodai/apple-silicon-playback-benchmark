@@ -35,11 +35,11 @@
   <rect x="70" y="42" width="515" height="342" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
   <text x="327.5" y="426" text-anchor="middle" class="axis">T1 Format Coverage (%)</text>
   <text x="18" y="213.0" text-anchor="middle" transform="rotate(-90 18 213.0)" class="axis">Playback Quality &amp; Efficiency (PQE-1000)</text>
-  <line x1="231.7" y1="136.6" x2="231.7" y2="243.4" stroke="#2563eb" stroke-width="2" opacity="0.55"/>
-  <circle cx="231.7" cy="179.6" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="231.7" y1="66.2" x2="231.7" y2="117.5" stroke="#2563eb" stroke-width="2" opacity="0.55"/>
+  <circle cx="231.7" cy="102.0" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
   <circle cx="599" cy="55" r="4.5" fill="#2563eb"/>
   <text x="609" y="58" class="lbl">Framecraft</text>
-  <text x="609" y="69" class="axis" style="font-size:9.5px">798.9 · 31%</text>
+  <text x="609" y="69" class="axis" style="font-size:9.5px">912.2 · 31%</text>
   <line x1="211.6" y1="168.2" x2="211.6" y2="336.4" stroke="#059669" stroke-width="2" opacity="0.55"/>
   <circle cx="211.6" cy="228.8" r="6" fill="#059669" stroke="#ffffff" stroke-width="1.5"/>
   <circle cx="599" cy="79" r="4.5" fill="#059669"/>
